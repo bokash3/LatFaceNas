@@ -1,0 +1,15 @@
+== thresholds on lfw_pct
+  Phone-GPU MACs  0.00% (max  0.0, 0/60) | model  0.00% (max  0.0, 0/60)  n=10
+  Phone-CPU MACs  0.00% (max  0.0, 0/60) | model  0.00% (max  0.0, 0/60)  n=11
+  PC-CPU    MACs  0.00% (max  0.0, 0/60) | model  1.09% (max  4.7, 14/60)  n=10
+  PC-CUDA   MACs 11.39% (max 22.9, 33/60) | model  0.00% (max  0.0, 0/60)  n=9
+== thresholds on cfp_fp_pct
+  Phone-GPU MACs  0.00% (max  0.0, 0/60) | model  0.00% (max  0.0, 0/60)  n=10
+  Phone-CPU MACs  0.00% (max  0.0, 0/60) | model  0.00% (max  0.0, 0/60)  n=11
+  PC-CPU    MACs  0.14% (max  8.4, 1/60) | model  0.62% (max  4.7, 8/60)  n=10
+  PC-CUDA   MACs  1.82% (max 19.9, 7/60) | model  0.00% (max  0.0, 0/60)  n=9
+== thresholds on agedb_30_pct
+  Phone-GPU MACs  0.00% (max  0.0, 0/60) | model  0.00% (max  0.0, 0/60)  n=10
+  Phone-CPU MACs  0.00% (max  0.0, 0/60) | model  0.00% (max  0.0, 0/60)  n=11
+  PC-CPU    MACs  0.00% (max  0.0, 0/60) | model  0.08% (max  4.7, 1/60)  n=10
+  PC-CUDA   MACs  0.74% (max  4.9, 9/60) | model  0.00% (max  0.0, 0/60)  n=9

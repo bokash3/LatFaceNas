@@ -1,0 +1,29 @@
+{
+ "started_utc": "2026-11-25T19:30:10.384055+00:00",
+ "python": "3.9.19 (main, May  6 2024, 20:12:36) [MSC v.1916 64 bit (AMD64)]",
+ "torch": "2.5.1+cu118",
+ "threads": 8,
+ "platform": "Windows-10-10.0.26300-SP0",
+ "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+ "machine": "LAPTOP-6CQ5M87F",
+ "checkpoint": "D:\\LATFaceNAS_Final\\checkpoints\\epoch_7.pt",
+ "modes": [
+  "supernet_eager",
+  "standalone_eager"
+ ],
+ "n_archs": 107,
+ "pools": "frozen42,validation",
+ "protocol": {
+  "burn_in_rounds": 1,
+  "rounds": 15,
+  "target_ms": 5000.0,
+  "min_iters": 20,
+  "max_iters": 3000,
+  "warmup_frac": 0.15,
+  "min_warmup": 20,
+  "cool_s": 90.0,
+  "threads": 8,
+  "seed": 2025
+ },
+ "tag": "full"
+}

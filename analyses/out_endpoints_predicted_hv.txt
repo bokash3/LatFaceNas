@@ -1,0 +1,66 @@
+== A. endpoint ranges over 137 architectures
+     lfw_full  lfw_heldout  cfp_fp  agedb_30  xqlfw  calfw  cplfw
+min     98.55        98.47   82.16     91.77  73.08  90.97  76.92
+50%     98.95        99.00   83.60     92.63  74.67  91.68  78.58
+max     99.40        99.44   88.84     94.73  76.88  93.25  82.60
+std      0.19         0.22    1.97      0.72   0.75   0.50   1.54
+
+front ids found in CSV: 136 of 136 | CSV rows not in fronts: ['da66a5062a17c313e8c43955c36bb0635b157718dee58de8d64dca6a0a8eb3b4']
+
+== B. Kendall tau between endpoints (137 archs)
+             lfw_full  lfw_heldout  cfp_fp  agedb_30  xqlfw  calfw  cplfw
+lfw_full         1.00         0.64    0.63      0.60   0.25   0.58   0.68
+lfw_heldout      0.64         1.00    0.65      0.58   0.26   0.55   0.66
+cfp_fp           0.63         0.65    1.00      0.69   0.30   0.66   0.76
+agedb_30         0.60         0.58    0.69      1.00   0.27   0.66   0.67
+xqlfw            0.25         0.26    0.30      0.27   1.00   0.29   0.28
+calfw            0.58         0.55    0.66      0.66   0.29   1.00   0.68
+cplfw            0.68         0.66    0.76      0.67   0.28   0.68   1.00
+
+== C. tau(search acc on first 2,000 LFW pairs, endpoint), n= 136
+  lfw_full=0.72  lfw_heldout=0.63  cfp_fp=0.70  agedb_30=0.65  xqlfw=0.30  calfw=0.68  cplfw=0.76
+
+stage04 cols: ['arch_id', 'selected_by', 'n_blocks', 'macs_m', 'search_acc_pct', 'pred_phone_gpu_ms', 'pred_phone_cpu_ms', 'pred_pc_cpu_ms', 'pred_pc_cuda_ms', 'lfw_pct', 'cfp_fp_pct', 'agedb_30_pct', 'arch_json']
+
+== B2. re-run vs original stage04 values (n=40)
+  lfw_full  mean=-0.005 sd=0.056 max|d|=0.20 share|d|>0.1=0.07  tau=0.86
+  cfp_fp    mean=-0.009 sd=0.116 max|d|=0.37 share|d|>0.1=0.35  tau=0.94
+  agedb_30  mean=+0.008 sd=0.105 max|d|=0.25 share|d|>0.1=0.33  tau=0.87
+
+MobileFaceNet (inherited weights): {'lfw_full': 99.07, 'lfw_heldout': 98.89, 'cfp_fp': 85.4, 'agedb_30': 93.23, 'xqlfw': 73.08, 'calfw': 92.15, 'cplfw': 80.33}
+
+== D. DIAGNOSTIC HV(model)-HV(MACs) in % of HV(MACs): PREDICTED latency x endpoint accuracy (fronts as selected by the search)
+ target pc_cuda
+   lfw_heldout    +54.8    +8.5   +21.8   all 3 seeds +
+   cfp_fp         +96.5   -12.3   +19.2
+   agedb_30       +85.5   +30.0   +23.2   all 3 seeds +
+   xqlfw          +50.5    +7.2   +17.2   all 3 seeds +
+   calfw          +45.6   +24.5   +30.0   all 3 seeds +
+   cplfw          +53.6    +5.0   +25.4   all 3 seeds +
+   lfw_full       +38.2   +15.6   +24.6   all 3 seeds +
+ target pc_cpu
+   lfw_heldout     -9.3    +5.8    +8.3
+   cfp_fp         -15.1    +0.6    -9.8
+   agedb_30        +2.3    -5.1   -15.1
+   xqlfw          -22.4   +54.9   -24.5
+   calfw           -7.7    +9.7    -8.7
+   cplfw          -16.9    -0.3   -10.9   all 3 seeds -
+   lfw_full        -3.5    +7.1   +16.4
+ target phone_gpu
+   lfw_heldout     -2.5   -15.7    -4.0   all 3 seeds -
+   cfp_fp         -27.9    +7.3   -29.1
+   agedb_30       -11.5   -16.7    +0.4
+   xqlfw          -15.3   +14.7   -17.3
+   calfw           -5.3    +0.3    +4.8
+   cplfw          -11.3    +0.1   -13.4
+   lfw_full       -10.7    -8.6    +8.1
+ target phone_cpu
+   lfw_heldout     +1.5   -24.0   +12.7
+   cfp_fp         +10.5   -31.8    +6.7
+   agedb_30       +23.3   -26.7   -25.5
+   xqlfw           -7.2    -4.1   +11.1
+   calfw          +15.2   -11.1    +2.4
+   cplfw           +0.8   -23.7    +3.5
+   lfw_full        -2.0    -3.6    +3.0
+
+primary endpoints with consistent sign (model>MACs '+', MACs>model '-'): {'pc_cuda': ['+', 'mixed', '+', '+', '+', '+'], 'pc_cpu': ['mixed', 'mixed', 'mixed', 'mixed', 'mixed', '-'], 'phone_gpu': ['-', 'mixed', 'mixed', 'mixed', 'mixed', 'mixed'], 'phone_cpu': ['mixed', 'mixed', 'mixed', 'mixed', 'mixed', 'mixed']}

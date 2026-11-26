@@ -1,0 +1,8 @@
+(a) profiling pool, LOO NNLS-20, clamped: n=42  MAPE 16.2%  mean signed +12.8%
+   fastest  third (7.5-32.0 ms, n=14): mean signed +33.1%  MAPE 33.1%
+   middle   third (32.9-45.8 ms, n=14): mean signed +6.2%  MAPE 8.5%
+   slowest  third (48.7-140.8 ms, n=14): mean signed -1.0%  MAPE 7.0%
+(b) validation pool, stored clamped predictions: n=65  MAPE 9.7%  mean signed +7.5%
+   fastest  third (7.9-10.6 ms, n=22): mean signed +9.8%  MAPE 10.9%
+   middle   third (10.7-22.1 ms, n=22): mean signed +10.2%  MAPE 12.3%
+   slowest  third (23.6-80.6 ms, n=21): mean signed +2.3%  MAPE 5.6%

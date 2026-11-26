@@ -1,0 +1,63 @@
+target phone_gpu: 57 architectures measured | front sizes: macs_s1337=10, macs_s2027=13, macs_s3141=11, model_s1337=10, model_s2027=10, model_s3141=9
+
+== HV(model) - HV(MACs) on MEASURED latency, in % of HV(MACs); [95% CI over round resamples]
+  lfw_heldout  s1337:   -5.1 [  -5.4,  -4.8]  s2027:  -18.9 [ -19.2, -18.6]  s3141:   -4.5 [  -4.7,  -4.1]  | pooled   -9.5 [  -9.6,  -9.3] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.50/0.75  s2027: 0.25/1.00  s3141: 1.00/0.67
+  cfp_fp       s1337:  -33.7 [ -34.5, -33.5]  s2027:   -2.5 [  -3.3,  -1.9]  s3141:  -30.0 [ -30.3, -29.5]  | pooled  -22.1 [ -22.5, -21.8] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.00/1.00  s2027: 1.00/0.67  s3141: 0.80/0.80
+  agedb_30     s1337:  -15.6 [ -16.4, -15.4]  s2027:  -26.6 [ -27.4, -26.2]  s3141:   -2.4 [  -2.8,  -1.9]  | pooled  -14.8 [ -15.2, -14.7] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.00/1.00  s2027: 0.67/0.86  s3141: 0.83/0.57
+  xqlfw        s1337:  -15.2 [ -15.6, -14.7]  s2027:  +11.1 [ +10.7, +11.6]  s3141:  -16.8 [ -16.9, -16.6]  | pooled   -6.9 [  -7.1,  -6.7] -> 0
+               coverage (non-dominated share) model/MACs: s1337: 0.33/1.00  s2027: 0.67/1.00  s3141: 1.00/1.00
+  calfw        s1337:   -3.8 [  -5.0,  -3.4]  s2027:   -5.7 [  -6.1,  -5.3]  s3141:   +1.7 [  +1.3,  +2.3]  | pooled   -2.6 [  -3.0,  -2.4] -> 0
+               coverage (non-dominated share) model/MACs: s1337: 0.80/1.00  s2027: 1.00/0.78  s3141: 1.00/0.67
+  cplfw        s1337:  -16.3 [ -17.1, -16.1]  s2027:   -7.7 [  -8.6,  -7.3]  s3141:  -18.5 [ -18.7, -17.8]  | pooled  -14.2 [ -14.6, -13.9] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.40/0.83  s2027: 0.40/1.00  s3141: 0.75/1.00
+  lfw_full     s1337:  -12.3 [ -12.8, -12.1]  s2027:  -12.5 [ -12.7, -12.1]  s3141:   +5.7 [  +5.5,  +6.0]  | pooled   -6.4 [  -6.6,  -6.2] -> 0   (continuity only)
+               coverage (non-dominated share) model/MACs: s1337: 0.40/1.00  s2027: 0.67/0.71  s3141: 1.00/0.40
+
+== Claim rule on phone_gpu: '+' on 0 primary endpoints, '-' on 4 -> MACs BETTER
+
+== Secondary: tie-rule regret over the whole pool (mean over 60 thresholds; MACs | latency model)
+  lfw_heldout  MACs  0.33% (7/60)  |  model  0.33% (7/60)
+  cfp_fp       MACs  0.66% (4/60)  |  model  0.66% (4/60)
+  agedb_30     MACs  2.19% (20/60)  |  model  1.94% (16/60)
+  xqlfw        MACs  1.44% (15/60)  |  model  0.92% (15/60)
+  calfw        MACs  1.49% (19/60)  |  model  1.49% (19/60)
+  cplfw        MACs  1.33% (22/60)  |  model  1.74% (23/60)
+  lfw_full     MACs  1.22% (12/60)  |  model  2.13% (15/60)
+
+== Reproducibility vs stage05 (10 common architectures): new/old median ratio mean 1.026 (range 0.894-1.110); rank tau 0.69
+######################
+[deviation] excluded recorded rounds: [1, 2] -> 13 rounds used
+target phone_gpu: 57 architectures measured | front sizes: macs_s1337=10, macs_s2027=13, macs_s3141=11, model_s1337=10, model_s2027=10, model_s3141=9
+
+== HV(model) - HV(MACs) on MEASURED latency, in % of HV(MACs); [95% CI over round resamples]
+  lfw_heldout  s1337:   -5.0 [  -5.3,  -4.8]  s2027:  -19.0 [ -19.2, -18.7]  s3141:   -4.4 [  -4.7,  -4.0]  | pooled   -9.5 [  -9.6,  -9.3] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.50/0.75  s2027: 0.25/1.00  s3141: 1.00/0.67
+  cfp_fp       s1337:  -33.7 [ -34.2, -33.4]  s2027:   -2.8 [  -3.4,  -2.0]  s3141:  -29.9 [ -30.3, -29.4]  | pooled  -22.1 [ -22.4, -21.8] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.00/1.00  s2027: 1.00/0.67  s3141: 0.80/0.80
+  agedb_30     s1337:  -15.6 [ -16.2, -15.3]  s2027:  -26.9 [ -27.4, -26.4]  s3141:   -2.3 [  -2.9,  -1.8]  | pooled  -14.9 [ -15.3, -14.7] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.00/1.00  s2027: 0.67/0.86  s3141: 0.83/0.57
+  xqlfw        s1337:  -15.2 [ -15.6, -14.7]  s2027:  +11.2 [ +10.6, +11.5]  s3141:  -16.8 [ -16.9, -16.7]  | pooled   -6.9 [  -7.1,  -6.8] -> 0
+               coverage (non-dominated share) model/MACs: s1337: 0.33/1.00  s2027: 0.67/1.00  s3141: 1.00/1.00
+  calfw        s1337:   -3.7 [  -5.0,  -3.2]  s2027:   -5.8 [  -6.2,  -5.3]  s3141:   +2.0 [  +1.3,  +2.3]  | pooled   -2.5 [  -3.0,  -2.3] -> 0
+               coverage (non-dominated share) model/MACs: s1337: 0.80/1.00  s2027: 1.00/0.89  s3141: 1.00/0.67
+  cplfw        s1337:  -16.3 [ -16.9, -16.0]  s2027:   -8.2 [  -8.8,  -7.5]  s3141:  -18.2 [ -18.7, -17.6]  | pooled  -14.2 [ -14.6, -13.9] -> -
+               coverage (non-dominated share) model/MACs: s1337: 0.40/0.83  s2027: 0.40/1.00  s3141: 0.75/1.00
+  lfw_full     s1337:  -12.3 [ -12.7, -12.0]  s2027:  -12.6 [ -12.8, -12.2]  s3141:   +5.8 [  +5.5,  +6.1]  | pooled   -6.4 [  -6.6,  -6.2] -> 0   (continuity only)
+               coverage (non-dominated share) model/MACs: s1337: 0.40/1.00  s2027: 0.67/0.71  s3141: 1.00/0.40
+
+== Claim rule on phone_gpu: '+' on 0 primary endpoints, '-' on 4 -> MACs BETTER
+
+== Secondary: tie-rule regret over the whole pool (mean over 60 thresholds; MACs | latency model)
+  lfw_heldout  MACs  1.65% (22/60)  |  model  1.65% (22/60)
+  cfp_fp       MACs  1.02% (8/60)  |  model  1.02% (8/60)
+  agedb_30     MACs  2.63% (25/60)  |  model  2.34% (21/60)
+  xqlfw        MACs  3.61% (39/60)  |  model  3.08% (39/60)
+  calfw        MACs  1.69% (20/60)  |  model  1.69% (20/60)
+  cplfw        MACs  2.31% (29/60)  |  model  2.70% (30/60)
+  lfw_full     MACs  2.68% (28/60)  |  model  3.64% (31/60)
+
+== Reproducibility vs stage05 (10 common architectures): new/old median ratio mean 1.029 (range 0.894-1.119); rank tau 0.73
+######################

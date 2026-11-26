@@ -1,0 +1,24 @@
+{
+ "name": "phone_cpu_most_accurate",
+ "arch_id": "2e0b15d75f29db9936f4a3438f4a7ff6823b5b29bc288b982c07fc29de759906",
+ "status": "ok",
+ "error": null,
+ "equivalence": {
+  "eval": 0.0,
+  "train": 0.0,
+  "ok": true
+ },
+ "mobilefacenet_builder": {
+  "standalone_mfn_params": 1201536,
+  "teacher_mfn_params": 1201536,
+  "ok": true
+ },
+ "params": 1876480,
+ "micro_batch": 256,
+ "accum": 2,
+ "peak_gpu_mem_gb": 7.46,
+ "peak_gpu_reserved_gb": 8.53,
+ "gpu_total_gb": 17.18,
+ "img_per_s": 1210.0,
+ "est_hours_24_epochs": 32.1
+}

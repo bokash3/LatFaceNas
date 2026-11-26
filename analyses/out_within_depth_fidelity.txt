@@ -1,0 +1,5 @@
+Within-equal-depth ranking on the validation pools (pairs with the same total block count)
+  pc_cuda   n=58 same-depth pairs=251 | predictor: concordant 70.9%  tau 0.418 [0.11,0.65] | MACs: concordant 39.8%  tau -0.203 [-0.46,0.10]
+  pc_cpu    n=65 same-depth pairs=299 | predictor: concordant 71.7%  tau 0.437 [0.15,0.70] | MACs: concordant 82.9%  tau 0.659 [0.46,0.81]
+  phone_gpu n=57 same-depth pairs=236 | predictor: concordant 86.9%  tau 0.737 [0.55,0.88] | MACs: concordant 84.3%  tau 0.686 [0.48,0.86]
+  phone_cpu n=62 same-depth pairs=280 | predictor: concordant 95.7%  tau 0.914 [0.82,0.98] | MACs: concordant 97.3%  tau 0.948 [0.87,0.99]

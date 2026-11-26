@@ -1,0 +1,17 @@
+{
+ "mfn_standalone_sha256": "9a73ee7c5f29d3c668f0d091d29b0bbf39fc7da6208a6aa3dbb910d60e455296",
+ "checkpoint_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+ "checkpoint_epoch_field": 19,
+ "bn_seed": 2025,
+ "recal_batch_size": 128,
+ "eval_batch_size": 256,
+ "budgets": [
+  50,
+  200
+ ],
+ "benchmarks_sha256": {
+  "LFW": "dab373a25460a36f81aab8517d18b9050e9e2e3ea48530d4265234c8aed1f291",
+  "CFP-FP": "1618df863e8599cfe27e00045f436125f7792d3f2b8f9e51b47d99cc99e32b6e",
+  "AgeDB-30": "3220b30d2ce790f643d48f068c9da38ddb8f73f07a177a1878411c46478a7da8"
+ }
+}

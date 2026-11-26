@@ -1,0 +1,37 @@
+target phone_cpu: 62 architectures; HV reference and resamples as in measured_fronts.py (B = 5000)
+
+(a) full rule, seeds 1337/2027/3141: '+' on 0, '-' on 0 -> none
+    lfw_heldout    +1.4  -23.9  +12.9 | pooled   -3.2 [  -3.3,  -3.2] 0
+    cfp_fp        +10.9  -32.0   +6.0 | pooled   -5.0 [  -5.1,  -5.0] 0
+    agedb_30      +23.7  -27.5  -26.1 | pooled   -9.9 [ -10.0,  -9.9] 0
+    xqlfw          -6.5   -4.7  +10.7 | pooled   -0.2 [  -0.2,  -0.1] 0
+    calfw         +16.0  -11.5   +1.5 | pooled   +2.0 [  +1.9,  +2.0] 0
+    cplfw          +1.1  -24.2   +2.9 | pooled   -6.7 [  -6.8,  -6.7] 0
+
+(b) second-stage seeds only (2027, 3141): '+' on 0, '-' on 1 -> none
+    lfw_heldout   -23.9  +12.9 | pooled   -5.5 [  -5.6,  -5.5] 0
+    cfp_fp        -32.0   +6.0 | pooled  -13.0 [ -13.1, -13.0] 0
+    agedb_30      -27.5  -26.1 | pooled  -26.8 [ -26.9, -26.7] -
+    xqlfw          -4.7  +10.7 | pooled   +3.0 [  +3.0,  +3.1] 0
+    calfw         -11.5   +1.5 | pooled   -5.0 [  -5.1,  -4.9] 0
+    cplfw         -24.2   +2.9 | pooled  -10.7 [ -10.8, -10.6] 0
+
+(c) seed-label randomization: the rule on all 8 within-seed label-swap patterns (1 = labels swapped)
+    swap 000: '+' on 0, '-' on 0 -> none
+    swap 001: '+' on 0, '-' on 1 -> none
+    swap 010: '+' on 4, '-' on 0 -> P
+    swap 011: '+' on 1, '-' on 0 -> none
+    swap 100: '+' on 0, '-' on 1 -> none
+    swap 101: '+' on 0, '-' on 4 -> M
+    swap 110: '+' on 1, '-' on 0 -> none
+    swap 111: '+' on 0, '-' on 0 -> none
+    patterns with any verdict: 2/8
+
+(d) matched-budget accuracy: mean over the common latency window of the best accuracy reachable within each budget, predictor minus MACs (points); [95% CI over round resamples]
+    lfw_heldout  s1337: +0.02  s2027: -0.18  s3141: +0.18 | pooled +0.01 [+0.01,+0.01] 0 | window share of the joint range 0.98 0.71 0.57
+    cfp_fp       s1337: +0.22  s2027: -1.57  s3141: +0.56 | pooled -0.26 [-0.28,-0.26] 0 | window share of the joint range 0.98 0.71 0.57
+    agedb_30     s1337: +0.22  s2027: -0.39  s3141: -0.11 | pooled -0.10 [-0.10,-0.09] 0 | window share of the joint range 0.98 0.71 0.57
+    xqlfw        s1337: -0.36  s2027: -0.04  s3141: +0.30 | pooled -0.03 [-0.04,-0.03] 0 | window share of the joint range 0.98 0.71 0.57
+    calfw        s1337: -0.02  s2027: -0.14  s3141: +0.12 | pooled -0.01 [-0.02,-0.01] 0 | window share of the joint range 0.98 0.71 0.57
+    cplfw        s1337: -0.10  s2027: -0.90  s3141: +0.22 | pooled -0.26 [-0.27,-0.26] 0 | window share of the joint range 0.98 0.71 0.57
+    rule logic on matched-budget accuracy: '+' on 0, '-' on 0 -> none

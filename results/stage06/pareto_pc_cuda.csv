@@ -1,0 +1,5 @@
+device,arch_id,selected_by,n_blocks,macs_m,search_acc_pct,predicted_latency_ms,measured_latency_ms,latency_std_ms,latency_cv_pct,n_rounds,lfw_pct,cfp_fp_pct,agedb_30_pct,measurement_quality,strict_rank_stability_gate_passed,is_pareto
+PC-CUDA,a595ef75f5dd6ef946b491e6e861211fba85263f6338317fc9c568288a25acc1,pc_cuda,5,226.85696,99.15,2.270480511,2.297683,0.215343,9.3722,15,98.916667,83.871429,93.016667,noise_limited,False,True
+PC-CUDA,03181264f0b5be268e6a7839b2e0e1fd2ff9f931869d21f397d14fe691ee42e2,pc_cuda,5,237.720064,98.8,2.244094873,2.354523,0.119473,5.0742,15,99.066667,84.328571,92.783333,noise_limited,False,True
+PC-CUDA,60837cb5b5d9ac37cabbad3e2f011d7cfae52813801781fb9dce51d81efec487,pc_cuda,6,220.735488,99.3,2.861201167,2.823198,0.239905,8.4976,15,99.083333,84.342857,92.966667,noise_limited,False,True
+PC-CUDA,2dd8d4f4a2164bcc170b6981e3c585c04527a5ed335b1ee8751f92d260c4c2c8,pc_cuda,9,355.972352,99.4,4.268469878,3.994927,0.272044,6.8097,15,99.283333,87.428571,93.416667,noise_limited,False,True

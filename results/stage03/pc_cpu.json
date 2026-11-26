@@ -1,0 +1,651 @@
+{
+  "stage": "03-latency-aware-search",
+  "pipeline_stage": "09_run_search",
+  "search_version": "latfacenas-rebuild-stage09-search-v1.0",
+  "status": "PREDICTED_FRONT_ONLY",
+  "device": "PC-torch-cpu",
+  "objective": {
+    "maximize": "search-time LFW accuracy (%)",
+    "minimize": "Stage-07 predicted latency (ms)",
+    "final_latency_source": "real hardware validation",
+    "final_accuracy_source": "full re-evaluation"
+  },
+  "provenance": {
+    "supernet_path": "D:\\LATFaceNAS_Final\\checkpoints\\epoch_7.pt",
+    "supernet_epoch_field": 19,
+    "supernet_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+    "predictor_path": "D:\\LATFaceNAS_Final\\results\\predictors.json",
+    "predictor_sha256": "9c16ec30f6b7239ec366f3f13e32b85d73bd6fea905a4ba8f628e880bc8f233a",
+    "device_model_type": "phys_nnls",
+    "device_feature_names": [
+      "blocks_s0",
+      "blocks_s1",
+      "blocks_s2",
+      "blocks_s3",
+      "blocks_s4",
+      "macs_s0_M",
+      "macs_s1_M",
+      "macs_s2_M",
+      "macs_s3_M",
+      "macs_s4_M",
+      "macs",
+      "n_blocks",
+      "sum_kernel",
+      "sum_expand",
+      "max_depth_stage",
+      "act_mem_M",
+      "mem_access_M",
+      "depth_x_kernel",
+      "min_res",
+      "expand_per_block"
+    ],
+    "measured_min_ms": 7.543742,
+    "safety_margin_pct": 20.0,
+    "safety_floor_ms": 6.034994,
+    "selection_metric": "safety-clamped LOO Kendall tau",
+    "lfw_bin": "D:\\hardware_aware_FR\\faces_emore\\lfw.bin",
+    "lfw_sha256": "dab373a25460a36f81aab8517d18b9050e9e2e3ea48530d4265234c8aed1f291"
+  },
+  "accuracy_protocol": {
+    "benchmark": "LFW",
+    "n_pairs": 2000,
+    "bn_recal_batches": 200,
+    "recalibration_seed": 2025,
+    "recal_batch_size": 128,
+    "evaluation_device": "cuda"
+  },
+  "search_config": {
+    "pop_size": 50,
+    "generations": 20,
+    "mutation_prob": 0.3,
+    "crossover_prob": 0.5,
+    "seed": 1337,
+    "max_attempt_factor": 200
+  },
+  "stats": {
+    "attempted": 1332,
+    "unique_considered": 1050,
+    "duplicate_skips": 282,
+    "accuracy_cache_hits": 57,
+    "accuracy_evaluations": 993,
+    "accepted_candidates": 1050,
+    "generations_completed": 20,
+    "early_stop_reason": null
+  },
+  "pareto": [
+    {
+      "arch_id": "5149fa4ffd2ab92a1a72a3262be627afbf0a74e841aaf45c44e4359a1af1b024",
+      "acc_search_pct": 98.75,
+      "predicted_latency_ms": 9.22670751160734,
+      "macs_m": 91.431936,
+      "n_blocks": 5,
+      "generation": 19,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "b4d202d3f9d1e85aef88bea007257b55d2ab13cac0ee1fe7af9281972173e9ac",
+      "acc_search_pct": 99.0,
+      "predicted_latency_ms": 9.660833383023048,
+      "macs_m": 83.491584,
+      "n_blocks": 5,
+      "generation": 20,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "4f2ef3f75b0c146c23942038ccf3d31abe1ea0c29a70db95f8e629e13e993c1c",
+      "acc_search_pct": 99.1,
+      "predicted_latency_ms": 10.730587737952323,
+      "macs_m": 89.023488,
+      "n_blocks": 6,
+      "generation": 16,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "4260e5d599e0d371dbbd6e1a85074d1f68a1a8dc5614a1606fa5d4b953d05d21",
+      "acc_search_pct": 99.15,
+      "predicted_latency_ms": 13.186411958107083,
+      "macs_m": 96.474624,
+      "n_blocks": 7,
+      "generation": 20,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "dfbbc7c27e8b7019e49c216f083febc2972cdc39e9819f6bac187f80fd99bdc9",
+      "acc_search_pct": 99.2,
+      "predicted_latency_ms": 13.817754799364453,
+      "macs_m": 127.659008,
+      "n_blocks": 5,
+      "generation": 9,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "695c90b96079bfea19e0eedb0f3937f66696d6af31746ff3fd7020eb2db1f82b",
+      "acc_search_pct": 99.25,
+      "predicted_latency_ms": 16.640292816685918,
+      "macs_m": 139.525632,
+      "n_blocks": 6,
+      "generation": 6,
+      "origin": "mutation",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "t": [
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "3d25b07d548de90fa1fd8abfa37511887298771c55240aa597df1982ee95e361",
+      "acc_search_pct": 99.3,
+      "predicted_latency_ms": 17.004575113999472,
+      "macs_m": 144.844288,
+      "n_blocks": 6,
+      "generation": 14,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "843df9c2f2e225b56e2379605adb75ad0a13a083fbb29c79471f918e5bb3547a",
+      "acc_search_pct": 99.35,
+      "predicted_latency_ms": 29.88014120971091,
+      "macs_m": 179.139584,
+      "n_blocks": 11,
+      "generation": 11,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          4,
+          1,
+          2,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "k": [
+          [
+            5,
+            5,
+            7,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "36de5521b74f93ae4a6e156900d3a7a91848b07fbf3227db78ea05c70f4fc912",
+      "acc_search_pct": 99.4,
+      "predicted_latency_ms": 45.50459597163547,
+      "macs_m": 270.748416,
+      "n_blocks": 12,
+      "generation": 2,
+      "origin": "mutation",
+      "arch": {
+        "depths": [
+          3,
+          1,
+          6,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            4,
+            4,
+            4,
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            3,
+            5,
+            7,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "4231af501ec6ec67753c984d559f4bd07a3dac82ab954ebaefbc1f360290a6f3",
+      "acc_search_pct": 99.45,
+      "predicted_latency_ms": 58.73928681187607,
+      "macs_m": 368.22784,
+      "n_blocks": 14,
+      "generation": 9,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          3,
+          1,
+          6,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            6
+          ],
+          [
+            6
+          ],
+          [
+            2,
+            6,
+            2,
+            6,
+            6,
+            6
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            7,
+            7,
+            3,
+            3,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    }
+  ]
+}

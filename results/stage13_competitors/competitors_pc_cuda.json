@@ -1,0 +1,145 @@
+{
+ "stage": "13-competitors-pc",
+ "target": "PC-CUDA",
+ "protocol": "unchanged Stage-11 benchmark_pc.py (latfacenas-final-hardware-validation-v1.0)",
+ "pool_json": "D:\\LATFaceNAS_Final\\results\\stage13_competitors\\pool_pc_cuda.json",
+ "pool_sha256": "37e312dd6b2a1c024f10feec4789ffe6761f437a47026a12fe38b4082c497562",
+ "control_source": "D:\\LATFaceNAS_Final\\results\\stage06\\pareto_pc_cuda.csv",
+ "control_source_sha256": "e46fc472246a776b8a68a6e1eb44f09bd3c70d386223f53fdf54a42634ee526a",
+ "pocketnet_repo": "D:\\hardware_aware_FR\\PocketNet",
+ "pocketnet_commit": "2f860d77ce3a1e9b7418c2c3dd25bad0051ed309",
+ "edgeface_repo": "D:\\hardware_aware_FR\\edgeface",
+ "edgeface_commit": "ce86851cfc37979a9cd2558598d0e9bc592cbba3",
+ "baseline_ckpt": null,
+ "torch": "2.5.1+cu118",
+ "entries": [
+  {
+   "name": "MobileFaceNet",
+   "params_m": 1.2015,
+   "macs_m": 221.16,
+   "published": {
+    "lfw": null,
+    "cfp_fp": null,
+    "agedb_30": null,
+    "source": "our trained baseline"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_MobileFaceNet",
+   "weights": "random init (latency is weight-independent)"
+  },
+  {
+   "name": "PocketNetS-128",
+   "params_m": 0.9256,
+   "macs_m": 283.54,
+   "published": {
+    "lfw": 99.58,
+    "cfp_fp": 94.21,
+    "agedb_30": 96.1,
+    "source": "Boutros et al. 2022"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_PocketNetS-128",
+   "weights": "random init (latency is weight-independent)"
+  },
+  {
+   "name": "PocketNetS-256",
+   "params_m": 0.9914,
+   "macs_m": 283.61,
+   "published": {
+    "lfw": 99.66,
+    "cfp_fp": 94.34,
+    "agedb_30": 96.35,
+    "source": "Boutros et al. 2022"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_PocketNetS-256",
+   "weights": "random init (latency is weight-independent)"
+  },
+  {
+   "name": "PocketNetM-128",
+   "params_m": 1.6867,
+   "macs_m": 538.22,
+   "published": {
+    "lfw": 99.6,
+    "cfp_fp": 95.07,
+    "agedb_30": 96.78,
+    "source": "Boutros et al. 2022"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_PocketNetM-128",
+   "weights": "random init (latency is weight-independent)"
+  },
+  {
+   "name": "PocketNetM-256",
+   "params_m": 1.7524,
+   "macs_m": 538.28,
+   "published": {
+    "lfw": 99.58,
+    "cfp_fp": 95.66,
+    "agedb_30": 97.17,
+    "source": "Boutros et al. 2022"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_PocketNetM-256",
+   "weights": "random init (latency is weight-independent)"
+  },
+  {
+   "name": "EdgeFace-XXS",
+   "params_m": 1.2447,
+   "macs_m": 46.76,
+   "published": {
+    "lfw": 99.57,
+    "cfp_fp": 93.63,
+    "agedb_30": 94.92,
+    "source": "George et al. 2024"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_EdgeFace-XXS",
+   "weights": "official weights edgeface_xxs.pt"
+  },
+  {
+   "name": "EdgeFace-XS",
+   "params_m": 1.7705,
+   "macs_m": 76.08,
+   "published": {
+    "lfw": 99.73,
+    "cfp_fp": 94.71,
+    "agedb_30": 96.08,
+    "source": "George et al. 2024"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_EdgeFace-XS",
+   "weights": "official weights edgeface_xs_gamma_06.pt"
+  },
+  {
+   "name": "EdgeFace-S",
+   "params_m": 3.6525,
+   "macs_m": 151.92,
+   "published": {
+    "lfw": 99.78,
+    "cfp_fp": 95.74,
+    "agedb_30": 97.03,
+    "source": "George et al. 2024"
+   },
+   "role": "competitor",
+   "arch_id": "competitor_EdgeFace-S",
+   "weights": "official weights edgeface_s_gamma_05.pt"
+  },
+  {
+   "name": "control_fastest_a595ef75f5dd",
+   "role": "control_fastest",
+   "arch_id": "a595ef75f5dd6ef946b491e6e861211fba85263f6338317fc9c568288a25acc1",
+   "macs_m": 226.85696,
+   "stage11_median_ms": 2.297683,
+   "lfw_pct": 98.916667
+  },
+  {
+   "name": "control_most_accurate_2dd8d4f4a216",
+   "role": "control_most_accurate",
+   "arch_id": "2dd8d4f4a2164bcc170b6981e3c585c04527a5ed335b1ee8751f92d260c4c2c8",
+   "macs_m": 355.972352,
+   "stage11_median_ms": 3.994927,
+   "lfw_pct": 99.283333
+  }
+ ]
+}

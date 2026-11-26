@@ -1,0 +1,8 @@
+endpoint_accuracy_ema_200.csv minus endpoint_accuracy.csv over 137 architectures
+  lfw_full     change mean +0.00, largest |change| 0.15 points; tau-b 0.904
+  lfw_heldout  change mean +0.00, largest |change| 0.19 points; tau-b 0.924
+  cfp_fp       change mean -0.00, largest |change| 0.41 points; tau-b 0.919
+  agedb_30     change mean +0.00, largest |change| 0.30 points; tau-b 0.911
+  xqlfw        change mean +0.01, largest |change| 0.45 points; tau-b 0.852
+  calfw        change mean +0.01, largest |change| 0.25 points; tau-b 0.916
+  cplfw        change mean -0.02, largest |change| 0.53 points; tau-b 0.926

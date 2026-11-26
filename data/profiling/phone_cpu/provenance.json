@@ -1,0 +1,68 @@
+﻿{
+    "experiment":  "LAT-FaceNAS Phone-CPU frozen-42 canonical profiling",
+    "version":  "latfacenas-phone-frozen42-canonical-v1.0",
+    "status":  "COMPLETE",
+    "measurement_scope":  "Latency only",
+    "device":  "Phone-CPU",
+    "serial":  "REDACTED",
+    "product_model":  "SM-S938B",
+    "android_release":  "16",
+    "android_fingerprint":  "samsung/pa3qxxx/pa3q:16/BP4A.251205.006/S938BXXSCCZH1_OXMCCZH1:user/release-keys",
+    "candidate_count":  42,
+    "rounds":  3,
+    "target_measurements":  126,
+    "anchor_measurements":  9,
+    "script_sha256":  "2e3312b03beac2145ab3d130b7700ef77b87815436f6f40341fb95e59482f0ee",
+    "export_manifest_sha256":  "06065a4892fa7ed1977f538ec34688a57f6614547c7e9f3a59a32c96fca794ba",
+    "benchmark_sha256":  "5d45116eb86e3a23ea03318e93bfc8efb4dd0149d4692c127e7b0343faba1374",
+    "protocol":  {
+                     "runtime":  "TFLite benchmark_model",
+                     "backend":  "XNNPACK CPU",
+                     "affinity":  "taskset c0",
+                     "allowed_cpus":  "6,7",
+                     "use_gpu":  false,
+                     "num_threads":  2,
+                     "warmup_runs":  20,
+                     "timed_runs":  200,
+                     "batch_size":  1
+                 },
+    "randomization":  {
+                          "rounds":  3,
+                          "base_seed":  1337,
+                          "per_round_seed_rule":  "base_seed + round"
+                      },
+    "thermal_gate":  {
+                         "thermal_status":  0,
+                         "ap_max_c":  39,
+                         "skin_max_c":  36.5,
+                         "consecutive_samples":  3,
+                         "sample_interval_sec":  5,
+                         "passive_settle_sec":  10,
+                         "final_recheck":  true,
+                         "max_wait_sec":  900,
+                         "applied_before_every_target":  true,
+                         "applied_before_every_anchor":  true
+                     },
+    "anchor":  {
+                   "arch_id":  "5776f7f65fad74c785d478c5c34f38ce71094d1a69d173c3d53d9cd502b90352",
+                   "file":  "subnet_5776f7f65fad74c7.tflite",
+                   "macs_m":  305.859072,
+                   "sha256":  "74c42d8db1c2c40671dc2af8f6b5df04b753a7db2ba42800dba0fda3712a56c7",
+                   "count":  9,
+                   "min_ms":  12.8759,
+                   "median_ms":  13.0867,
+                   "max_ms":  13.217,
+                   "mean_ms":  13.085166666666668,
+                   "cv_pct":  0.71642923854961482,
+                   "raw_drift_pct":  2.649135206082688
+               },
+    "outputs":  {
+                    "rounds_csv":  "D:\\LATFaceNAS_Final\\data\\profiling\\phone_cpu\\rounds.csv",
+                    "anchor_csv":  "D:\\LATFaceNAS_Final\\data\\profiling\\phone_cpu\\anchor.csv",
+                    "final_csv":  "D:\\LATFaceNAS_Final\\data\\profiling\\phone_cpu\\final.csv",
+                    "gate_csv":  "D:\\LATFaceNAS_Final\\data\\profiling\\phone_cpu\\gate.csv",
+                    "raw_log":  "D:\\LATFaceNAS_Final\\data\\profiling\\phone_cpu\\raw.txt"
+                },
+    "session_start":  "2026-09-26T13:56:24.2740301+05:30",
+    "session_end":  "2026-09-26T14:59:02.6349018+05:30"
+}

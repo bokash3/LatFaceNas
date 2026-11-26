@@ -1,0 +1,12 @@
+Between-endpoint correlation of seed differences (centred and scaled within target, 12 seed-vectors, 8 df):
+  mean off-diagonal 0.47, range -0.04 to 0.98
+
+Probability that the rule declares a winner (either direction) under no effect of the cost objective:
+  target      3 seeds: est. corr  independent  identical |  2 seeds: est. corr
+  pc_cuda                  0.377        0.298      0.249 |               0.670
+  pc_cpu                   0.396        0.316      0.249 |               0.735
+  phone_gpu                0.393        0.318      0.251 |               0.733
+  phone_cpu                0.396        0.318      0.251 |               0.737
+
+Idealized limits with negligible latency noise: identical endpoints 2 x 0.5^3 = 0.25 (three seeds), 0.50 (two seeds);
+independent endpoints, three seeds: P(>=2 of 6 unanimous in a given direction) = 0.167 per direction, about 0.33 for either direction (minus a small overlap).

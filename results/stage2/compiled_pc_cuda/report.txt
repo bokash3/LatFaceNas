@@ -1,0 +1,109 @@
+PC-CUDA runtime experiment (PROTOCOL.md section 12; exploratory). One section per session file; sessions are not pooled.
+
+######## session rounds_full.csv: torch 2.5.1+cu124 CUDA 12.4 onnxruntime 1.20.2; recorded rounds [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]; modes ['supernet_eager', 'standalone_eager', 'cudagraph', 'ort_cuda', 'ort_trt']
+== pool frozen42 (n=42): Kendall tau-b with median latency [95% CI over architectures]
+  supernet_eager    median  4.957 ms (range 2.389-7.786; rounds per arch 15-15; per-arch CV over rounds 4.9%) | MACs 0.710 [0.53, 0.84] | blocks 0.949 [0.93, 0.97]
+  standalone_eager  median  3.897 ms (range 1.971-5.938; rounds per arch 15-15; per-arch CV over rounds 4.8%) | MACs 0.740 [0.58, 0.85] | blocks 0.949 [0.93, 0.97]
+  cudagraph         median  0.465 ms (range 0.200-0.952; rounds per arch 15-15; per-arch CV over rounds 1.2%) | MACs 0.863 [0.76, 0.94] | blocks 0.834 [0.75, 0.90]
+  ort_cuda          median  1.030 ms (range 0.514-1.559; rounds per arch 15-15; per-arch CV over rounds 3.9%) | MACs 0.749 [0.59, 0.86] | blocks 0.949 [0.93, 0.97]
+  ort_trt           median  0.776 ms (range 0.401-1.178; rounds per arch 15-15; per-arch CV over rounds 5.2%) | MACs 0.733 [0.56, 0.85] | blocks 0.905 [0.84, 0.95]
+  paired difference in MACs tau, CUDA Graph capture minus the same runtime without it [95% CI]:
+    cudagraph - standalone_eager: +0.123 [+0.047, +0.216]
+  paired difference in MACs tau vs standalone_eager [95% CI]:
+    supernet_eager    -0.030 [-0.095, +0.022]
+    cudagraph         +0.123 [+0.047, +0.216]
+    ort_cuda          +0.009 [-0.024, +0.043]
+    ort_trt           -0.007 [-0.076, +0.053]
+  speed-up standalone_eager/mode (median over architectures [range]) and Spearman rho(speed-up, blocks):
+    supernet_eager    x0.79 (0.70-0.86); rho -0.18
+    cudagraph         x8.41 (5.88-11.20); rho -0.02
+    ort_cuda          x3.76 (3.49-3.98); rho +0.11
+    ort_trt           x4.90 (4.25-5.40); rho +0.28
+  tau between modes (latency rankings): supernet_eager~standalone_eager 0.919; supernet_eager~cudagraph 0.796; supernet_eager~ort_cuda 0.923; supernet_eager~ort_trt 0.875; standalone_eager~cudagraph 0.840; standalone_eager~ort_cuda 0.958; standalone_eager~ort_trt 0.882; cudagraph~ort_cuda 0.835; cudagraph~ort_trt 0.814; ort_cuda~ort_trt 0.882
+  deep-shallow pair (17 blocks, 219.8 M vs 5 blocks, 237.7 M; MACs ratio 0.92): latency ratio supernet_eager 3.26, standalone_eager 2.63, cudagraph 1.38, ort_cuda 2.47, ort_trt 2.17
+== pool validation (n=58): Kendall tau-b with median latency [95% CI over architectures]
+  supernet_eager    median  3.219 ms (range 2.391-6.096; rounds per arch 15-15; per-arch CV over rounds 5.0%) | MACs 0.412 [0.21, 0.58] | blocks 0.921 [0.88, 0.95] | eager-fitted predictor 0.917 [0.87, 0.95]
+  standalone_eager  median  2.547 ms (range 1.941-4.802; rounds per arch 15-15; per-arch CV over rounds 5.0%) | MACs 0.533 [0.38, 0.66] | blocks 0.921 [0.88, 0.95] | eager-fitted predictor 0.786 [0.68, 0.87]
+  cudagraph         median  0.336 ms (range 0.201-0.654; rounds per arch 15-15; per-arch CV over rounds 2.0%) | MACs 0.868 [0.81, 0.91] | blocks 0.606 [0.46, 0.72] | eager-fitted predictor 0.458 [0.27, 0.61]
+  ort_cuda          median  0.674 ms (range 0.513-1.290; rounds per arch 15-15; per-arch CV over rounds 4.0%) | MACs 0.631 [0.48, 0.75] | blocks 0.864 [0.78, 0.92] | eager-fitted predictor 0.717 [0.57, 0.83]
+  ort_trt           median  0.527 ms (range 0.386-0.983; rounds per arch 15-15; per-arch CV over rounds 5.8%) | MACs 0.639 [0.50, 0.75] | blocks 0.803 [0.70, 0.88] | eager-fitted predictor 0.665 [0.52, 0.78]
+  paired difference in MACs tau, CUDA Graph capture minus the same runtime without it [95% CI]:
+    cudagraph - standalone_eager: +0.335 [+0.211, +0.484]
+  paired difference in MACs tau vs standalone_eager [95% CI]:
+    supernet_eager    -0.121 [-0.221, -0.047]
+    cudagraph         +0.335 [+0.211, +0.484]
+    ort_cuda          +0.098 [+0.042, +0.169]
+    ort_trt           +0.106 [+0.042, +0.179]
+  speed-up standalone_eager/mode (median over architectures [range]) and Spearman rho(speed-up, blocks):
+    supernet_eager    x0.80 (0.74-0.86); rho -0.22
+    cudagraph         x9.04 (5.77-10.25); rho +0.07
+    ort_cuda          x3.78 (3.29-3.95); rho +0.20
+    ort_trt           x4.88 (4.08-5.45); rho +0.32
+  tau between modes (latency rankings): supernet_eager~standalone_eager 0.811; supernet_eager~cudagraph 0.491; supernet_eager~ort_cuda 0.754; supernet_eager~ort_trt 0.707; standalone_eager~cudagraph 0.604; standalone_eager~ort_cuda 0.842; standalone_eager~ort_trt 0.794; cudagraph~ort_cuda 0.710; cudagraph~ort_trt 0.716; ort_cuda~ort_trt 0.834
+  anchor (standalone_eager): 45 timings, median 3.829 ms; CV of per-round means 3.7% (validation sessions report this statistic)
+  readiness gate: passed in 16 of 16 rounds
+  failures logged: 199; re-measured after a resume: 199; still missing: 0 (see failures_full.txt)
+
+######## session rounds_graphs.csv: torch 2.5.1+cu124 CUDA 12.4 onnxruntime 1.20.2; recorded rounds [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]; modes ['cudagraph', 'ort_cuda', 'ort_cuda_graph', 'ort_trt', 'ort_trt_graph']
+== pool frozen42 (n=42): Kendall tau-b with median latency [95% CI over architectures]
+  cudagraph         median  0.457 ms (range 0.194-0.955; rounds per arch 15-15; per-arch CV over rounds 1.4%) | MACs 0.861 [0.76, 0.94] | blocks 0.843 [0.76, 0.91]
+  ort_cuda          median  1.064 ms (range 0.532-1.614; rounds per arch 15-15; per-arch CV over rounds 31.3%) | MACs 0.751 [0.59, 0.87] | blocks 0.946 [0.92, 0.96]
+  ort_cuda_graph    median  0.436 ms (range 0.192-0.895; rounds per arch 15-15; per-arch CV over rounds 2.4%) | MACs 0.863 [0.77, 0.93] | blocks 0.853 [0.76, 0.92]
+  ort_trt           median  0.822 ms (range 0.422-1.279; rounds per arch 15-15; per-arch CV over rounds 20.8%) | MACs 0.738 [0.57, 0.85] | blocks 0.910 [0.84, 0.95]
+  ort_trt_graph     median  0.396 ms (range 0.168-0.693; rounds per arch 15-15; per-arch CV over rounds 3.3%) | MACs 0.751 [0.64, 0.84] | blocks 0.768 [0.64, 0.86]
+  paired difference in MACs tau, CUDA Graph capture minus the same runtime without it [95% CI]:
+    ort_cuda_graph - ort_cuda: +0.111 [+0.043, +0.205]
+    ort_trt_graph - ort_trt: +0.014 [-0.064, +0.117]
+  tau between modes (latency rankings): cudagraph~ort_cuda 0.858; cudagraph~ort_cuda_graph 0.970; cudagraph~ort_trt 0.835; cudagraph~ort_trt_graph 0.807; ort_cuda~ort_cuda_graph 0.865; ort_cuda~ort_trt 0.889; ort_cuda~ort_trt_graph 0.758; ort_cuda_graph~ort_trt 0.837; ort_cuda_graph~ort_trt_graph 0.805; ort_trt~ort_trt_graph 0.814
+  deep-shallow pair (17 blocks, 219.8 M vs 5 blocks, 237.7 M; MACs ratio 0.92): latency ratio cudagraph 1.42, ort_cuda 2.49, ort_cuda_graph 1.40, ort_trt 2.14, ort_trt_graph 1.53
+== pool validation (n=58): Kendall tau-b with median latency [95% CI over architectures]
+  cudagraph         median  0.328 ms (range 0.196-0.650; rounds per arch 15-15; per-arch CV over rounds 2.3%) | MACs 0.868 [0.82, 0.91] | blocks 0.608 [0.46, 0.73] | eager-fitted predictor 0.456 [0.27, 0.61]
+  ort_cuda          median  0.702 ms (range 0.532-1.349; rounds per arch 15-15; per-arch CV over rounds 31.3%) | MACs 0.592 [0.43, 0.71] | blocks 0.888 [0.82, 0.93] | eager-fitted predictor 0.746 [0.62, 0.85]
+  ort_cuda_graph    median  0.310 ms (range 0.189-0.619; rounds per arch 15-15; per-arch CV over rounds 3.7%) | MACs 0.856 [0.79, 0.90] | blocks 0.617 [0.47, 0.73] | eager-fitted predictor 0.463 [0.27, 0.61]
+  ort_trt           median  0.550 ms (range 0.395-1.010; rounds per arch 15-15; per-arch CV over rounds 22.4%) | MACs 0.643 [0.52, 0.74] | blocks 0.800 [0.70, 0.87] | eager-fitted predictor 0.659 [0.51, 0.77]
+  ort_trt_graph     median  0.286 ms (range 0.166-0.544; rounds per arch 15-15; per-arch CV over rounds 3.2%) | MACs 0.757 [0.68, 0.82] | blocks 0.608 [0.44, 0.73] | eager-fitted predictor 0.489 [0.30, 0.65]
+  paired difference in MACs tau, CUDA Graph capture minus the same runtime without it [95% CI]:
+    ort_cuda_graph - ort_cuda: +0.264 [+0.148, +0.407]
+    ort_trt_graph - ort_trt: +0.114 [+0.032, +0.211]
+  tau between modes (latency rankings): cudagraph~ort_cuda 0.683; cudagraph~ort_cuda_graph 0.973; cudagraph~ort_trt 0.734; cudagraph~ort_trt_graph 0.826; ort_cuda~ort_cuda_graph 0.695; ort_cuda~ort_trt 0.843; ort_cuda~ort_trt_graph 0.656; ort_cuda_graph~ort_trt 0.741; ort_cuda_graph~ort_trt_graph 0.828; ort_trt~ort_trt_graph 0.729
+  anchor (cudagraph): 45 timings, median 0.462 ms; CV of per-round means 8.4% (validation sessions report this statistic)
+  readiness gate: passed in 16 of 16 rounds
+
+######## session rounds_torch.csv: torch 2.5.1+cu118 CUDA 11.8 onnxruntime 1.19.2; recorded rounds [1, 2, 3, 4, 5]; modes ['supernet_eager', 'standalone_eager', 'cudagraph']
+== pool frozen42 (n=42): Kendall tau-b with median latency [95% CI over architectures]
+  supernet_eager    median  4.896 ms (range 2.458-7.907; rounds per arch 5-5; per-arch CV over rounds 9.7%) | MACs 0.700 [0.54, 0.82] | blocks 0.914 [0.87, 0.95]
+  standalone_eager  median  3.806 ms (range 1.978-6.110; rounds per arch 5-5; per-arch CV over rounds 9.2%) | MACs 0.679 [0.51, 0.81] | blocks 0.888 [0.81, 0.94]
+  cudagraph         median  0.489 ms (range 0.203-1.003; rounds per arch 5-5; per-arch CV over rounds 3.6%) | MACs 0.823 [0.70, 0.91] | blocks 0.817 [0.73, 0.88]
+  paired difference in MACs tau, CUDA Graph capture minus the same runtime without it [95% CI]:
+    cudagraph - standalone_eager: +0.144 [+0.053, +0.242]
+  paired difference in MACs tau vs standalone_eager [95% CI]:
+    supernet_eager    +0.021 [-0.048, +0.097]
+    cudagraph         +0.144 [+0.053, +0.242]
+  speed-up standalone_eager/mode (median over architectures [range]) and Spearman rho(speed-up, blocks):
+    supernet_eager    x0.78 (0.70-0.90); rho -0.02
+    cudagraph         x8.05 (5.47-11.46); rho -0.15
+  tau between modes (latency rankings): supernet_eager~standalone_eager 0.877; supernet_eager~cudagraph 0.775; standalone_eager~cudagraph 0.768
+  deep-shallow pair (17 blocks, 219.8 M vs 5 blocks, 237.7 M; MACs ratio 0.92): latency ratio supernet_eager 3.19, standalone_eager 2.90, cudagraph 1.51
+== pool validation (n=58): Kendall tau-b with median latency [95% CI over architectures]
+  supernet_eager    median  3.281 ms (range 2.405-6.519; rounds per arch 5-5; per-arch CV over rounds 9.6%) | MACs 0.401 [0.22, 0.55] | blocks 0.887 [0.84, 0.92] | eager-fitted predictor 0.864 [0.80, 0.91]
+  standalone_eager  median  2.536 ms (range 1.919-5.059; rounds per arch 5-5; per-arch CV over rounds 9.7%) | MACs 0.471 [0.30, 0.60] | blocks 0.889 [0.85, 0.92] | eager-fitted predictor 0.787 [0.70, 0.86]
+  cudagraph         median  0.342 ms (range 0.205-0.708; rounds per arch 5-5; per-arch CV over rounds 3.7%) | MACs 0.816 [0.74, 0.87] | blocks 0.612 [0.47, 0.73] | eager-fitted predictor 0.481 [0.29, 0.63]
+  paired difference in MACs tau, CUDA Graph capture minus the same runtime without it [95% CI]:
+    cudagraph - standalone_eager: +0.345 [+0.209, +0.502]
+  paired difference in MACs tau vs standalone_eager [95% CI]:
+    supernet_eager    -0.070 [-0.146, -0.005]
+    cudagraph         +0.345 [+0.209, +0.502]
+  speed-up standalone_eager/mode (median over architectures [range]) and Spearman rho(speed-up, blocks):
+    supernet_eager    x0.80 (0.71-0.95); rho -0.09
+    cudagraph         x8.45 (5.89-10.97); rho +0.12
+  tau between modes (latency rankings): supernet_eager~standalone_eager 0.821; supernet_eager~cudagraph 0.491; standalone_eager~cudagraph 0.558
+  anchor (standalone_eager): 15 timings, median 3.888 ms; CV of per-round means 4.3% (validation sessions report this statistic)
+
+######## agreement between sessions (Kendall tau-b of median latencies; median ratio second/first)
+  supernet_eager    rounds_full.csv vs rounds_torch.csv (n=99): tau 0.878; ratio 1.028
+  standalone_eager  rounds_full.csv vs rounds_torch.csv (n=99): tau 0.851; ratio 1.024
+  cudagraph         rounds_full.csv vs rounds_graphs.csv (n=99): tau 0.983; ratio 0.990
+  cudagraph         rounds_full.csv vs rounds_torch.csv (n=99): tau 0.927; ratio 1.036
+  cudagraph         rounds_graphs.csv vs rounds_torch.csv (n=99): tau 0.926; ratio 1.050
+  ort_cuda          rounds_full.csv vs rounds_graphs.csv (n=99): tau 0.950; ratio 1.039
+  ort_trt           rounds_full.csv vs rounds_graphs.csv (n=99): tau 0.932; ratio 1.052

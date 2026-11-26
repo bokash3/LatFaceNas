@@ -1,0 +1,6 @@
+RTX 3080 Ti Laptop (second session) vs RTX 4060 Laptop: Kendall tau-b of median latencies; median ratio 4060/3080 Ti
+  supernet_eager    all 99: tau 0.864, ratio 0.81 | profiling 42: tau 0.900 | finalists 58: tau 0.816
+  standalone_eager  all 99: tau 0.887, ratio 0.81 | profiling 42: tau 0.902 | finalists 58: tau 0.843
+  cudagraph         all 99: tau 0.939, ratio 0.87 | profiling 42: tau 0.926 | finalists 58: tau 0.944
+  ort_cuda          all 99: tau 0.882, ratio 1.05 | profiling 42: tau 0.877 | finalists 58: tau 0.835
+  ort_trt           all 99: tau 0.825, ratio 1.05 | profiling 42: tau 0.791 | finalists 58: tau 0.797

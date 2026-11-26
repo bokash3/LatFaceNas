@@ -1,0 +1,20 @@
+PC-CPU supernet path vs exact-size networks (exploratory). Session 'full': 15 recorded rounds.
+anchor (supernet path): median 42.441 ms; CV of per-round means 81.6%
+
+== pool frozen42 (n=42)
+  supernet_eager    median  42.713 ms (range 7.85-150.15) | MACs tau-b 0.816 | blocks 0.809
+  standalone_eager  median  41.283 ms (range 7.49-141.25) | MACs tau-b 0.819 | blocks 0.821
+  paired difference in MACs tau-b, exact-size - supernet path: +0.002 [-0.021, +0.026]
+  supernet/exact latency ratio: median 1.023 (range 0.982-1.063); Spearman rho with blocks -0.17, with MACs -0.17
+  tau-b between the two paths: 0.979
+
+== pool validation (n=65)
+  supernet_eager    median  13.209 ms (range 7.65-85.55) | MACs tau-b 0.884 | blocks 0.858 | predictor 0.882
+  standalone_eager  median  12.245 ms (range 7.20-85.01) | MACs tau-b 0.875 | blocks 0.859 | predictor 0.874
+  paired difference in MACs tau-b, exact-size - supernet path: -0.010 [-0.031, +0.010]
+  paired difference in predictor tau-b, exact-size - supernet path: -0.008 [-0.028, +0.012]
+  supernet/exact latency ratio: median 1.053 (range 0.941-1.109); Spearman rho with blocks -0.65, with MACs -0.69
+  tau-b between the two paths: 0.969
+  reproduction of the article's PC-CPU session (supernet path, 65 archs): new/old median ratio 0.999 (range 0.937-1.061); tau-b 0.959
+
+Table 6 control b4d202d3f9d1 (fastest PC-CPU front member): supernet 8.627 ms, exact-size 8.055 ms, ratio 1.071

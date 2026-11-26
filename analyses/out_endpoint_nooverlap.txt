@@ -1,0 +1,5 @@
+Endpoint accuracies without pairs that involve an identity of the search pairs (137 architectures)
+  xqlfw  kept 3724 of 6000 pairs (1968 positive); accuracy change mean +0.33 points (range -1.23 to +1.58); tau-b(all pairs, kept pairs) 0.564
+  calfw  kept 3600 of 6000 pairs (1800 positive; folds 5-10); accuracy change mean +0.23 points (range -0.34 to +0.73); tau-b(all pairs, kept pairs) 0.750
+  cplfw  kept 3600 of 6000 pairs (1800 positive; folds 5-10); accuracy change mean -0.53 points (range -1.84 to +0.60); tau-b(all pairs, kept pairs) 0.809
+[saved] /sessions/rcw-01gslac4wxzzyzajswrqf1qp/mnt/LATFaceNAS_Final/results/stage2/endpoint_scores/endpoint_accuracy_nooverlap.csv

@@ -1,0 +1,68 @@
+{
+ "1.1_0.1": {
+  "signs": {
+   "lfw_heldout": "0",
+   "cfp_fp": "0",
+   "agedb_30": "-",
+   "xqlfw": "0",
+   "calfw": "0",
+   "cplfw": "-"
+  },
+  "rule": "MACs BETTER"
+ },
+ "1.1_1.0": {
+  "signs": {
+   "lfw_heldout": "0",
+   "cfp_fp": "0",
+   "agedb_30": "-",
+   "xqlfw": "0",
+   "calfw": "0",
+   "cplfw": "-"
+  },
+  "rule": "MACs BETTER"
+ },
+ "1.1_3.0": {
+  "signs": {
+   "lfw_heldout": "0",
+   "cfp_fp": "0",
+   "agedb_30": "-",
+   "xqlfw": "0",
+   "calfw": "0",
+   "cplfw": "-"
+  },
+  "rule": "MACs BETTER"
+ },
+ "1.5_0.1": {
+  "signs": {
+   "lfw_heldout": "0",
+   "cfp_fp": "0",
+   "agedb_30": "-",
+   "xqlfw": "0",
+   "calfw": "-",
+   "cplfw": "-"
+  },
+  "rule": "MACs BETTER"
+ },
+ "1.5_1.0": {
+  "signs": {
+   "lfw_heldout": "0",
+   "cfp_fp": "0",
+   "agedb_30": "-",
+   "xqlfw": "0",
+   "calfw": "-",
+   "cplfw": "-"
+  },
+  "rule": "MACs BETTER"
+ },
+ "1.5_3.0": {
+  "signs": {
+   "lfw_heldout": "0",
+   "cfp_fp": "0",
+   "agedb_30": "-",
+   "xqlfw": "0",
+   "calfw": "-",
+   "cplfw": "-"
+  },
+  "rule": "MACs BETTER"
+ }
+}

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this repository."
+title: "LAT-FaceNAS: code, measurements and analysis"
+version: 1.0.0
+date-released: 2026-11-26
+license: MIT
+repository-code: "https://github.com/bokash3/LatFaceNas"
+authors:
+  - family-names: Bokash
+    given-names: Mohammed
+    email: bokash3@gmail.com
+  - family-names: Almaktari
+    given-names: Amani
+  - family-names: Humbe
+    given-names: Vikas T.
+keywords:
+  - face recognition
+  - neural architecture search
+  - latency prediction
+  - hardware-aware deep learning
+preferred-citation:
+  type: article
+  title: "LAT-FaceNAS: matched searches for real-time face recognition on four hardware-runtime targets show latency predictors help only where MACs mis-rank latency"
+  authors:
+    - family-names: Bokash
+      given-names: Mohammed
+    - family-names: Almaktari
+      given-names: Amani
+    - family-names: Humbe
+      given-names: Vikas T.
+  year: 2026

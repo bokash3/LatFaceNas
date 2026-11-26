@@ -1,0 +1,221 @@
+{
+  "cache_version": "latfacenas-stage10-full-accuracy-v1.0",
+  "context": {
+    "eval_version": "latfacenas-stage10-full-accuracy-v1.0",
+    "checkpoint_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+    "lfw_sha256": "dab373a25460a36f81aab8517d18b9050e9e2e3ea48530d4265234c8aed1f291",
+    "cfp_fp_sha256": "1618df863e8599cfe27e00045f436125f7792d3f2b8f9e51b47d99cc99e32b6e",
+    "agedb_30_sha256": "3220b30d2ce790f643d48f068c9da38ddb8f73f07a177a1878411c46478a7da8",
+    "bn_batches": 200,
+    "bn_seed": 2025,
+    "recal_batch_size": 128,
+    "eval_batch_size": 256,
+    "benchmarks": [
+      "LFW",
+      "CFP-FP",
+      "AgeDB-30"
+    ]
+  },
+  "entries": {
+    "72760796837ee2f5853bc0c00ec88524182793a29e4dcae45bcebb4ae7a593d2": {
+      "LFW": 98.766667,
+      "CFP-FP": 82.685714,
+      "AgeDB-30": 92.233333
+    },
+    "974bdf87a518dc8735d6578815ae881c3256cbe089057157a446e1c7ef2a0874": {
+      "LFW": 98.7,
+      "CFP-FP": 82.257143,
+      "AgeDB-30": 91.933333
+    },
+    "534deaf9a404b37e78468cd7c52edacaf16ec2282703520fc8bf32d2fbe736e0": {
+      "LFW": 98.65,
+      "CFP-FP": 82.557143,
+      "AgeDB-30": 92.05
+    },
+    "c3fed1b52b2508cc6daa107d959b951b7935b83d0528b4693aabe7f0d316b6b3": {
+      "LFW": 98.8,
+      "CFP-FP": 82.571429,
+      "AgeDB-30": 91.916667
+    },
+    "ec0170fcaba59db5c0b1e8c5fae72d15f41f8c79565697f5512359bcba9fcae8": {
+      "LFW": 98.75,
+      "CFP-FP": 82.342857,
+      "AgeDB-30": 92.233333
+    },
+    "0097a943437eb9083dc12b3f9f4c6e25fa16ff5ef3bbc196cd6a6362188d2000": {
+      "LFW": 98.783333,
+      "CFP-FP": 82.8,
+      "AgeDB-30": 92.35
+    },
+    "b4d202d3f9d1e85aef88bea007257b55d2ab13cac0ee1fe7af9281972173e9ac": {
+      "LFW": 98.833333,
+      "CFP-FP": 82.628571,
+      "AgeDB-30": 92.183333
+    },
+    "7f7d994d453ef1b6e1f5986bf06c0890b740a4430364e0e4f281cefd1e869e68": {
+      "LFW": 98.883333,
+      "CFP-FP": 82.6,
+      "AgeDB-30": 91.983333
+    },
+    "0d236ba793b16b13526ab629f525dd6615ebfd5661e28a4fda8b517b7f0ad66d": {
+      "LFW": 98.883333,
+      "CFP-FP": 82.942857,
+      "AgeDB-30": 92.15
+    },
+    "4f2ef3f75b0c146c23942038ccf3d31abe1ea0c29a70db95f8e629e13e993c1c": {
+      "LFW": 98.933333,
+      "CFP-FP": 82.7,
+      "AgeDB-30": 92.4
+    },
+    "5149fa4ffd2ab92a1a72a3262be627afbf0a74e841aaf45c44e4359a1af1b024": {
+      "LFW": 98.833333,
+      "CFP-FP": 82.857143,
+      "AgeDB-30": 92.133333
+    },
+    "61347d2cdb7d08086a0f38d1cbed8859d077214f98f12847d3be8a5c8f75279c": {
+      "LFW": 98.75,
+      "CFP-FP": 82.885714,
+      "AgeDB-30": 92.016667
+    },
+    "ae799cfc1e135b1f0bde207840153f08092a65cdae58eb6994faf05214293091": {
+      "LFW": 98.9,
+      "CFP-FP": 82.628571,
+      "AgeDB-30": 92.133333
+    },
+    "4260e5d599e0d371dbbd6e1a85074d1f68a1a8dc5614a1606fa5d4b953d05d21": {
+      "LFW": 98.983333,
+      "CFP-FP": 81.985714,
+      "AgeDB-30": 92.383333
+    },
+    "c4ac3dbd5106578eb94358661aba2fc41d055884e752217bf772a51f99f0c857": {
+      "LFW": 99.016667,
+      "CFP-FP": 82.8,
+      "AgeDB-30": 92.433333
+    },
+    "02b1f063933d0943569c2b93093cabff8942e897e9f96d12136f90ce56298228": {
+      "LFW": 98.85,
+      "CFP-FP": 83.7,
+      "AgeDB-30": 92.15
+    },
+    "bc6f666b5a6bbbf0b172fdb03960603468b263ad98531000f6c12264e2f99f18": {
+      "LFW": 99.1,
+      "CFP-FP": 84.342857,
+      "AgeDB-30": 92.716667
+    },
+    "dfbbc7c27e8b7019e49c216f083febc2972cdc39e9819f6bac187f80fd99bdc9": {
+      "LFW": 98.716667,
+      "CFP-FP": 83.2,
+      "AgeDB-30": 92.35
+    },
+    "695c90b96079bfea19e0eedb0f3937f66696d6af31746ff3fd7020eb2db1f82b": {
+      "LFW": 98.8,
+      "CFP-FP": 82.757143,
+      "AgeDB-30": 92.65
+    },
+    "3d25b07d548de90fa1fd8abfa37511887298771c55240aa597df1982ee95e361": {
+      "LFW": 98.85,
+      "CFP-FP": 83.357143,
+      "AgeDB-30": 92.133333
+    },
+    "843df9c2f2e225b56e2379605adb75ad0a13a083fbb29c79471f918e5bb3547a": {
+      "LFW": 99.216667,
+      "CFP-FP": 84.585714,
+      "AgeDB-30": 92.733333
+    },
+    "35d27f8ff16307e1d2b29f63f4dc800367c2df924b66a99c1ae7fe6257581b77": {
+      "LFW": 99.0,
+      "CFP-FP": 84.228571,
+      "AgeDB-30": 92.766667
+    },
+    "6f7822966abc4fd1877626d58b5398efc675d9672fad7dc9292476427d8a5139": {
+      "LFW": 98.8,
+      "CFP-FP": 83.857143,
+      "AgeDB-30": 92.983333
+    },
+    "60837cb5b5d9ac37cabbad3e2f011d7cfae52813801781fb9dce51d81efec487": {
+      "LFW": 99.083333,
+      "CFP-FP": 84.342857,
+      "AgeDB-30": 92.966667
+    },
+    "a6cabfc0cd58dd63bf2ca409679eb9ef13b78c7b3d130e0ca9dddd10b34a2ae4": {
+      "LFW": 99.033333,
+      "CFP-FP": 83.757143,
+      "AgeDB-30": 93.0
+    },
+    "6df909a9670fe561fb7b70e9bab30dc78f43400dda3b9a92aa17bd5d3764ca7f": {
+      "LFW": 99.033333,
+      "CFP-FP": 83.985714,
+      "AgeDB-30": 93.05
+    },
+    "a595ef75f5dd6ef946b491e6e861211fba85263f6338317fc9c568288a25acc1": {
+      "LFW": 98.916667,
+      "CFP-FP": 83.871429,
+      "AgeDB-30": 93.016667
+    },
+    "03181264f0b5be268e6a7839b2e0e1fd2ff9f931869d21f397d14fe691ee42e2": {
+      "LFW": 99.066667,
+      "CFP-FP": 84.328571,
+      "AgeDB-30": 92.783333
+    },
+    "3b7c32817ca4972c54ecad3154b999fe4420e69f3d414231154c26e344727a3d": {
+      "LFW": 99.05,
+      "CFP-FP": 85.542857,
+      "AgeDB-30": 92.95
+    },
+    "3acd4f07413e502fa26fafd35a4cba856478722e1da428d83dc602105d97593b": {
+      "LFW": 99.016667,
+      "CFP-FP": 84.871429,
+      "AgeDB-30": 93.133333
+    },
+    "36de5521b74f93ae4a6e156900d3a7a91848b07fbf3227db78ea05c70f4fc912": {
+      "LFW": 99.116667,
+      "CFP-FP": 85.557143,
+      "AgeDB-30": 93.433333
+    },
+    "91c6fbd735dc609d44ae0346dc29c5d77d2e594fdb030729c669c2f0f7d3561f": {
+      "LFW": 99.166667,
+      "CFP-FP": 87.9,
+      "AgeDB-30": 94.15
+    },
+    "9939a242f6e4f8b7c4b56751aa921e8dcbe3dcbb2afc1051b0b17886dfdf87c4": {
+      "LFW": 99.266667,
+      "CFP-FP": 88.114286,
+      "AgeDB-30": 93.95
+    },
+    "97eed46e4ad772ae0ef3482ec91dc8e8c0126835b1bf7d991e3b58b10fade47e": {
+      "LFW": 99.2,
+      "CFP-FP": 86.028571,
+      "AgeDB-30": 93.316667
+    },
+    "0607dd9aa4c3cb818f391fcd53a95af2e5bc76dbe09fadaf23cf11a385f93fa1": {
+      "LFW": 99.3,
+      "CFP-FP": 87.614286,
+      "AgeDB-30": 93.95
+    },
+    "2e0b15d75f29db9936f4a3438f4a7ff6823b5b29bc288b982c07fc29de759906": {
+      "LFW": 99.133333,
+      "CFP-FP": 88.214286,
+      "AgeDB-30": 94.116667
+    },
+    "2dd8d4f4a2164bcc170b6981e3c585c04527a5ed335b1ee8751f92d260c4c2c8": {
+      "LFW": 99.283333,
+      "CFP-FP": 87.428571,
+      "AgeDB-30": 93.416667
+    },
+    "d9f3b2c7ec8d03dabec8518670bcca24129529407b368a634e64cf4ed62352fa": {
+      "LFW": 99.233333,
+      "CFP-FP": 85.942857,
+      "AgeDB-30": 93.316667
+    },
+    "890b23151d22c46d9f40d633ea3db7e020ec070b5b9881267f4412d94f3adea1": {
+      "LFW": 99.283333,
+      "CFP-FP": 88.742857,
+      "AgeDB-30": 94.183333
+    },
+    "4231af501ec6ec67753c984d559f4bd07a3dac82ab954ebaefbc1f360290a6f3": {
+      "LFW": 99.15,
+      "CFP-FP": 86.914286,
+      "AgeDB-30": 93.416667
+    }
+  }
+}

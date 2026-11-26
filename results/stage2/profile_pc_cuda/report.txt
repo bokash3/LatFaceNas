@@ -1,0 +1,12 @@
+PC-CUDA clocks and launch-bound test (exploratory). GPU NVIDIA GeForce RTX 3080 Ti Laptop GPU; torch 2.5.1+cu124, CUDA 12.4; Windows-10-10.0.26300-SP0
+
+[clocks] standalone_eager  n=42: wall/event ratio median 1.0000 (range 1.0000-1.0000); tau-b(event, wall) 1.000; MACs tau-b event 0.654 / wall 0.654
+
+[clocks] cudagraph         n=42: wall/event ratio median 1.0000 (range 1.0000-1.0001); tau-b(event, wall) 1.000; MACs tau-b event 0.865 / wall 0.865
+
+[launch] exact-size eager, 42 profiling architectures: CPU dispatch time / eager latency median 1.00 (range 0.87-1.17); graph latency / eager latency median 0.11 (range 0.07-0.16)
+[launch] aten operators per forward pass 71-203; eager latency = 0.433 ms + 29.0 us x operators (R^2 0.957); (eager - graph) per operator median 28.8 us
+[launch] tau-b with eager latency: MACs 0.598, blocks 0.878, operators 0.878, CPU dispatch time 0.791; with graph latency: MACs 0.858, blocks 0.843
+[launch] kernels per forward pass 59-183; tau-b(kernels, eager latency) 0.823; eager latency = 0.535 ms + 32.3 us x kernels (R^2 0.946); (eager - graph) per kernel median 33.1 us (range 28.3-46.3)
+[pair] deep    smallkernel_deep (17 blocks, 219.8 M): eager 6.798 ms, graph 0.485 ms, CPU dispatch 6.067 ms, operators 203, kernels 173
+[pair] shallow shallow_bigk_hight (5 blocks, 237.7 M): eager 2.123 ms, graph 0.342 ms, CPU dispatch 2.376 ms, operators 71, kernels 63

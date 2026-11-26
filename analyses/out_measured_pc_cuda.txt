@@ -1,0 +1,30 @@
+target pc_cuda: 58 architectures measured | front sizes: macs_s1337=10, macs_s2027=13, macs_s3141=11, model_s1337=9, model_s2027=9, model_s3141=6
+
+== HV(model) - HV(MACs) on MEASURED latency, in % of HV(MACs); [95% CI over round resamples]
+  lfw_heldout  s1337:  +46.9 [ +38.5, +55.2]  s2027:   -1.6 [  -3.3,  +1.7]  s3141:  +15.8 [ +11.9, +20.5]  | pooled  +20.4 [ +17.7, +24.2] -> 0
+               coverage (non-dominated share) model/MACs: s1337: 1.00/0.00  s2027: 1.00/0.50  s3141: 0.67/0.20
+  cfp_fp       s1337:  +92.5 [ +76.8,+112.0]  s2027:  -16.2 [ -20.0, -11.9]  s3141:  +15.5 [ +10.2, +27.0]  | pooled  +30.6 [ +24.9, +39.5] -> 0
+               coverage (non-dominated share) model/MACs: s1337: 1.00/0.00  s2027: 0.62/0.62  s3141: 0.80/0.17
+  agedb_30     s1337:  +76.0 [ +64.5, +88.1]  s2027:  +28.3 [ +20.6, +34.3]  s3141:  +16.6 [ +12.8, +22.6]  | pooled  +40.3 [ +36.2, +45.7] -> +
+               coverage (non-dominated share) model/MACs: s1337: 1.00/0.00  s2027: 1.00/0.38  s3141: 1.00/0.17
+  xqlfw        s1337:  +43.2 [ +36.9, +48.4]  s2027:   +6.0 [  +1.3,  +9.5]  s3141:  +11.1 [  +6.9, +14.6]  | pooled  +20.1 [ +17.3, +21.8] -> +
+               coverage (non-dominated share) model/MACs: s1337: 0.83/0.67  s2027: 0.50/0.67  s3141: 1.00/0.50
+  calfw        s1337:  +34.9 [ +32.3, +44.3]  s2027:  +19.8 [ +13.4, +28.9]  s3141:  +24.5 [ +19.8, +30.2]  | pooled  +26.4 [ +23.8, +31.4] -> +
+               coverage (non-dominated share) model/MACs: s1337: 1.00/0.25  s2027: 1.00/0.14  s3141: 1.00/0.00
+  cplfw        s1337:  +50.3 [ +41.2, +61.0]  s2027:   +1.0 [  -3.9,  +4.7]  s3141:  +20.8 [ +15.9, +29.1]  | pooled  +24.0 [ +20.1, +29.5] -> +
+               coverage (non-dominated share) model/MACs: s1337: 1.00/0.00  s2027: 0.83/0.71  s3141: 0.80/0.33
+  lfw_full     s1337:  +30.4 [ +26.4, +35.9]  s2027:   +5.0 [  +2.6,  +7.6]  s3141:  +15.9 [ +12.7, +19.9]  | pooled  +17.1 [ +15.4, +19.7] -> +   (continuity only)
+               coverage (non-dominated share) model/MACs: s1337: 1.00/0.00  s2027: 0.67/0.44  s3141: 1.00/0.14
+
+== Claim rule on pc_cuda: '+' on 4 primary endpoints, '-' on 0 -> LATENCY MODEL BETTER
+
+== Secondary: tie-rule regret over the whole pool (mean over 60 thresholds; MACs | latency model)
+  lfw_heldout  MACs 18.80% (42/60)  |  model  0.00% (0/60)
+  cfp_fp       MACs 12.67% (25/60)  |  model  0.00% (0/60)
+  agedb_30     MACs 13.05% (34/60)  |  model  0.00% (0/60)
+  xqlfw        MACs  6.08% (22/60)  |  model  0.00% (0/60)
+  calfw        MACs 16.12% (38/60)  |  model  0.00% (0/60)
+  cplfw        MACs 16.35% (41/60)  |  model  0.00% (0/60)
+  lfw_full     MACs 18.98% (50/60)  |  model  0.00% (0/60)
+
+== Reproducibility vs stage05 (9 common architectures): new/old median ratio mean 0.971 (range 0.904-1.013); rank tau 0.78

@@ -1,0 +1,5 @@
+42 macs range 78.361088 749.289472 min_res unique [14.]
+Phone-GPU nested tau 0.895 {'nnls': 42} 628s
+Phone-CPU nested tau 0.974 {'nnls': 42} 656s
+PC-CPU nested tau 0.902 {'nnls': 42} 668s
+PC-CUDA nested tau 0.872 {'ridge': 42} 670s

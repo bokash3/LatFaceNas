@@ -1,0 +1,28 @@
+session rounds_graphs.csv: 58 PC-CUDA finalists; fronts and accuracies of the article, latencies of this session
+
+== cudagraph (15 rounds): HV(predictor-guided) - HV(MACs-guided), % of HV(MACs-guided)
+  lfw_heldout  -3.3/-27.9/-3.7 | pooled -11.6 [-12.3, -11.2] -> -
+  cfp_fp       +11.4/-40.1/-1.0 | pooled -9.9 [-10.2, -9.5] -> 0
+  agedb_30     +12.5/-12.6/-4.5 | pooled -1.6 [-2.1, -1.2] -> 0
+  xqlfw        +0.2/-16.9/-3.9 | pooled -6.9 [-7.5, -6.5] -> 0
+  calfw        -0.1/-9.3/+4.2 | pooled -1.7 [-2.5, -1.4] -> 0
+  cplfw        -8.9/-27.9/+4.1 | pooled -10.9 [-11.3, -10.6] -> 0
+  rule: '+' on 0, '-' on 1 -> NO DIFFERENCE
+
+== ort_cuda_graph (15 rounds): HV(predictor-guided) - HV(MACs-guided), % of HV(MACs-guided)
+  lfw_heldout  -2.3/-27.5/-3.2 | pooled -11.0 [-11.5, -10.4] -> -
+  cfp_fp       +13.3/-39.5/-0.7 | pooled -9.0 [-9.5, -8.6] -> 0
+  agedb_30     +14.3/-11.9/-4.2 | pooled -0.6 [-1.1, -0.1] -> 0
+  xqlfw        +1.7/-16.5/-4.1 | pooled -6.3 [-6.7, -5.9] -> 0
+  calfw        +0.9/-9.0/+3.9 | pooled -1.4 [-1.9, -0.9] -> 0
+  cplfw        -7.9/-27.5/+4.6 | pooled -10.3 [-10.7, -9.9] -> 0
+  rule: '+' on 0, '-' on 1 -> NO DIFFERENCE
+
+== ort_trt_graph (15 rounds): HV(predictor-guided) - HV(MACs-guided), % of HV(MACs-guided)
+  lfw_heldout  +0.2/-27.5/-14.5 | pooled -14.0 [-15.3, -12.1] -> 0
+  cfp_fp       +21.6/-35.4/-11.9 | pooled -8.6 [-9.4, -7.6] -> 0
+  agedb_30     +17.4/-1.5/-12.3 | pooled +1.2 [+0.1, +2.8] -> 0
+  xqlfw        +5.0/-9.0/-13.6 | pooled -5.9 [-6.8, -4.2] -> 0
+  calfw        -3.4/-3.0/-9.0 | pooled -5.1 [-6.6, -3.4] -> -
+  cplfw        -4.0/-23.2/-7.3 | pooled -11.5 [-12.4, -10.4] -> -
+  rule: '+' on 0, '-' on 2 -> MACs BETTER

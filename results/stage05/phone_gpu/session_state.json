@@ -1,0 +1,9 @@
+﻿{
+    "schema_version":  "latfacenas-phone-final-validation-state-v1",
+    "status":  "COMPLETE",
+    "original_session_start":  "2026-09-28T18:27:54.5455713+05:30",
+    "updated_at":  "2026-09-28T20:16:44.4565369+05:30",
+    "context_json":  "{\"protocol_version\":\"latfacenas-final-hardware-validation-v1.0\",\"device\":\"Phone-GPU\",\"manifest_sha256\":\"15045d5dcb25423ccabd0d11ddd6811635be2a59c44f8e2827d7cbabcc3872ed\",\"architecture_source_sha256\":\"c5b9af253bd963dd59acb02b7d47adba2dc0df719ab0e27ad2d8111a2d004f9d\",\"candidate_count\":10,\"fixed_anchor_arch_id\":\"5776f7f65fad74c785d478c5c34f38ce71094d1a69d173c3d53d9cd502b90352\",\"recorded_rounds\":15,\"burn_in_rounds\":1,\"base_seed\":2025,\"warmup_runs\":20,\"warmup_min_secs\":0.5,\"timed_runs\":200,\"min_secs\":5,\"threads\":null,\"ap_max_c\":39,\"skin_max_c\":36.5,\"gate_sample_sec\":5,\"gate_consecutive_samples\":3,\"gate_settle_sec\":10,\"gate_max_wait_sec\":900,\"tau_tolerance\":0.05,\"min_agreement\":0.8,\"bootstrap_reps\":10000,\"bootstrap_seed\":2025}",
+    "completed_burn_in_rounds":  1,
+    "completed_recorded_rounds":  15
+}

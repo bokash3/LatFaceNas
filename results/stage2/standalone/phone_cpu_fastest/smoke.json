@@ -1,0 +1,23 @@
+{
+ "name": "phone_cpu_fastest",
+ "arch_id": "72760796837ee2f5853bc0c00ec88524182793a29e4dcae45bcebb4ae7a593d2",
+ "status": "ok",
+ "error": null,
+ "equivalence": {
+  "eval": 0.0,
+  "train": 0.0,
+  "ok": true
+ },
+ "mobilefacenet_builder": {
+  "standalone_mfn_params": 1201536,
+  "teacher_mfn_params": 1201536,
+  "ok": true
+ },
+ "params": 614144,
+ "micro_batch": 512,
+ "accum": 1,
+ "peak_gpu_mem_gb": 6.18,
+ "gpu_total_gb": 17.18,
+ "img_per_s": 3404.5,
+ "est_hours_24_epochs": 11.4
+}

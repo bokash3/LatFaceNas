@@ -1,0 +1,23 @@
+{
+ "name": "pc_cuda_median_latency",
+ "arch_id": "6f7822966abc4fd1877626d58b5398efc675d9672fad7dc9292476427d8a5139",
+ "status": "ok",
+ "error": null,
+ "equivalence": {
+  "eval": 0.0,
+  "train": 0.0,
+  "ok": true
+ },
+ "mobilefacenet_builder": {
+  "standalone_mfn_params": 1201536,
+  "teacher_mfn_params": 1201536,
+  "ok": true
+ },
+ "params": 1123328,
+ "micro_batch": 512,
+ "accum": 1,
+ "peak_gpu_mem_gb": 10.88,
+ "gpu_total_gb": 17.18,
+ "img_per_s": 1195.5,
+ "est_hours_24_epochs": 32.5
+}

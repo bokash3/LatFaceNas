@@ -1,0 +1,360 @@
+{
+ "protocol": "stage2/PROTOCOL.md sections 6 and 9",
+ "mobilefacenet_teacher": {
+  "name": "mobilefacenet_teacher",
+  "checkpoint": "D:\\hardware_aware_FR\\checkpoints\\epoch_23.pt",
+  "note": "stand-alone teacher, last epoch of the 24-epoch recipe; best.pt is NOT used (selected on LFW)"
+ },
+ "selection": [
+  {
+   "name": "pc_cuda_fastest",
+   "target": "pc_cuda",
+   "role": "fastest",
+   "arch_id": "a595ef75f5dd6ef946b491e6e861211fba85263f6338317fc9c568288a25acc1",
+   "arch": {
+    "depths": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "t": [
+     [
+      6
+     ],
+     [
+      4
+     ],
+     [
+      6
+     ],
+     [
+      6
+     ],
+     [
+      6
+     ]
+    ],
+    "k": [
+     [
+      7
+     ],
+     [
+      7
+     ],
+     [
+      7
+     ],
+     [
+      7
+     ],
+     [
+      7
+     ]
+    ]
+   },
+   "macs_m": 226.85696,
+   "n_blocks": 5,
+   "stage05_median_ms": 2.297683,
+   "inherited_mean6": 86.7792
+  },
+  {
+   "name": "pc_cuda_median_latency",
+   "target": "pc_cuda",
+   "role": "median_latency",
+   "arch_id": "6f7822966abc4fd1877626d58b5398efc675d9672fad7dc9292476427d8a5139",
+   "arch": {
+    "depths": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "t": [
+     [
+      6
+     ],
+     [
+      6
+     ],
+     [
+      4
+     ],
+     [
+      6
+     ],
+     [
+      6
+     ]
+    ],
+    "k": [
+     [
+      7
+     ],
+     [
+      5
+     ],
+     [
+      7
+     ],
+     [
+      3
+     ],
+     [
+      7
+     ]
+    ]
+   },
+   "macs_m": 219.104768,
+   "n_blocks": 5,
+   "stage05_median_ms": 2.410888,
+   "inherited_mean6": 86.7147
+  },
+  {
+   "name": "pc_cuda_most_accurate",
+   "target": "pc_cuda",
+   "role": "most_accurate",
+   "arch_id": "890b23151d22c46d9f40d633ea3db7e020ec070b5b9881267f4412d94f3adea1",
+   "arch": {
+    "depths": [
+     2,
+     2,
+     5,
+     2,
+     1
+    ],
+    "t": [
+     [
+      4,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4,
+      2,
+      4,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6
+     ]
+    ],
+    "k": [
+     [
+      3,
+      7
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      5,
+      5,
+      5,
+      5,
+      3
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      7
+     ]
+    ]
+   },
+   "macs_m": 368.1024,
+   "n_blocks": 12,
+   "stage05_median_ms": 5.398751,
+   "inherited_mean6": 89.0183
+  },
+  {
+   "name": "phone_cpu_fastest",
+   "target": "phone_cpu",
+   "role": "fastest",
+   "arch_id": "72760796837ee2f5853bc0c00ec88524182793a29e4dcae45bcebb4ae7a593d2",
+   "arch": {
+    "depths": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "t": [
+     [
+      2
+     ],
+     [
+      2
+     ],
+     [
+      2
+     ],
+     [
+      2
+     ],
+     [
+      2
+     ]
+    ],
+    "k": [
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ]
+    ]
+   },
+   "macs_m": 78.361088,
+   "n_blocks": 5,
+   "stage05_median_ms": 3.94422,
+   "inherited_mean6": 86.113
+  },
+  {
+   "name": "phone_cpu_median_latency",
+   "target": "phone_cpu",
+   "role": "median_latency",
+   "arch_id": "bc6f666b5a6bbbf0b172fdb03960603468b263ad98531000f6c12264e2f99f18",
+   "arch": {
+    "depths": [
+     1,
+     1,
+     3,
+     1,
+     1
+    ],
+    "t": [
+     [
+      2
+     ],
+     [
+      2
+     ],
+     [
+      2,
+      4,
+      2
+     ],
+     [
+      2
+     ],
+     [
+      2
+     ]
+    ],
+    "k": [
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      3,
+      7,
+      5
+     ],
+     [
+      3
+     ],
+     [
+      7
+     ]
+    ]
+   },
+   "macs_m": 123.569664,
+   "n_blocks": 7,
+   "stage05_median_ms": 5.41484,
+   "inherited_mean6": 86.8417
+  },
+  {
+   "name": "phone_cpu_most_accurate",
+   "target": "phone_cpu",
+   "role": "most_accurate",
+   "arch_id": "2e0b15d75f29db9936f4a3438f4a7ff6823b5b29bc288b982c07fc29de759906",
+   "arch": {
+    "depths": [
+     4,
+     1,
+     4,
+     2,
+     1
+    ],
+    "t": [
+     [
+      2,
+      2,
+      4,
+      6
+     ],
+     [
+      4
+     ],
+     [
+      6,
+      4,
+      2,
+      6
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      6
+     ]
+    ],
+    "k": [
+     [
+      5,
+      7,
+      3,
+      7
+     ],
+     [
+      5
+     ],
+     [
+      3,
+      5,
+      3,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      5
+     ]
+    ]
+   },
+   "macs_m": 334.271232,
+   "n_blocks": 12,
+   "stage05_median_ms": 13.6354,
+   "inherited_mean6": 88.6147
+  }
+ ]
+}

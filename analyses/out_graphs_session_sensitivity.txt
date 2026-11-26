@@ -1,0 +1,21 @@
+== all 15 rounds
+  frozen42   MACs tau: cudagraph 0.861  ort_cuda 0.751  ort_cuda_graph 0.863  ort_trt 0.738  ort_trt_graph 0.751
+     ort_cuda_graph - ort_cuda: +0.111 [+0.043, +0.205]
+     ort_trt_graph - ort_trt: +0.014 [-0.064, +0.117]
+  validation MACs tau: cudagraph 0.868  ort_cuda 0.592  ort_cuda_graph 0.856  ort_trt 0.643  ort_trt_graph 0.757
+     ort_cuda_graph - ort_cuda: +0.264 [+0.150, +0.399]
+     ort_trt_graph - ort_trt: +0.114 [+0.035, +0.212]
+== without rounds 1-2
+  frozen42   MACs tau: cudagraph 0.861  ort_cuda 0.751  ort_cuda_graph 0.863  ort_trt 0.733  ort_trt_graph 0.747
+     ort_cuda_graph - ort_cuda: +0.111 [+0.038, +0.211]
+     ort_trt_graph - ort_trt: +0.014 [-0.065, +0.113]
+  validation MACs tau: cudagraph 0.869  ort_cuda 0.607  ort_cuda_graph 0.860  ort_trt 0.655  ort_trt_graph 0.760
+     ort_cuda_graph - ort_cuda: +0.253 [+0.135, +0.393]
+     ort_trt_graph - ort_trt: +0.105 [+0.027, +0.199]
+== without rounds 1-2 and 7-8
+  frozen42   MACs tau: cudagraph 0.861  ort_cuda 0.744  ort_cuda_graph 0.868  ort_trt 0.726  ort_trt_graph 0.751
+     ort_cuda_graph - ort_cuda: +0.123 [+0.050, +0.224]
+     ort_trt_graph - ort_trt: +0.026 [-0.052, +0.120]
+  validation MACs tau: cudagraph 0.868  ort_cuda 0.607  ort_cuda_graph 0.858  ort_trt 0.659  ort_trt_graph 0.758
+     ort_cuda_graph - ort_cuda: +0.252 [+0.131, +0.393]
+     ort_trt_graph - ort_trt: +0.099 [+0.020, +0.195]

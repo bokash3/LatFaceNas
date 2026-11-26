@@ -1,0 +1,24 @@
+{
+ "name": "pc_cuda_fastest",
+ "arch_id": "a595ef75f5dd6ef946b491e6e861211fba85263f6338317fc9c568288a25acc1",
+ "status": "ok",
+ "error": null,
+ "equivalence": {
+  "eval": 0.0,
+  "train": 0.0,
+  "ok": true
+ },
+ "mobilefacenet_builder": {
+  "standalone_mfn_params": 1201536,
+  "teacher_mfn_params": 1201536,
+  "ok": true
+ },
+ "params": 1211264,
+ "micro_batch": 256,
+ "accum": 2,
+ "peak_gpu_mem_gb": 5.85,
+ "peak_gpu_reserved_gb": 7.7,
+ "gpu_total_gb": 17.18,
+ "img_per_s": 1091.7,
+ "est_hours_24_epochs": 35.6
+}

@@ -1,0 +1,230 @@
+{
+ "pareto": [
+  {
+   "name": "MobileFaceNet",
+   "macs_m": 221.16,
+   "arch": {
+    "competitor": "MobileFaceNet",
+    "macs_m": 221.16,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "PocketNetS-128",
+   "macs_m": 283.54,
+   "arch": {
+    "competitor": "PocketNetS-128",
+    "macs_m": 283.54,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "PocketNetS-256",
+   "macs_m": 283.61,
+   "arch": {
+    "competitor": "PocketNetS-256",
+    "macs_m": 283.61,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "PocketNetM-128",
+   "macs_m": 538.22,
+   "arch": {
+    "competitor": "PocketNetM-128",
+    "macs_m": 538.22,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "PocketNetM-256",
+   "macs_m": 538.28,
+   "arch": {
+    "competitor": "PocketNetM-256",
+    "macs_m": 538.28,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "EdgeFace-XXS",
+   "macs_m": 46.76,
+   "arch": {
+    "competitor": "EdgeFace-XXS",
+    "macs_m": 46.76,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "EdgeFace-XS",
+   "macs_m": 76.08,
+   "arch": {
+    "competitor": "EdgeFace-XS",
+    "macs_m": 76.08,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "EdgeFace-S",
+   "macs_m": 151.92,
+   "arch": {
+    "competitor": "EdgeFace-S",
+    "macs_m": 151.92,
+    "depths": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "name": "control_fastest_b4d202d3f9d1",
+   "macs_m": 83.491584,
+   "arch": {
+    "depths": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "t": [
+     [
+      2
+     ],
+     [
+      2
+     ],
+     [
+      2
+     ],
+     [
+      2
+     ],
+     [
+      4
+     ]
+    ],
+    "k": [
+     [
+      5
+     ],
+     [
+      3
+     ],
+     [
+      3
+     ],
+     [
+      5
+     ],
+     [
+      3
+     ]
+    ]
+   }
+  },
+  {
+   "name": "control_most_accurate_843df9c2f2e2",
+   "macs_m": 179.139584,
+   "arch": {
+    "depths": [
+     4,
+     1,
+     2,
+     2,
+     2
+    ],
+    "t": [
+     [
+      2,
+      2,
+      2,
+      4
+     ],
+     [
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      6,
+      6
+     ]
+    ],
+    "k": [
+     [
+      5,
+      5,
+      7,
+      5
+     ],
+     [
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   }
+  }
+ ]
+}

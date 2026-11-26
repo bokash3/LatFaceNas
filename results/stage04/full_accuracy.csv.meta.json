@@ -1,0 +1,35 @@
+{
+  "stage": "04-full-accuracy",
+  "pipeline_stage": "10_full_accuracy",
+  "eval_version": "latfacenas-stage10-full-accuracy-v1.0",
+  "status": "COMPLETE",
+  "checkpoint_path": "D:\\LATFaceNAS_Final\\checkpoints\\epoch_7.pt",
+  "checkpoint_epoch_field": 19,
+  "context": {
+    "eval_version": "latfacenas-stage10-full-accuracy-v1.0",
+    "checkpoint_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+    "lfw_sha256": "dab373a25460a36f81aab8517d18b9050e9e2e3ea48530d4265234c8aed1f291",
+    "cfp_fp_sha256": "1618df863e8599cfe27e00045f436125f7792d3f2b8f9e51b47d99cc99e32b6e",
+    "agedb_30_sha256": "3220b30d2ce790f643d48f068c9da38ddb8f73f07a177a1878411c46478a7da8",
+    "bn_batches": 200,
+    "bn_seed": 2025,
+    "recal_batch_size": 128,
+    "eval_batch_size": 256,
+    "benchmarks": [
+      "LFW",
+      "CFP-FP",
+      "AgeDB-30"
+    ]
+  },
+  "front_counts": {
+    "phone_gpu": 10,
+    "phone_cpu": 11,
+    "pc_cpu": 10,
+    "pc_cuda": 9
+  },
+  "front_entries_total": 40,
+  "unique_architectures": 40,
+  "completed_architectures": 40,
+  "output_csv": "D:\\LATFaceNAS_Final\\results\\stage04\\full_accuracy.csv",
+  "cache_path": "D:\\LATFaceNAS_Final\\results\\stage04\\full_accuracy.csv.cache.json"
+}

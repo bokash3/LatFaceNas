@@ -1,0 +1,24 @@
+endpoint_accuracy_ema_50_corners.csv minus endpoint_accuracy_ema_200_corners.csv over 4 architectures
+  lfw_full     change mean -14.72, largest |change| 17.73 points; tau-b -0.667
+  lfw_heldout  change mean -14.46, largest |change| 17.78 points; tau-b -0.667
+  cfp_fp       change mean -21.09, largest |change| 28.33 points; tau-b -0.667
+  agedb_30     change mean -32.95, largest |change| 37.25 points; tau-b -1.000
+  xqlfw        change mean -14.87, largest |change| 19.10 points; tau-b 0.000
+  calfw        change mean -27.80, largest |change| 31.70 points; tau-b -0.667
+  cplfw        change mean -24.35, largest |change| 30.32 points; tau-b -1.000
+  MIN            lfw_full 98.77->87.23 cfp_fp 82.69->67.83 agedb_30 92.23->63.57
+  MID            lfw_full 99.08->84.78 cfp_fp 86.59->65.86 agedb_30 93.87->60.57
+  MAX            lfw_full 99.43->81.70 cfp_fp 92.50->64.17 agedb_30 95.20->57.95
+  MobileFaceNet  lfw_full 99.07->83.75 cfp_fp 85.43->65.00 agedb_30 93.35->60.77
+endpoint_accuracy_cumulative_50_corners.csv minus endpoint_accuracy_cumulative_200_corners.csv over 4 architectures
+  lfw_full     change mean -0.02, largest |change| 0.07 points; tau-b 1.000
+  lfw_heldout  change mean -0.09, largest |change| 0.17 points; tau-b 1.000
+  cfp_fp       change mean +0.21, largest |change| 0.39 points; tau-b 1.000
+  agedb_30     change mean +0.15, largest |change| 0.28 points; tau-b 1.000
+  xqlfw        change mean -0.05, largest |change| 0.15 points; tau-b 1.000
+  calfw        change mean -0.03, largest |change| 0.33 points; tau-b 0.667
+  cplfw        change mean +0.06, largest |change| 0.37 points; tau-b 0.667
+  MIN            lfw_full 98.73->98.75 cfp_fp 82.46->82.71 agedb_30 92.00->92.28
+  MID            lfw_full 99.08->99.12 cfp_fp 86.16->86.54 agedb_30 93.82->93.90
+  MAX            lfw_full 99.43->99.37 cfp_fp 92.30->92.41 agedb_30 95.17->95.42
+  MobileFaceNet  lfw_full 99.07->99.00 cfp_fp 85.19->85.27 agedb_30 93.40->93.40

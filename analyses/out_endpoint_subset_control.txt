@@ -1,0 +1,3 @@
+  xqlfw  (137 architectures, 20 random subsets) tau-b(all pairs, overlap-free subset) 0.564; tau-b(all pairs, random subset of the same size) median 0.673 (range 0.575-0.710)
+  calfw  (137 architectures, 20 random subsets) tau-b(all pairs, overlap-free subset) 0.750; tau-b(all pairs, random subset of the same size) median 0.744 (range 0.661-0.784)
+  cplfw  (137 architectures, 20 random subsets) tau-b(all pairs, overlap-free subset) 0.809; tau-b(all pairs, random subset of the same size) median 0.833 (range 0.769-0.862)

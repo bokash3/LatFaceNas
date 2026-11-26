@@ -1,0 +1,563 @@
+{
+  "stage": "03-latency-aware-search",
+  "pipeline_stage": "09_run_search",
+  "search_version": "latfacenas-rebuild-stage09-search-v1.0",
+  "status": "PREDICTED_FRONT_ONLY",
+  "device": "PC-torch-cuda",
+  "objective": {
+    "maximize": "search-time LFW accuracy (%)",
+    "minimize": "Stage-07 predicted latency (ms)",
+    "final_latency_source": "real hardware validation",
+    "final_accuracy_source": "full re-evaluation"
+  },
+  "provenance": {
+    "supernet_path": "D:\\LATFaceNAS_Final\\checkpoints\\epoch_7.pt",
+    "supernet_epoch_field": 19,
+    "supernet_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+    "predictor_path": "D:\\LATFaceNAS_Final\\results\\predictors.json",
+    "predictor_sha256": "9c16ec30f6b7239ec366f3f13e32b85d73bd6fea905a4ba8f628e880bc8f233a",
+    "device_model_type": "linear",
+    "device_feature_names": [
+      "macs",
+      "n_blocks",
+      "sum_kernel",
+      "sum_expand",
+      "max_depth_stage",
+      "act_mem_M",
+      "mem_access_M",
+      "depth_x_kernel",
+      "min_res",
+      "expand_per_block"
+    ],
+    "measured_min_ms": 2.217867,
+    "safety_margin_pct": 20.0,
+    "safety_floor_ms": 1.774294,
+    "selection_metric": "safety-clamped LOO Kendall tau",
+    "lfw_bin": "D:\\hardware_aware_FR\\faces_emore\\lfw.bin",
+    "lfw_sha256": "dab373a25460a36f81aab8517d18b9050e9e2e3ea48530d4265234c8aed1f291"
+  },
+  "accuracy_protocol": {
+    "benchmark": "LFW",
+    "n_pairs": 2000,
+    "bn_recal_batches": 200,
+    "recalibration_seed": 2025,
+    "recal_batch_size": 128,
+    "evaluation_device": "cuda"
+  },
+  "search_config": {
+    "pop_size": 50,
+    "generations": 20,
+    "mutation_prob": 0.3,
+    "crossover_prob": 0.5,
+    "seed": 1337,
+    "max_attempt_factor": 200
+  },
+  "stats": {
+    "attempted": 1394,
+    "unique_considered": 1050,
+    "duplicate_skips": 344,
+    "accuracy_cache_hits": 52,
+    "accuracy_evaluations": 998,
+    "accepted_candidates": 1050,
+    "generations_completed": 20,
+    "early_stop_reason": null
+  },
+  "pareto": [
+    {
+      "arch_id": "03181264f0b5be268e6a7839b2e0e1fd2ff9f931869d21f397d14fe691ee42e2",
+      "acc_search_pct": 98.8,
+      "predicted_latency_ms": 2.244094873423864,
+      "macs_m": 237.720064,
+      "n_blocks": 5,
+      "generation": 19,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "6df909a9670fe561fb7b70e9bab30dc78f43400dda3b9a92aa17bd5d3764ca7f",
+      "acc_search_pct": 99.0,
+      "predicted_latency_ms": 2.2672032781161517,
+      "macs_m": 222.416384,
+      "n_blocks": 5,
+      "generation": 19,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "a595ef75f5dd6ef946b491e6e861211fba85263f6338317fc9c568288a25acc1",
+      "acc_search_pct": 99.15,
+      "predicted_latency_ms": 2.2704805114736204,
+      "macs_m": 226.85696,
+      "n_blocks": 5,
+      "generation": 20,
+      "origin": "mutation",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "a6cabfc0cd58dd63bf2ca409679eb9ef13b78c7b3d130e0ca9dddd10b34a2ae4",
+      "acc_search_pct": 99.2,
+      "predicted_latency_ms": 2.3314954240075334,
+      "macs_m": 220.911104,
+      "n_blocks": 5,
+      "generation": 20,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "6f7822966abc4fd1877626d58b5398efc675d9672fad7dc9292476427d8a5139",
+      "acc_search_pct": 99.25,
+      "predicted_latency_ms": 2.3694041556052508,
+      "macs_m": 219.104768,
+      "n_blocks": 5,
+      "generation": 19,
+      "origin": "mutation",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "60837cb5b5d9ac37cabbad3e2f011d7cfae52813801781fb9dce51d81efec487",
+      "acc_search_pct": 99.3,
+      "predicted_latency_ms": 2.861201167338839,
+      "macs_m": 220.735488,
+      "n_blocks": 6,
+      "generation": 15,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "3acd4f07413e502fa26fafd35a4cba856478722e1da428d83dc602105d97593b",
+      "acc_search_pct": 99.35,
+      "predicted_latency_ms": 3.2261962209339035,
+      "macs_m": 263.786496,
+      "n_blocks": 7,
+      "generation": 13,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            4,
+            6
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6
+          ],
+          [
+            2
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "2dd8d4f4a2164bcc170b6981e3c585c04527a5ed335b1ee8751f92d260c4c2c8",
+      "acc_search_pct": 99.4,
+      "predicted_latency_ms": 4.268469878190498,
+      "macs_m": 355.972352,
+      "n_blocks": 9,
+      "generation": 18,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          5,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            6,
+            4,
+            2,
+            6,
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7,
+            7,
+            5,
+            5,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    },
+    {
+      "arch_id": "890b23151d22c46d9f40d633ea3db7e020ec070b5b9881267f4412d94f3adea1",
+      "acc_search_pct": 99.45,
+      "predicted_latency_ms": 5.481041958933369,
+      "macs_m": 368.1024,
+      "n_blocks": 12,
+      "generation": 10,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          2,
+          2,
+          5,
+          2,
+          1
+        ],
+        "t": [
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            4,
+            2,
+            4,
+            6
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      }
+    }
+  ]
+}

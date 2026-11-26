@@ -1,0 +1,9 @@
+{
+ "checkpoint_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+ "bn": "ema",
+ "batches": 50,
+ "seed": 2025,
+ "batch_size": 128,
+ "torch": "2.5.1+cu118",
+ "device": "cuda"
+}

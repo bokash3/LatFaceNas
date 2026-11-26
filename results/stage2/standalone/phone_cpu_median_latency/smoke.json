@@ -1,0 +1,23 @@
+{
+ "name": "phone_cpu_median_latency",
+ "arch_id": "bc6f666b5a6bbbf0b172fdb03960603468b263ad98531000f6c12264e2f99f18",
+ "status": "ok",
+ "error": null,
+ "equivalence": {
+  "eval": 0.0,
+  "train": 0.0,
+  "ok": true
+ },
+ "mobilefacenet_builder": {
+  "standalone_mfn_params": 1201536,
+  "teacher_mfn_params": 1201536,
+  "ok": true
+ },
+ "params": 857600,
+ "micro_batch": 512,
+ "accum": 1,
+ "peak_gpu_mem_gb": 7.22,
+ "gpu_total_gb": 17.18,
+ "img_per_s": 2562.5,
+ "est_hours_24_epochs": 15.1
+}

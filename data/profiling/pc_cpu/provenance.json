@@ -1,0 +1,62 @@
+{
+  "schema_version": "latfacenas-pc-profile-v1.0",
+  "started_at_utc": "2026-09-25T21:03:51.645228+00:00",
+  "finished_at_utc": "2026-09-25T21:15:36.071909+00:00",
+  "accepted": true,
+  "device": "cpu",
+  "pool_count": 42,
+  "pool_sha256": "c680c97f6d77c571711fe982a0c659ec48ef722aa06882398ee363b6fed3ba6f",
+  "checkpoint_path": "D:\\hardware_aware_FR\\supernet_ckpt\\epoch_7.pt",
+  "checkpoint_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+  "checkpoint_epoch_field": 19,
+  "config": {
+    "rounds": 5,
+    "cool_s": 60.0,
+    "seed": 0,
+    "target_ms": 1500.0,
+    "min_iters": 20,
+    "max_iters": 3000,
+    "warmup_frac": 0.15,
+    "min_warmup": 10,
+    "threads": 8,
+    "also_e2e": false,
+    "e2e_iters": 200,
+    "anchor_idx": 21,
+    "tau_tol": 0.05,
+    "min_agreement": 0.8,
+    "max_anchor_drift": 20.0
+  },
+  "diagnostics": {
+    "per_round_kendall_tau_macs_latency": [
+      0.7909407665505227,
+      0.7793263646922183,
+      0.8234610917537747,
+      0.7955865272938444,
+      0.8025551684088269
+    ],
+    "tau_spread": 0.04413472706155641,
+    "pairwise_round_kendall_tau": [
+      0.8118466898954705,
+      0.8606271777003484,
+      0.851335656213705,
+      0.8768873403019745,
+      0.8768873403019745,
+      0.8815331010452961,
+      0.9070847851335656,
+      0.9303135888501742,
+      0.9233449477351917,
+      0.9326364692218351
+    ],
+    "mean_inter_round_agreement": 0.8852497096399535,
+    "anchor_drift_pct": 40.8822963409297
+  },
+  "runtime": {
+    "python": "3.9.19 (main, May  6 2024, 20:12:36) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "torch": "2.5.1+cu118",
+    "cuda_available": true,
+    "cuda_version": "11.8",
+    "cuda_device": "NVIDIA GeForce RTX 3080 Ti Laptop GPU"
+  },
+  "elapsed_minutes": 11.746382792790731
+}

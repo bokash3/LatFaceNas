@@ -1,0 +1,4 @@
+﻿"round","point","arch_id","file","latency_ms","gpu_full_delegation","gate_wait_sec","thermal_status","ap_c","skin_c","timestamp"
+"1","start","5776f7f65fad74c785d478c5c34f38ce71094d1a69d173c3d53d9cd502b90352","anchor_5776f7f65fad74c7.tflite","2.48672","True","60.7","0","36.5","35.2","2026-09-29T13:20:09.8718975+05:30"
+"1","mid","5776f7f65fad74c785d478c5c34f38ce71094d1a69d173c3d53d9cd502b90352","anchor_5776f7f65fad74c7.tflite","2.43591","True","35.5","0","36.4","35.2","2026-09-29T13:24:40.6169435+05:30"
+"1","end","5776f7f65fad74c785d478c5c34f38ce71094d1a69d173c3d53d9cd502b90352","anchor_5776f7f65fad74c7.tflite","2.43481","True","20.3","0","37.1","35.5","2026-09-29T13:28:15.7086783+05:30"

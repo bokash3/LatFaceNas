@@ -1,0 +1,8 @@
+phone_gpu evaluated 1050 front 10 | Jaccard median 0.16 [0.06,0.29] | orig members kept: median 0.20
+          blocks/100M MACs orig 5.92 noise 90% [5.32,6.38] | k7% orig 32 [25,42] | mean t orig 3.01 [2.40,3.26]
+phone_cpu evaluated 1050 front 11 | Jaccard median 0.14 [0.05,0.25] | orig members kept: median 0.10
+          blocks/100M MACs orig 5.09 noise 90% [5.10,5.89] | k7% orig 20 [9,24] | mean t orig 3.32 [2.49,3.30]
+pc_cpu    evaluated 1050 front 10 | Jaccard median 0.13 [0.06,0.25] | orig members kept: median 0.07
+          blocks/100M MACs orig 5.22 noise 90% [4.58,5.64] | k7% orig 21 [12,29] | mean t orig 3.09 [2.79,3.53]
+pc_cuda   evaluated 1050 front 9 | Jaccard median 0.18 [0.07,0.31] | orig members kept: median 0.13
+          blocks/100M MACs orig 2.47 noise 90% [2.41,3.00] | k7% orig 66 [52,86] | mean t orig 5.25 [4.54,5.36]

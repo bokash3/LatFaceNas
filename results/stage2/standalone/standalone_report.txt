@@ -1,0 +1,17 @@
+Stand-alone vs inherited-weight accuracy (Kendall tau over the evaluated models)
+  lfw_full     n=7  tau=+0.524
+  lfw_heldout  n=7  tau=+0.400
+  cfp_fp       n=7  tau=+0.714
+  agedb_30     n=7  tau=+0.905
+  xqlfw        n=7  tau=+0.238
+  calfw        n=7  tau=+0.810
+  cplfw        n=7  tau=+0.810
+  mean6        n=7  tau=+0.714
+
+Ordering inside each measured front (fastest < median < most accurate), stand-alone mean6 vs inherited mean6:
+  pc_cuda   median_latency - fastest: stand-alone +0.08 | inherited -0.06 | same sign: False
+  pc_cuda   most_accurate - fastest: stand-alone +1.72 | inherited +2.24 | same sign: True
+  pc_cuda   most_accurate - median_latency: stand-alone +1.64 | inherited +2.30 | same sign: True
+  phone_cpu median_latency - fastest: stand-alone +2.73 | inherited +0.73 | same sign: True
+  phone_cpu most_accurate - fastest: stand-alone +4.42 | inherited +2.50 | same sign: True
+  phone_cpu most_accurate - median_latency: stand-alone +1.69 | inherited +1.77 | same sign: True

@@ -1,0 +1,8 @@
+Search pairs (LFW 1-2,000): 1347 identities. Identities shared by any two LFW folds: 0
+endpoint                         identities  shared   pairs with a search identity
+lfw_heldout (pairs 2,401-6,000)        2617       0                      0 / 3600 (0.0%)
+xqlfw                                  3743     951                   2276 / 6000 (37.9%)
+calfw                                  2996     969                   2095 / 6000 (34.9%)
+cplfw                                  2296     755                   2107 / 6000 (35.1%)
+XQLFW images are degraded LFW images: 1762 of its images (same LFW file) appear in the search pairs; 2092 / 6000 XQLFW pairs (34.9%) contain such an image.
+CFP-FP and AgeDB-30 come from other image collections and were not checked.

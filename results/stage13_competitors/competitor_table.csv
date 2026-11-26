@@ -1,0 +1,45 @@
+target,name,role,median_ms,cv_pct,ratio_to_fastest_control,gpu,stage11_median_ms
+Phone-GPU,control_fastest_newconv_534deaf9a404,control_newconv_fastest,0.919223,5.59883637188367,0.9998,full,
+Phone-GPU,control_fastest_534deaf9a404,control_fastest,0.919367,6.50081820649388,1.0,full,0.913845
+Phone-GPU,MobileFaceNet,competitor,1.74444,0.693069965081131,1.8974,full,
+Phone-GPU,control_most_accurate_newconv_d9f3b2c7ec8d,control_newconv_most_accurate,2.80921,1.74321523354071,3.0556,full,
+Phone-GPU,control_most_accurate_d9f3b2c7ec8d,control_most_accurate,2.80973,2.30762208461913,3.0562,full,2.78632
+Phone-GPU,EdgeFace-XXS,competitor,2.93852,0.369588480247804,3.1962,"partial 156/511 nodes, 3 partitions",
+Phone-GPU,PocketNetM-128,competitor,4.15668,0.563027205149808,4.5212,full,
+Phone-GPU,PocketNetM-256,competitor,4.16521,4.53680814960192,4.5305,full,
+Phone-GPU,PocketNetS-128,competitor,5.0669,0.943279976522675,5.5113,full,
+Phone-GPU,PocketNetS-256,competitor,5.07511,0.612716646323211,5.5202,full,
+Phone-GPU,EdgeFace-XS,competitor,,,,"did not run: benchmark failed for competitor_EdgeFace_XS.tflite (exit=1) INFO: Initialized TensorFlow Lite runtime. INFO: STARTING! INFO: Log parameter values verbosely: [0] INFO: Min num runs: [200] INFO: Min runs duration (seconds): [5] INFO: Min warmup runs: [20] INFO: Min warmup runs duration (seconds): [0.5] INFO: Graph: [/data/local/tmp/latfacenas_final_validation_competitors/competitor_EdgeFace_XS.tflite] INFO: Signature to run: [] INFO: Use gpu: [1] INFO: Loaded model /data/local/tmp/latfacenas_final_validation_competitors/competitor_EdgeFace_XS.tflite INFO: GPU delegate created. INFO: Loaded OpenCL library with dlopen. INFO: Created TensorFlow Lite delegate for GPU. ERROR: Following operations are not supported by GPU delegate: CONCATENATION: OP is supported, but tensor type/shape isn't compatible. FLOOR_DIV: Op can only handle 1 or 2 operand(s). GATHER_ND: Operation is not supported. MUL: Doesn't support broadcasting - input0: [196,64], input1: [1,1,64] MUL: Doesn't support broadcasting - input0: [49,100], input1: [1,1,100] MUL: Doesn't support broadcasting - input0: [9,192], input1: [1,1,192] RESHAPE: OP is supported, but tensor type/shape isn't compatible. SLICE: Max version supported: 2. Requested version 5. TRANSPOSE: OP is supported, but tensor type/shape isn't compatible. 241 operations will run on the GPU, and the remaining 508 operations will run on the CPU. VERBOSE: Replacing 241 out of 749 node(s) with delegate (TfLiteGpuDelegateV2) node, yielding 3 partitions for subgraph 0. ERROR: Unrecognized Write selector ERROR: Falling back to OpenGL ERROR: TfLiteGpuDelegate Init: Batch size mismatch, expected 1 but got 196 INFO: Created 0 GPU delegate kernels. ERROR: TfLiteGpuDelegate Prepare: delegate is not initialized ERROR: Node number 749 (TfLiteGpuDelegateV2) failed to prepare. ERROR: Restored original execution plan after delegate application failure. ERROR: Failed to apply GPU delegate. ERROR: Benchmarking failed.",
+Phone-GPU,EdgeFace-S,competitor,,,,"did not run: benchmark failed for competitor_EdgeFace_S.tflite (exit=1) INFO: STARTING! INFO: Log parameter values verbosely: [0] INFO: Min num runs: [200] INFO: Min runs duration (seconds): [5] INFO: Min warmup runs: [20] INFO: Min warmup runs duration (seconds): [0.5] INFO: Graph: [/data/local/tmp/latfacenas_final_validation_competitors/competitor_EdgeFace_S.tflite] INFO: Signature to run: [] INFO: Use gpu: [1] INFO: Loaded model /data/local/tmp/latfacenas_final_validation_competitors/competitor_EdgeFace_S.tflite INFO: Initialized TensorFlow Lite runtime. INFO: Created TensorFlow Lite delegate for GPU. INFO: GPU delegate created. INFO: Loaded OpenCL library with dlopen. ERROR: Following operations are not supported by GPU delegate: CONCATENATION: OP is supported, but tensor type/shape isn't compatible. FLOOR_DIV: Op can only handle 1 or 2 operand(s). GATHER_ND: Operation is not supported. MUL: Doesn't support broadcasting - input0: [196,96], input1: [1,1,96] MUL: Doesn't support broadcasting - input0: [49,160], input1: [1,1,160] MUL: Doesn't support broadcasting - input0: [9,304], input1: [1,1,304] RESHAPE: OP is supported, but tensor type/shape isn't compatible. SLICE: Max version supported: 2. Requested version 5. TRANSPOSE: OP is supported, but tensor type/shape isn't compatible. 241 operations will run on the GPU, and the remaining 508 operations will run on the CPU. VERBOSE: Replacing 241 out of 749 node(s) with delegate (TfLiteGpuDelegateV2) node, yielding 3 partitions for subgraph 0. ERROR: Unrecognized Write selector ERROR: Falling back to OpenGL ERROR: TfLiteGpuDelegate Init: Batch size mismatch, expected 1 but got 196 INFO: Created 0 GPU delegate kernels. ERROR: TfLiteGpuDelegate Prepare: delegate is not initialized ERROR: Node number 749 (TfLiteGpuDelegateV2) failed to prepare. ERROR: Restored original execution plan after delegate application failure. ERROR: Failed to apply GPU delegate. ERROR: Benchmarking failed.",
+Phone-CPU,EdgeFace-XXS,competitor,1.24427,0.391869971339612,0.3153,,
+Phone-CPU,EdgeFace-XS,competitor,1.93325,0.499408122296446,0.4899,,
+Phone-CPU,EdgeFace-S,competitor,3.14178,0.85545867491476,0.7962,,
+Phone-CPU,control_fastest_newconv_72760796837e,control_newconv_fastest,3.9393,0.45876699650131,0.9983,,
+Phone-CPU,control_fastest_72760796837e,control_fastest,3.94593,0.424616619245205,1.0,,3.94422
+Phone-CPU,MobileFaceNet,competitor,9.21843,1.34144187955228,2.3362,,
+Phone-CPU,control_most_accurate_newconv_0607dd9aa4c3,control_newconv_most_accurate,13.2626,0.399782026717959,3.3611,,
+Phone-CPU,control_most_accurate_0607dd9aa4c3,control_most_accurate,13.2685,0.416836319849573,3.3626,,13.2597
+Phone-CPU,PocketNetS-128,competitor,17.5622,1.52293877469708,4.4507,,
+Phone-CPU,PocketNetS-256,competitor,17.5661,0.449988596001986,4.4517,,
+Phone-CPU,PocketNetM-128,competitor,20.6667,0.531598161832199,5.2375,,
+Phone-CPU,PocketNetM-256,competitor,20.7301,0.587851295680721,5.2535,,
+PC-CPU,control_fastest_b4d202d3f9d1,control_fastest,8.570833,4.6845,1.0,,9.03359
+PC-CPU,EdgeFace-XXS,competitor,9.551437,4.7413,1.1144,,
+PC-CPU,EdgeFace-XS,competitor,15.534331,6.6286,1.8125,,
+PC-CPU,EdgeFace-S,competitor,17.656459,3.9125,2.0601,,
+PC-CPU,MobileFaceNet,competitor,18.694119,3.9403,2.1811,,
+PC-CPU,control_most_accurate_843df9c2f2e2,control_most_accurate,31.108848,1.9494,3.6296,,31.832678
+PC-CPU,PocketNetM-128,competitor,58.706652,7.8815,6.8496,,
+PC-CPU,PocketNetM-256,competitor,59.672587,4.3022,6.9623,,
+PC-CPU,PocketNetS-128,competitor,92.499119,2.5371,10.7923,,
+PC-CPU,PocketNetS-256,competitor,92.87192,2.7506,10.8358,,
+PC-CUDA,control_fastest_a595ef75f5dd,control_fastest,2.345682,11.1837,1.0,,2.297683
+PC-CUDA,control_most_accurate_2dd8d4f4a216,control_most_accurate,3.892939,9.0692,1.6596,,3.994927
+PC-CUDA,MobileFaceNet,competitor,4.707754,13.8497,2.007,,
+PC-CUDA,EdgeFace-XXS,competitor,6.358841,6.9391,2.7109,,
+PC-CUDA,EdgeFace-XS,competitor,9.257855,11.1172,3.9468,,
+PC-CUDA,EdgeFace-S,competitor,9.325466,8.8325,3.9756,,
+PC-CUDA,PocketNetM-128,competitor,11.913297,5.6766,5.0788,,
+PC-CUDA,PocketNetM-256,competitor,12.519896,8.074,5.3374,,
+PC-CUDA,PocketNetS-128,competitor,22.96123,4.7692,9.7887,,
+PC-CUDA,PocketNetS-256,competitor,23.56674,9.5729,10.0469,,

@@ -1,0 +1,24 @@
+{
+ "name": "pc_cuda_most_accurate",
+ "arch_id": "890b23151d22c46d9f40d633ea3db7e020ec070b5b9881267f4412d94f3adea1",
+ "status": "ok",
+ "error": null,
+ "equivalence": {
+  "eval": 0.0,
+  "train": 0.0,
+  "ok": true
+ },
+ "mobilefacenet_builder": {
+  "standalone_mfn_params": 1201536,
+  "teacher_mfn_params": 1201536,
+  "ok": true
+ },
+ "params": 2074880,
+ "micro_batch": 512,
+ "accum": 1,
+ "peak_gpu_mem_gb": 14.52,
+ "peak_gpu_reserved_gb": 17.41,
+ "gpu_total_gb": 17.18,
+ "img_per_s": 772.7,
+ "est_hours_24_epochs": 50.2
+}

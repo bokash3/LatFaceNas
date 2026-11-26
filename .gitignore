@@ -1,0 +1,18 @@
+# weights, exports and datasets are not distributed
+*.pt
+*.pth
+*.tflite
+*.onnx
+*.bin
+*.npy
+checkpoints/
+venvs/
+faces_emore/
+# python / os
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# local outputs
+figures_out/

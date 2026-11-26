@@ -1,0 +1,22 @@
+{
+ "started_utc": "2026-11-19T11:55:41.192416+00:00",
+ "python": "3.9.19 (main, May  6 2024, 20:12:36) [MSC v.1916 64 bit (AMD64)]",
+ "torch": "2.5.1+cu118",
+ "cuda": "11.8",
+ "cudnn": 90100,
+ "cudnn_benchmark": false,
+ "gpu": "NVIDIA GeForce RTX 3080 Ti Laptop GPU",
+ "platform": "Windows-10-10.0.26300-SP0",
+ "modes": [
+  "supernet_eager",
+  "standalone_eager",
+  "cudagraph"
+ ],
+ "n_archs": 99,
+ "rounds": 5,
+ "target_ms": 1000.0,
+ "pools": "frozen42,validation",
+ "onnxruntime": "1.19.2",
+ "anchor_mode": "standalone_eager",
+ "tag": "torch"
+}

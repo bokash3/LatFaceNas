@@ -1,0 +1,5 @@
+device,arch_id,selected_by,n_blocks,macs_m,search_acc_pct,predicted_latency_ms,measured_latency_ms,latency_std_ms,latency_cv_pct,n_rounds,lfw_pct,cfp_fp_pct,agedb_30_pct,measurement_quality,strict_rank_stability_gate_passed,is_pareto
+PC-CPU,b4d202d3f9d1e85aef88bea007257b55d2ab13cac0ee1fe7af9281972173e9ac,pc_cpu,5,83.491584,99.0,9.660833383,9.03359,0.338272,3.7446,15,98.833333,82.628571,92.183333,noise_limited,False,True
+PC-CPU,4f2ef3f75b0c146c23942038ccf3d31abe1ea0c29a70db95f8e629e13e993c1c,pc_cpu,6,89.023488,99.1,10.730587738,10.253679,0.83619,8.155,15,98.933333,82.7,92.4,noise_limited,False,True
+PC-CPU,4260e5d599e0d371dbbd6e1a85074d1f68a1a8dc5614a1606fa5d4b953d05d21,pc_cpu,7,96.474624,99.15,13.186411958,12.943368,0.434109,3.3539,15,98.983333,81.985714,92.383333,noise_limited,False,True
+PC-CPU,843df9c2f2e225b56e2379605adb75ad0a13a083fbb29c79471f918e5bb3547a,pc_cpu,11,179.139584,99.35,29.88014121,31.832678,1.223292,3.8429,15,99.216667,84.585714,92.733333,noise_limited,False,True

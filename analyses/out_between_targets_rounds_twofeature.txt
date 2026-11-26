@@ -1,0 +1,18 @@
+MACs-blocks tau-b in pool 0.743
+pool composition {'corner_min': 1, 'bigkernel_shallow': 1, 'sweep': 10, 'mid_shallow': 1, 'rand': 24, 'highexp_shallow': 1, 'smallkernel_deep': 1, 'shallow_bigk_hight': 1, 'mid_full': 1, 'corner_max': 1}
+MACs tau Phone-GPU - PC-CUDA: +0.183 [0.029 0.352] (frac<=0 0.010) | DiD blk-MACs PC-CUDA - Phone-GPU: +0.394 [0.172 0.702] (frac<=0 0.0000)
+MACs tau Phone-CPU - PC-CUDA: +0.241 [0.102 0.402] (frac<=0 0.000) | DiD blk-MACs PC-CUDA - Phone-CPU: +0.442 [0.204 0.756] (frac<=0 0.0000)
+MACs tau PC-CPU - PC-CUDA: +0.130 [0.    0.282] (frac<=0 0.027) | DiD blk-MACs PC-CUDA - PC-CPU: +0.230 [0.035 0.502] (frac<=0 0.0076)
+PC-CUDA profiling round 1: tau-b MACs 0.654 blocks 0.888
+PC-CUDA profiling round 2: tau-b MACs 0.584 blocks 0.819
+PC-CUDA profiling round 3: tau-b MACs 0.679 blocks 0.839
+PC-CUDA profiling round 4: tau-b MACs 0.617 blocks 0.790
+PC-CUDA profiling round 5: tau-b MACs 0.686 blocks 0.824
+Phone-GPU MACs+blocks ols: LOO tau 0.879  min raw pred 1.14
+Phone-GPU MACs+blocks nnls: LOO tau 0.875  min raw pred 1.13
+Phone-CPU MACs+blocks ols: LOO tau 0.935  min raw pred 3.45
+Phone-CPU MACs+blocks nnls: LOO tau 0.933  min raw pred 3.38
+PC-CPU    MACs+blocks ols: LOO tau 0.847  min raw pred -1.27
+PC-CPU    MACs+blocks nnls: LOO tau 0.821  min raw pred 11.43
+PC-CUDA   MACs+blocks ols: LOO tau 0.840  min raw pred 2.54
+PC-CUDA   MACs+blocks nnls: LOO tau 0.761  min raw pred 2.55

@@ -1,0 +1,92 @@
+{
+  "stage": "12-build-measured-pareto",
+  "schema_version": "latfacenas-stage12-measured-pareto-v1.0",
+  "status": "COMPLETE",
+  "created_at_utc": "2026-09-28T15:35:54.517053+00:00",
+  "join_key": "full arch_id",
+  "pareto_objective": {
+    "maximize": "full LFW accuracy (%)",
+    "minimize": "real measured median latency (ms)",
+    "cfp_fp_and_agedb30": "reported attributes; not Pareto axes"
+  },
+  "accuracy_source": {
+    "path": "D:\\LATFaceNAS_Final\\results\\stage04\\full_accuracy.csv",
+    "sha256": "1144e79378bb233f518ac199753b999dba22d121cddc16603e08f0a7c4209522",
+    "rows": 40,
+    "meta_path": "D:\\LATFaceNAS_Final\\results\\stage04\\full_accuracy.csv.meta.json",
+    "meta_sha256": "a5bcc4a8e3a02eca749411666373121aa2282b3dbeca356949d1e7db4091cb6d"
+  },
+  "device_sources": {
+    "phone_gpu": {
+      "latency_file": "D:\\LATFaceNAS_Final\\results\\stage05\\phone_gpu\\final.csv",
+      "latency_file_sha256": "e464f75e9db82f0d3dbf3cd7483684750cd373540750cd49b3a56e00aaa7b148",
+      "latency_column": "median_ms",
+      "provenance_file": "D:\\LATFaceNAS_Final\\results\\stage05\\phone_gpu\\provenance.json",
+      "provenance_sha256": "1880dd05aa133e9e14759956d9cbbb45d3ac9b535a419e3acf9d60088c817cc8",
+      "measurement_quality": "noise_limited",
+      "strict_rank_stability_gate_passed": false,
+      "candidate_count": 10,
+      "recorded_rounds": 15
+    },
+    "phone_cpu": {
+      "latency_file": "D:\\LATFaceNAS_Final\\results\\stage05\\phone_cpu\\final.csv",
+      "latency_file_sha256": "d8df40fe4e17a78015d174c41ab4b8e664007b8a994439c2152e623121366396",
+      "latency_column": "median_ms",
+      "provenance_file": "D:\\LATFaceNAS_Final\\results\\stage05\\phone_cpu\\provenance.json",
+      "provenance_sha256": "6ad7f9fb396bdfaeb476579e906a21c502453e908db9e47e7c2606fd3f653b97",
+      "measurement_quality": "noise_limited",
+      "strict_rank_stability_gate_passed": false,
+      "candidate_count": 11,
+      "recorded_rounds": 15
+    },
+    "pc_cpu": {
+      "latency_file": "D:\\LATFaceNAS_Final\\results\\stage05\\pc_cpu\\summary.csv",
+      "latency_file_sha256": "53f3fb6da28b66dca4e0c009d221d48995a93470ff4bef2e70201dff287d112b",
+      "latency_column": "exec_median_ms",
+      "provenance_file": "D:\\LATFaceNAS_Final\\results\\stage05\\pc_cpu\\provenance.json",
+      "provenance_sha256": "9a253550e0d882f102b52b32df410c84c86b94e59a1541a9d46a31c796c0c33d",
+      "measurement_quality": "noise_limited",
+      "strict_rank_stability_gate_passed": false,
+      "candidate_count": 10,
+      "recorded_rounds": 15
+    },
+    "pc_cuda": {
+      "latency_file": "D:\\LATFaceNAS_Final\\results\\stage05\\pc_cuda\\summary.csv",
+      "latency_file_sha256": "738dace68c4fae857b077b2062c96d2326bc0d028be979e2cd6f4692897daa2c",
+      "latency_column": "exec_median_ms",
+      "provenance_file": "D:\\LATFaceNAS_Final\\results\\stage05\\pc_cuda\\provenance.json",
+      "provenance_sha256": "5ad7fa4476f0d1dcedbc3024a2676bafeec1bdcc8ce1f7d27cefb3c5a44f0876",
+      "measurement_quality": "noise_limited",
+      "strict_rank_stability_gate_passed": false,
+      "candidate_count": 9,
+      "recorded_rounds": 15
+    }
+  },
+  "counts": {
+    "measured_total": 40,
+    "pareto_total": 23,
+    "per_device_measured": {
+      "phone_gpu": 10,
+      "phone_cpu": 11,
+      "pc_cpu": 10,
+      "pc_cuda": 9
+    },
+    "per_device_pareto": {
+      "phone_gpu": 8,
+      "phone_cpu": 7,
+      "pc_cpu": 4,
+      "pc_cuda": 4
+    }
+  },
+  "quality_policy": "Completed Stage-11 noise_limited evidence is retained; strict diagnostic status is propagated, not relabelled.",
+  "script_sha256": "ddba21c8b2a660f7ec488062fb8b8abc3ab1a10d247c2652bb2afc93b373a7a0",
+  "outputs": [
+    "D:\\LATFaceNAS_Final\\results\\stage06\\measured_all.csv",
+    "D:\\LATFaceNAS_Final\\results\\stage06\\measured_pareto.csv",
+    "D:\\LATFaceNAS_Final\\results\\stage06\\measured_pareto.json",
+    "D:\\LATFaceNAS_Final\\results\\stage06\\pareto_phone_gpu.csv",
+    "D:\\LATFaceNAS_Final\\results\\stage06\\pareto_phone_cpu.csv",
+    "D:\\LATFaceNAS_Final\\results\\stage06\\pareto_pc_cpu.csv",
+    "D:\\LATFaceNAS_Final\\results\\stage06\\pareto_pc_cuda.csv"
+  ]
+}

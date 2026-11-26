@@ -1,0 +1,19 @@
+session rounds_full.csv: 58 PC-CUDA finalists; fronts and accuracies of the article, latencies of this session
+
+== supernet_eager (15 rounds): HV(predictor-guided) - HV(MACs-guided), % of HV(MACs-guided)
+  lfw_heldout  +48.3/+2.0/+11.6 | pooled +20.6 [+18.3, +22.7] -> +
+  cfp_fp       +106.9/-13.3/+10.8 | pooled +34.8 [+31.5, +38.3] -> 0
+  agedb_30     +83.6/+29.2/+14.8 | pooled +42.5 [+39.5, +45.4] -> +
+  xqlfw        +42.7/+7.0/+6.8 | pooled +18.8 [+17.1, +20.5] -> +
+  calfw        +42.7/+22.7/+21.2 | pooled +28.9 [+26.9, +31.3] -> +
+  cplfw        +57.5/+3.3/+15.6 | pooled +25.4 [+23.1, +27.7] -> +
+  rule: '+' on 5, '-' on 0 -> PREDICTOR BETTER
+
+== standalone_eager (15 rounds): HV(predictor-guided) - HV(MACs-guided), % of HV(MACs-guided)
+  lfw_heldout  +37.5/-2.4/+10.4 | pooled +15.1 [+13.5, +17.5] -> 0
+  cfp_fp       +77.4/-16.9/+11.7 | pooled +24.1 [+21.5, +28.0] -> 0
+  agedb_30     +66.4/+26.1/+16.1 | pooled +36.2 [+34.4, +39.1] -> +
+  xqlfw        +35.4/+5.0/+3.0 | pooled +14.5 [+13.2, +16.6] -> +
+  calfw        +31.0/+19.3/+20.8 | pooled +23.7 [+21.8, +26.1] -> +
+  cplfw        +38.4/-0.4/+13.7 | pooled +17.2 [+15.5, +20.1] -> 0
+  rule: '+' on 3, '-' on 0 -> PREDICTOR BETTER

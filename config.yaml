@@ -1,0 +1,54 @@
+project:
+  name: LATFaceNAS_Final
+  seed: 1337
+
+inputs:
+  checkpoint: checkpoints/epoch_7.pt
+  frozen_architectures: frozen/diverse_archs.json
+
+profiling:
+  expected_architectures: 42
+  pc:
+    profiling_rounds: 5
+    validation_rounds: 15
+    target_ms: 1500
+    validation_target_ms: 5000
+    cpu_threads: 8
+    randomized_round_robin: true
+    anchor_positions: [start, middle, end]
+  phone:
+    warmup_runs: 20
+    timed_runs: 200
+    cpu_threads: 2
+    cpu_taskset: "c0"
+    thermal_gate:
+      thermal_status: 0
+      ap_temp_c_max: 39.0
+      skin_temp_c_max: 36.5
+      consecutive_passes: 3
+      sample_interval_s: 5
+      settle_s: 10
+      final_recheck: true
+
+predictors:
+  evaluation:
+    loo: true
+    metrics: [kendall_tau, mape, mae]
+  enforce_physical_validity: true
+
+search:
+  population: 50
+  generations: 20
+  mutation_probability: 0.30
+  crossover_probability: 0.50
+  seed: 1337
+  bn_recalibration_batches: 200
+  bn_seed: 2025
+  lfw_search_pairs: 2000
+
+accuracy:
+  bn_recalibration_batches: 200
+  bn_seed: 2025
+  recalibration_batch_size: 128
+  evaluation_batch_size: 256
+  benchmarks: [LFW, CFP-FP, AgeDB-30]

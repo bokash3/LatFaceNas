@@ -1,0 +1,11 @@
+﻿round,order_seed,order_pos,arch_idx,arch_id,name,macs_m,blocks,iters,warmup,probe_ms,exec_ms,e2e_ms
+1,2024999,1,0,competitor_MobileFaceNet,MobileFaceNet,221.16,0,216,32,23.14768,27.884319,
+1,2024999,2,7,competitor_EdgeFace-S,EdgeFace-S,151.92,0,255,38,19.55806,21.256678,
+1,2024999,3,2,competitor_PocketNetS-256,PocketNetS-256,283.61,0,49,20,100.87102,95.021906,
+1,2024999,4,3,competitor_PocketNetM-128,PocketNetM-128,538.22,0,65,20,76.69688,60.593866,
+1,2024999,5,9,843df9c2f2e225b56e2379605adb75ad0a13a083fbb29c79471f918e5bb3547a,control_most_accurate_843df9c2f2e2,179.1396,11,170,25,29.39962,31.551374,
+1,2024999,6,1,competitor_PocketNetS-128,PocketNetS-128,283.54,0,52,20,94.82818,96.86691,
+1,2024999,7,5,competitor_EdgeFace-XXS,EdgeFace-XXS,46.76,0,517,77,9.66356,9.651839,
+1,2024999,8,4,competitor_PocketNetM-256,PocketNetM-256,538.28,0,85,20,58.24922,58.336524,
+1,2024999,9,6,competitor_EdgeFace-XS,EdgeFace-XS,76.08,0,338,50,14.76678,16.120841,
+1,2024999,10,8,b4d202d3f9d1e85aef88bea007257b55d2ab13cac0ee1fe7af9281972173e9ac,control_fastest_b4d202d3f9d1,83.4916,5,541,81,9.23654,8.55702,

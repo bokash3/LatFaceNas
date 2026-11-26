@@ -1,0 +1,24 @@
+(a) Second-stage validation pools: tau-b against each round's latency (median [min, max] over rounds) | vs 15-round median
+  pc_cuda   n=58: predictor 0.809 [0.758, 0.840] | 0.902  ||  MACs 0.453 [0.394, 0.498] | 0.448  ||  blocks 0.862 [0.821, 0.897] | 0.918  ||  round-vs-round tau mean 0.756 (min 0.675)
+  pc_cpu    n=65: predictor 0.859 [0.554, 0.876] | 0.869  ||  MACs 0.866 [0.590, 0.883] | 0.876  ||  blocks 0.852 [0.557, 0.867] | 0.860  ||  round-vs-round tau mean 0.875 (min 0.568)
+            without round [12]: predictor 0.860 [0.832, 0.876]  ||  MACs 0.866 [0.848, 0.883]  ||  blocks 0.853 [0.838, 0.867]  ||  round-vs-round tau mean 0.920 (min 0.896)
+  phone_gpu n=57: predictor 0.718 [0.673, 0.812] | 0.728  ||  MACs 0.723 [0.675, 0.815] | 0.731  ||  blocks 0.668 [0.657, 0.767] | 0.665  ||  round-vs-round tau mean 0.860 (min 0.773)
+  phone_cpu n=62: predictor 0.953 [0.943, 0.965] | 0.965  ||  MACs 0.967 [0.943, 0.973] | 0.977  ||  blocks 0.808 [0.804, 0.816] | 0.811  ||  round-vs-round tau mean 0.965 (min 0.933)
+
+(b) Anchor drift (anchor timed at start/mid/end of each round)
+  session                    rounds  mean ms   CV%   first->last%  trend %/round  Spearman rho (p)  median |start->end| within round %
+  stage2 pc_cuda                15     4.892    4.9         -3.0         -0.33   -0.36 (0.18)       11.4
+  42-pool pc_cuda                5     5.067    5.6         -1.1         -1.53   -0.60 (0.35)       15.2
+  stage2 pc_cpu                 15    44.430   25.2         -1.7         +1.31   -0.26 (0.35)       3.4
+  stage2 pc_cpu w/o r12         14    41.545    1.2         -1.7         -0.10   -0.45 (0.11)       3.1
+  42-pool pc_cpu                 5    40.346    3.8         +4.2         +0.63   +0.00 (1.00)       11.9
+  stage2 phone_gpu              15     2.566    0.6         -0.4         +0.01   +0.10 (0.72)       0.5
+  42-pool phone_gpu              3     2.586    3.4         +3.7         +1.86   +nan (nan)       2.1
+  stage2 phone_cpu              15    13.281    0.3         -0.8         -0.03   -0.50 (0.06)       0.4
+  42-pool phone_cpu              3    13.085    0.6         +1.2         +0.59   +nan (nan)       0.8
+
+(c) 42-architecture profiling pool: per-round tau-b vs that round's latency
+  pc_cuda   rounds=5 n=42: MACs 0.654 0.584 0.679 0.617 0.686  (range 0.102) | blocks 0.888 0.819 0.839 0.790 0.824  (range 0.098)
+  pc_cpu    rounds=5 n=42: MACs 0.791 0.779 0.823 0.796 0.803  (range 0.044) | blocks 0.743 0.755 0.804 0.804 0.814  (range 0.071)
+  phone_gpu rounds=3 n=42: MACs 0.858 0.893 0.870  (range 0.035) | blocks 0.682 0.704 0.682  (range 0.022)
+  phone_cpu rounds=3 n=42: MACs 0.933 0.930 0.928  (range 0.005) | blocks 0.709 0.701 0.701  (range 0.007)

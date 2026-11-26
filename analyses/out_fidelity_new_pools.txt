@@ -1,0 +1,5 @@
+Out-of-sample latency-proxy fidelity on the second-stage pools (Kendall tau-b vs measured median latency; 95% CI by architecture bootstrap, 2,000 resamples, seed 2025)
+  pc_cuda   n=58 | model 0.902 [0.85,0.94] | MACs 0.448 [0.26,0.61] | blocks 0.918 [0.88,0.94] | model MAPE 6.6%
+  pc_cpu    n=65 | model 0.869 [0.80,0.93] | MACs 0.876 [0.82,0.92] | blocks 0.860 [0.81,0.90] | model MAPE 9.7%
+  phone_gpu n=57 | model 0.728 [0.61,0.83] | MACs 0.731 [0.62,0.82] | blocks 0.665 [0.52,0.77] | model MAPE 6.7%
+  phone_cpu n=62 | model 0.965 [0.94,0.99] | MACs 0.977 [0.96,0.99] | blocks 0.811 [0.74,0.87] | model MAPE 7.7%

@@ -1,0 +1,35 @@
+IJB-C 1:1 verification, stand-alone models (exploratory; stage2/PROTOCOL.md section 12(d)).
+  15,658,489 template pairs (19,557 positive). TAR (%) ± binomial 95% half-width.
+
+== N1D1F1 (primary)
+  pc_cuda_fastest                              1e-06:  77.13 ±0.59  1e-05:  85.43 ±0.49  1e-04:  90.93 ±0.40  1e-03:  94.38 ±0.32
+  pc_cuda_median_latency                       1e-06:  78.00 ±0.58  1e-05:  85.38 ±0.50  1e-04:  90.49 ±0.41  1e-03:  94.23 ±0.33
+  pc_cuda_most_accurate                        1e-06:  83.05 ±0.53  1e-05:  89.30 ±0.43  1e-04:  93.05 ±0.36  1e-03:  95.64 ±0.29
+  phone_cpu_fastest                            1e-06:  68.56 ±0.65  1e-05:  78.24 ±0.58  1e-04:  85.26 ±0.50  1e-03:  90.84 ±0.40
+  phone_cpu_median_latency                     1e-06:  76.66 ±0.59  1e-05:  83.88 ±0.52  1e-04:  89.82 ±0.42  1e-03:  93.60 ±0.34
+  phone_cpu_most_accurate                      1e-06:  77.91 ±0.58  1e-05:  87.98 ±0.46  1e-04:  92.90 ±0.36  1e-03:  95.51 ±0.29
+  mobilefacenet_teacher                        1e-06:  42.63 ±0.69  1e-05:  81.19 ±0.55  1e-04:  91.23 ±0.40  1e-03:  94.93 ±0.31
+  within-front ordering at TAR@FAR=1e-4 vs stand-alone mean6 accuracy (same sign?):
+    pc_cuda   median_latency - fastest: TAR -0.43 | accuracy +0.08 | same sign: False
+    pc_cuda   most_accurate - fastest: TAR +2.12 | accuracy +1.72 | same sign: True
+    pc_cuda   most_accurate - median_latency: TAR +2.56 | accuracy +1.64 | same sign: True
+    phone_cpu median_latency - fastest: TAR +4.56 | accuracy +2.73 | same sign: True
+    phone_cpu most_accurate - fastest: TAR +7.63 | accuracy +4.42 | same sign: True
+    phone_cpu most_accurate - median_latency: TAR +3.08 | accuracy +1.69 | same sign: True
+
+== N0D0F1
+  pc_cuda_fastest                              1e-06:  69.85 ±0.64  1e-05:  81.79 ±0.54  1e-04:  89.04 ±0.44  1e-03:  93.66 ±0.34
+  pc_cuda_median_latency                       1e-06:  72.59 ±0.63  1e-05:  81.04 ±0.55  1e-04:  88.35 ±0.45  1e-03:  93.26 ±0.35
+  pc_cuda_most_accurate                        1e-06:  80.01 ±0.56  1e-05:  87.17 ±0.47  1e-04:  92.13 ±0.38  1e-03:  95.20 ±0.30
+  phone_cpu_fastest                            1e-06:  57.44 ±0.69  1e-05:  72.95 ±0.62  1e-04:  82.37 ±0.53  1e-03:  89.49 ±0.43
+  phone_cpu_median_latency                     1e-06:  68.00 ±0.65  1e-05:  80.31 ±0.56  1e-04:  87.71 ±0.46  1e-03:  92.67 ±0.37
+  phone_cpu_most_accurate                      1e-06:  70.15 ±0.64  1e-05:  81.86 ±0.54  1e-04:  90.70 ±0.41  1e-03:  94.87 ±0.31
+  mobilefacenet_teacher                        1e-06:  33.22 ±0.66  1e-05:  64.71 ±0.67  1e-04:  85.66 ±0.49  1e-03:  93.70 ±0.34
+  within-front ordering at TAR@FAR=1e-4 vs stand-alone mean6 accuracy (same sign?):
+    pc_cuda   median_latency - fastest: TAR -0.69 | accuracy +0.08 | same sign: False
+    pc_cuda   most_accurate - fastest: TAR +3.09 | accuracy +1.72 | same sign: True
+    pc_cuda   most_accurate - median_latency: TAR +3.78 | accuracy +1.64 | same sign: True
+    phone_cpu median_latency - fastest: TAR +5.33 | accuracy +2.73 | same sign: True
+    phone_cpu most_accurate - fastest: TAR +8.32 | accuracy +4.42 | same sign: True
+    phone_cpu most_accurate - median_latency: TAR +2.99 | accuracy +1.69 | same sign: True
+

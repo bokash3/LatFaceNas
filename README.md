@@ -52,7 +52,8 @@ This repository contains everything needed to verify the reported numbers from t
 | Supplementary Table S15 (second GPU, RTX 4060 Laptop, exploratory) | `results/stage2/compiled_pc_cuda_rtx4060/` | same script, packaged runner `portable_rtx4060/run_rtx4060.ps1`; `analyses/cross_gpu_agreement.py` |
 | Supplementary Table S16 (pre-specified rule per deployment path, exploratory) | `analyses/out_fronts_runtime_*.txt`, `results/stage2/compiled_pc_cuda_rtx4060/fronts_rtx4060.txt` | `analyses/fronts_from_runtime_session.py` |
 | Supplementary Table S17 (TAR at fixed FAR, exploratory) | `results/stage2/standalone/tar_far.csv`, `tar_far_report.txt` | `stage2/evaluate_tar_far.py` |
-| Supplementary Table S18 (latency of every published-model variant) | `results/stage13_competitors/competitor_table.csv` | `competitors/build_competitor_table.py` |
+| Supplementary Table S18 (IJB-C 1:1 verification of the stand-alone models, exploratory) | `results/stage2/standalone/ijbc_tar.csv`, `ijbc_report.txt` | `stage2/evaluate_ijbc.py` (data: insightface IJB-C package, not distributed) |
+| Supplementary Table S19 (latency of every published-model variant) | `results/stage13_competitors/competitor_table.csv` | `competitors/build_competitor_table.py` |
 | Identity overlap between search pairs and endpoints (Methods, exploratory) | `analyses/out_identity_overlap.txt` | `analyses/identity_overlap.py` (needs the official pair lists) |
 | PC-CPU predictor error by latency third (Results, exploratory) | `analyses/out_pc_cpu_error_by_tertile.txt` | `analyses/pc_cpu_error_by_tertile.py` |
 | Endpoint accuracies (all architectures) | `results/stage2/endpoint_accuracy.csv` | `stage2/evaluate_endpoints.py` |

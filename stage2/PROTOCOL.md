@@ -52,7 +52,7 @@ Otherwise the paper reports no difference (or the reverse) for t.
 
 ## 5. Front robustness
 
-Across seeds: blocks per 100 M MACs, k = 7 share, mean expansion of each front (Table 4 metrics),
+Across seeds: blocks per 100 M MACs, k = 7 share, mean expansion of each front (Supplementary Table S8 metrics),
 reported as mean and range over the 3 seeds. The noise simulation in analyses/noise.py is
 reported as supporting evidence.
 
@@ -159,7 +159,7 @@ cannot change any verdict of sections 1-7.
 
 (c) Stand-alone models: stage2/evaluate_tar_far.py. TAR at FAR = 1e-3 and 1e-2 on every endpoint, threshold set on the
     set's own negative pairs (k = floor(FAR x N_neg) false accepts; k = 3 for 3,000 negatives). FAR = 1e-4 is not
-    reported because the sets have too few negative pairs. Reading: whether the within-front orderings of Table 5
+    reported because the sets have too few negative pairs. Reading: whether the within-front orderings of Table 4
     keep their sign under TAR@FAR = 1e-3.
     Addendum (after the first session and before the second): the first PC-CUDA session (5 rounds,
     1 s per measurement, no burn-in or readiness gate, torch 2.5.1 + CUDA 11.8, modes supernet_eager /
@@ -198,3 +198,24 @@ cannot change any verdict of sections 1-7.
     addendum) the script gave predictor better for supernet path (5 endpoints), exact eager (3), ONNX Runtime (2) and
     TensorRT (2), and MACs better under CUDA Graph (2); for the second GPU these are pre-specified expectations, and
     any departure is reported. (iii) agreement of latency rankings between the two GPUs per path (Kendall tau-b).
+
+(d) Stand-alone models on IJB-C (added before any IJB-C evaluation was run). IJB-C 1:1 verification
+    (23,124 templates, 15,658,489 template pairs of which 19,557 genuine, 469,375 face images) for the six
+    stand-alone networks and the MobileFaceNet teacher (last epoch), weights of section 9, no BN recalibration.
+    Data: NIST stopped distributing IJB-C on 14 March 2023. The copy used is the insightface IJB-C evaluation
+    package (loose crops, 5-point landmarks with detector scores, template and pair lists) as mirrored on Kaggle
+    (https://www.kaggle.com/datasets/xuanbacdao/face-ibj-c), which states no licence; it is not redistributed here.
+    Protocol (stage2/evaluate_ijbc.py, fixed before the first model is scored): faces aligned with the provided
+    5-point landmarks (ijbc_name_5pts_score.txt) to the ArcFace 112 x 112 template; image feature = embedding of
+    the image plus embedding of its horizontal flip; template features by media averaging and summation over media
+    as in the insightface 1:1 evaluation; cosine similarity. Primary configuration N1D1F1 (image features keep
+    their norm and are weighted by the detector score; the default of insightface eval_ijbc.py); secondary N0D0F1
+    (L2-normalised image features, no detector score; closest to the other endpoints).
+    Check before any model is scored: the ROC code applied to the reference scores shipped with the package
+    (result/MS1MV2-ResNet100-ArcFace-*.npy) must give TAR@FAR=1e-4 close to the published 95.6% (ArcFace).
+    Report TAR at FAR = 1e-6, 1e-5, 1e-4, 1e-3 with a binomial 95% half-width over the genuine pairs. Reading
+    fixed now: whether the within-front orderings of Table 4 (fastest, median latency, most accurate) keep their
+    sign at TAR@FAR = 1e-4. Caveat: IJB-C identities overlap with MS1MV2 (both include public figures).
+    Exploratory; it cannot change any verdict of sections 1-7.
+    Check result (run before any model was scored; no model involved): TAR@FAR=1e-4 from the reference scores
+    95.64% (TestMode N0D0F0), 96.18% (N1D1F1), 96.27% (N1D1F2); expectation met.

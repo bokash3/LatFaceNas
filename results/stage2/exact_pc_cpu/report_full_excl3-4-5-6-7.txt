@@ -17,4 +17,4 @@ anchor (supernet path): median 41.827 ms; CV of per-round means 1.2%
   tau-b between the two paths: 0.965
   reproduction of the article's PC-CPU session (supernet path, 65 archs): new/old median ratio 0.987 (range 0.934-1.047); tau-b 0.958
 
-Table 6 control b4d202d3f9d1 (fastest PC-CPU front member): supernet 8.615 ms, exact-size 7.895 ms, ratio 1.091
+Table 5 control b4d202d3f9d1 (fastest PC-CPU front member): supernet 8.615 ms, exact-size 7.895 ms, ratio 1.091

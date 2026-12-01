@@ -20,7 +20,7 @@ keywords:
   - hardware-aware deep learning
 preferred-citation:
   type: article
-  title: "LAT-FaceNAS: matched searches for real-time face recognition on four hardware-runtime targets show latency predictors help only where MACs mis-rank latency"
+  title: "LAT-FaceNAS: matched searches on four hardware-runtime targets show when latency predictors outperform MACs for real-time face recognition"
   authors:
     - family-names: Bokash
       given-names: Mohammed

@@ -31,7 +31,7 @@ for i in range(len(K)):
 cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.03); cb.set_label("Kendall τ-b", fontsize=7)
 for s in ax.spines.values(): s.set_visible(False)
 ax.set_title(f"Inherited-weight accuracy, n = {D['tau']['n']} architectures", loc="left", fontsize=8, fontweight="bold")
-save(fig, "FigureS1_tau_matrix")
+save(fig, "FigureS3_tau_matrix")
 
 # S2: mean faces
 fig, axes = plt.subplots(2, 3, figsize=(110 * MM, 78 * MM))
@@ -42,7 +42,7 @@ for r, ds in enumerate(["calfw", "cplfw"]):
         for s in ax.spines.values(): s.set_visible(False)
         if r == 0: ax.set_title(titles[c], fontsize=7)
     axes[r, 0].set_ylabel(ds.upper(), fontsize=8, fontweight="bold")
-save(fig, "FigureS2_mean_faces")
+save(fig, "FigureS1_mean_faces")
 
 # S3: training curves
 names = [("pc_cuda_fastest", "PC-CUDA fastest"), ("pc_cuda_median_latency", "PC-CUDA median"), ("pc_cuda_most_accurate", "PC-CUDA most accurate"),
@@ -61,5 +61,5 @@ for row, tgt in enumerate(["PC-CUDA", "Phone-CPU"]):
         ax.grid(True, color="#ecebe7", lw=0.5)
         for s in ("top", "right"): ax.spines[s].set_visible(False)
 for ax in axes[1]: ax.set_xlabel("Epoch")
-save(fig, "FigureS3_training_curves")
+save(fig, "FigureS2_training_curves")
 print("done")

@@ -3,7 +3,7 @@ PC-CPU: supernet path versus exact-size networks (exploratory; not specified in 
 
 Question: all PC-CPU latencies of the article were measured through SuperNet.forward (weight slicing). Does timing the
 same architectures as exact-size networks change (i) their ranking by MACs and by the predictor, (ii) the pre-specified
-rule on PC-CPU, and (iii) the PC-CPU speed-ups against published models (Table 6)?
+rule on PC-CPU, and (iii) the PC-CPU speed-ups against published models (Table 5)?
 
 Same laptop and protocol as the PC-CPU validation session (measurement/final_validation_protocol.json, "pc"):
 eager PyTorch on the CPU, 8 threads, batch 1, fp32, 1 x 3 x 112 x 112 input, 1 burn-in + 15 recorded rounds,
@@ -224,10 +224,10 @@ def analyze(args):
             ww = csv.writer(fw); ww.writerow(["arch_id", "macs_m", "exec_median_ms"] + [f"exec_r{k}_ms" for k in rounds])
             for a in ids:
                 ww.writerow([a, pools[a]["macs_m"], med[(a, m)]] + [lat[(a, m)].get(k, "") for k in rounds])
-    ctl = "b4d202d3f9d1"      # fastest PC-CPU front member used as session control in Table 6
+    ctl = "b4d202d3f9d1"      # fastest PC-CPU front member used as session control in Table 5
     hit = [a for a in pools if a.startswith(ctl)]
     if hit and all((hit[0], m) in med for m in MODES):
-        lines.append(f"\nTable 6 control {ctl} (fastest PC-CPU front member): supernet {med[(hit[0], 'supernet_eager')]:.3f} ms, "
+        lines.append(f"\nTable 5 control {ctl} (fastest PC-CPU front member): supernet {med[(hit[0], 'supernet_eager')]:.3f} ms, "
                      f"exact-size {med[(hit[0], 'standalone_eager')]:.3f} ms, ratio {med[(hit[0], 'supernet_eager')] / med[(hit[0], 'standalone_eager')]:.3f}")
     txt = "\n".join(lines); print(txt)
     open(out / f"report_{args.tag}{sfx}.txt", "w", encoding="utf-8").write(txt + "\n")

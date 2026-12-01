@@ -1,4 +1,4 @@
-"""Build supp_data.json (input of supp_figs.py and of Supplementary Tables S2, S5, S6). Run from the repository root."""
+"""Build supp_data.json (input of supp_figs.py and of Supplementary Tables S8, S12, S13). Run from the repository root."""
 import json, csv, re, statistics as st, itertools, math, os
 ROOT = os.environ.get("LATFACENAS_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 J = lambda *p: os.path.join(ROOT, *p)

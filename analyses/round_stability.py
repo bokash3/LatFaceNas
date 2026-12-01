@@ -3,7 +3,7 @@ Post hoc (not pre-specified): round-to-round stability of the latency measuremen
 
 (a) Second-stage validation pools (15 recorded rounds per target): Kendall tau-b of predictor / MACs / block count
     against EACH round's latency (median and range over rounds), next to the value against the 15-round median
-    (= Table 2); mean pairwise tau-b between the rankings of different rounds (test-retest).
+    (= Table 1b); mean pairwise tau-b between the rankings of different rounds (test-retest).
 (b) Anchor drift in every session (second-stage pools and the 42-architecture profiling sessions): the fixed anchor
     architecture is timed at the start, middle and end of every round; per-round anchor mean, its CV across rounds,
     total change first->last round, linear trend in % of the mean per round, and Spearman rho(round, anchor) with a permutation p.

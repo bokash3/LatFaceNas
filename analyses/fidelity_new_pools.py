@@ -1,5 +1,5 @@
 """
-Out-of-sample latency-proxy fidelity on the second-stage validation pools (manuscript Table 2).
+Out-of-sample latency-proxy fidelity on the second-stage validation pools (manuscript Table 1b).
 For each target: Kendall tau-b between measured median latency and (a) the latency predictor's prediction,
 (b) MACs, (c) block count; 95% intervals from 2,000 bootstrap resamples of architectures (seed 2025); MAPE of the predictor.
 Predictions are those stored with the search fronts (the clamped prediction the search used).

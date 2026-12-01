@@ -12,7 +12,7 @@ recalibration without touching the GPU again.
                  equally (momentum 1/n at the n-th batch; what momentum=None does for nn.BatchNorm modules)
 --batches        number of recalibration batches (article: 200)
 --archs all      the 137 architectures of results/stage2/endpoint_accuracy.csv; corners = MIN, MID, MAX and
-                 MobileFaceNet of Supplementary Table S4
+                 MobileFaceNet of Supplementary Table S1
 
 Output: <out>/<bn>_<batches>/<arch_id>.npz (one float32 score vector per benchmark) and
         <out>/endpoint_accuracy_<bn>_<batches>.csv (same columns as endpoint_accuracy.csv). With --bn ema --batches 200

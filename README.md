@@ -23,6 +23,7 @@ This repository contains everything needed to verify the reported numbers from t
 | `pareto/`, `competitors/` | measured Pareto fronts; same-session timing of MobileFaceNet, PocketNet and EdgeFace |
 | `frozen/` | the frozen 42-architecture profiling pool |
 | `stage2/` | second-stage analysis plan (`PROTOCOL.md`) and its experiments: matched searches, endpoint evaluation, CALFW/CPLFW conversion, latency validation of the new pools, stand-alone retraining |
+| `stage3/` | third-stage analysis plan (`PROTOCOL.md`, four additional search seeds and a seed-level test), its runners, the planning simulation and the analysis script; `results/stage3/` holds its outputs |
 | `analyses/` | analysis scripts and their text outputs (`out_*.txt`) |
 | `results/` | all results: profiling latency table, predictors, searches, per-round latency of every validation session, endpoint accuracies, stand-alone results |
 | `data/` | per-round profiling and validation measurements of the main pipeline |
@@ -96,6 +97,8 @@ Set `LATFACENAS_ROOT` to the repository root if a script is started from elsewhe
 ## Protocol
 
 `stage2/PROTOCOL.md` is the written analysis plan of the second stage of the study (Methods of the article). The profiling pool, the latency predictors and one predictor-guided search per target (seed 1337) come from the first stage and were reused unchanged. Sections 1–7 were fixed before any second-stage search or measurement was run; sections 8, 9 and 11 were added later, each before the data it concerns, and section 10 records execution deviations. Section 12, added after the main results, lists the exploratory analyses and the readings fixed before each runtime session. The article refers to the plan as pre-specified and labels everything in section 12 as exploratory.
+
+`stage3/PROTOCOL.md` is the analysis plan of the third stage (four additional search seeds per objective and a seed-level test). It was written after the second-stage results were known and committed, with its analysis script and a dry run on the three second-stage seeds, before the first third-stage search was run; the commit is its time stamp.
 
 ## Licence
 

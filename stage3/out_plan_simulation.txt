@@ -1,0 +1,27 @@
+Between-endpoint correlation: mean off-diagonal 0.47
+
+(1) Adopted seed-level rule (95%, at least 2 of 6, none opposite): null rate (either direction, mean over
+    targets) and power in the stage-2 direction, observed effect / half of it
+  seeds | null  | PC-CUDA     | PC-CPU      | Phone-GPU   | Phone-CPU
+      3 | 0.057 | 0.48 / 0.18 | 0.22 / 0.10 | 0.45 / 0.17 | 0.05 / 0.04
+      4 | 0.064 | 0.69 / 0.29 | 0.36 / 0.14 | 0.70 / 0.26 | 0.07 / 0.05
+      5 | 0.067 | 0.83 / 0.38 | 0.51 / 0.18 | 0.86 / 0.35 | 0.08 / 0.05
+      6 | 0.071 | 0.90 / 0.46 | 0.64 / 0.22 | 0.93 / 0.43 | 0.10 / 0.06
+      7 | 0.071 | 0.95 / 0.52 | 0.74 / 0.26 | 0.97 / 0.52 | 0.11 / 0.06
+      8 | 0.073 | 0.97 / 0.59 | 0.82 / 0.29 | 0.98 / 0.59 | 0.12 / 0.07
+     10 | 0.075 | 0.99 / 0.68 | 0.91 / 0.37 | 1.00 / 0.71 | 0.14 / 0.07
+     12 | 0.075 | 1.00 / 0.76 | 0.95 / 0.45 | 1.00 / 0.79 | 0.17 / 0.08
+
+(2) Variants at seven seeds
+  0.950, >= 2 of 6 | null 0.071 | PC-CUDA 0.95 / 0.52 | Phone-GPU 0.97 / 0.52 | PC-CPU 0.74 / 0.26
+  0.975, >= 2 of 6 | null 0.033 | PC-CUDA 0.87 / 0.36 | Phone-GPU 0.91 / 0.34 | PC-CPU 0.58 / 0.15
+  0.980, >= 2 of 6 | null 0.026 | PC-CUDA 0.83 / 0.31 | Phone-GPU 0.88 / 0.30 | PC-CPU 0.53 / 0.13
+  0.990, >= 2 of 6 | null 0.011 | PC-CUDA 0.68 / 0.19 | Phone-GPU 0.75 / 0.17 | PC-CPU 0.36 / 0.07
+  0.950, >= 3 of 6 | null 0.027 | PC-CUDA 0.74 / 0.23 | Phone-GPU 0.84 / 0.26 | PC-CPU 0.47 / 0.10
+
+(3) Stage-2 rule: null rate (mean over targets) and PC-CUDA power, observed / half
+   3 seeds | null 0.391 | PC-CUDA 0.94 / 0.69
+   5 seeds | null 0.086 | PC-CUDA 0.84 / 0.42
+   7 seeds | null 0.018 | PC-CUDA 0.72 / 0.24
+  10 seeds | null 0.001 | PC-CUDA 0.55 / 0.09
+  12 seeds | null 0.000 | PC-CUDA 0.44 / 0.05

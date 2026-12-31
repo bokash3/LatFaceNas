@@ -4,6 +4,6 @@ The measurements, results, analysis outputs and figures in this repository (the 
 
 You may share and adapt them for any purpose, provided you give appropriate credit (cite the article and this repository), link to the licence and indicate if changes were made.
 
-Copyright (c) 2026 Mohammed Bokash, Amani Almaktari and Vikas T. Humbe.
+Copyright (c) 2026 Mohammed Bokash and the LAT-FaceNAS authors (see CITATION.cff).
 
 The face datasets used to produce these results are not part of this repository and remain under the terms of their providers.

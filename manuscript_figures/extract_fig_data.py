@@ -1,4 +1,4 @@
-"""Build fig_data.json (input of figs.py, Figure 2) from the repository results. Run from the repository root."""
+"""Build fig_data.json (input of figs.py, Supplementary Figure S3) from the repository results. Run from the repository root."""
 import json, csv, statistics as st, os
 ROOT = os.environ.get("LATFACENAS_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 P = ["lfw_heldout", "cfp_fp", "agedb_30", "xqlfw", "calfw", "cplfw"]

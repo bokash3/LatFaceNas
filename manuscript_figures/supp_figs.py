@@ -31,7 +31,7 @@ for i in range(len(K)):
 cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.03); cb.set_label("Kendall τ-b", fontsize=7)
 for s in ax.spines.values(): s.set_visible(False)
 ax.set_title(f"Inherited-weight accuracy, n = {D['tau']['n']} architectures", loc="left", fontsize=8, fontweight="bold")
-save(fig, "FigureS3_tau_matrix")
+save(fig, "FigureS4_tau_matrix")
 
 # S2: mean faces
 fig, axes = plt.subplots(2, 3, figsize=(110 * MM, 78 * MM))

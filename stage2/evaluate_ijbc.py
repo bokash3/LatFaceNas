@@ -25,8 +25,8 @@ Modes
 Outputs (default mode): <standalone root>/ijbc_tar.csv and ijbc_report.txt; image features cached in --cache.
 
 usage (from the project root):
-  python stage2/evaluate_ijbc.py --ijbc "C:\\Users\\bokas\\Downloads\\archive (1)\\IJBC" --check-reference
-  python stage2/evaluate_ijbc.py --ijbc "C:\\Users\\bokas\\Downloads\\archive (1)\\IJBC"
+  python stage2/evaluate_ijbc.py --ijbc <path to the IJBC folder> --check-reference
+  python stage2/evaluate_ijbc.py --ijbc <path to the IJBC folder>
 """
 from __future__ import annotations
 

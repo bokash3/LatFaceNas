@@ -1,27 +1,27 @@
-# LAT-FaceNAS — جلسة القياس على الكرت الثاني (RTX 4060)
+# LAT-FaceNAS: latency session on the second GPU (RTX 4060)
 
-هذه الحزمة تقيس زمن 99 معمارية على الكرت الثاني بخمسة مسارات تشغيل، بنفس بروتوكول الجلسة الكاملة على 3080 Ti.
-لا تحتاج بيانات وجوه ولا أوزان مدرّبة: الأوزان عشوائية، والزمن لا يتأثر بها.
+This package times 99 architectures on the second GPU under five execution paths, with the protocol of the full session on the RTX 3080 Ti.
+It needs no face data and no trained weights: the weights are random, and latency does not depend on them.
 
-## 1. المتطلبات
+## 1. Requirements
 
-- Windows، وتعريف NVIDIA حديث: يجب أن يُظهر الأمر التالي نسخة CUDA بقيمة 12.4 أو أعلى:
+- Windows with a recent NVIDIA driver. The following command must report CUDA 12.4 or later:
 
 ```
 nvidia-smi
 ```
 
-- Anaconda أو Miniconda.
-- نحو 15 GB مساحة فارغة (torch وTensorRT وملفات ONNX والمحركات).
-- انسخ المجلد إلى مسار قصير بلا مسافات ولا حروف عربية، مثلاً:
+- Anaconda or Miniconda.
+- About 15 GB of free disk space (torch, TensorRT, ONNX files and engines).
+- Copy the folder to a short path without spaces or non-Latin characters, for example:
 
 ```
 D:\LATFaceNAS_portable_rtx4060
 ```
 
-## 2. إنشاء البيئة (مرة واحدة، من Anaconda Prompt)
+## 2. Create the environment (once, from Anaconda Prompt)
 
-نفس البيئة التي أنشأناها على اللابتوب الأول:
+The same environment as on the first laptop:
 
 ```
 conda create -n latort python=3.11 -y
@@ -31,40 +31,40 @@ pip install onnxruntime-gpu==1.20.2 numpy onnx
 pip install tensorrt-cu12==10.4.0
 ```
 
-ملاحظات من التجربة الأولى:
+Notes from the first installation:
 
-- النسخة 1.20.1 من onnxruntime-gpu غير موجودة على PyPI، والصحيحة هي 1.20.2.
-- تحميل torch كبير (نحو 2.5 GB)، وإن انقطع يستأنف pip تلقائياً.
-- بناء tensorrt-cu12 يأخذ عدة دقائق لأنه ينزّل مكتبات NVIDIA، فلا توقفه.
-- إن فشل تثبيت TensorRT فأكمل بدونه، وأضف الخيار التالي لكل الأوامر في الخطوة 4:
+- onnxruntime-gpu 1.20.1 is not on PyPI; the right version is 1.20.2.
+- The torch download is large (about 2.5 GB); pip resumes it if it is interrupted.
+- Building tensorrt-cu12 takes several minutes because it downloads NVIDIA libraries; do not stop it.
+- If TensorRT cannot be installed, continue without it and add this option to every command of step 4:
 
 ```
 -NoTrt
 ```
 
-مسار Python في هذه البيئة يكون عادة:
+The Python path of this environment is usually:
 
 ```
-C:\Users\<اسم المستخدم>\anaconda3\envs\latort\python.exe
+C:\Users\<user>\anaconda3\envs\latort\python.exe
 ```
 
-## 3. تجهيز اللابتوب قبل القياس
+## 3. Prepare the laptop
 
-- موصول بالكهرباء طوال الجلسة.
-- وضع الطاقة: أفضل أداء.
-- إلغاء السكون والإسبات وشاشة التوقف أثناء الجلسة.
-- إغلاق المتصفح وأي برنامج يستخدم الكرت.
-- عدم استخدام اللابتوب أثناء القياس.
+- Keep it on mains power for the whole session.
+- Power mode: best performance.
+- Turn off sleep, hibernation and the screen saver during the session.
+- Close the browser and any program that uses the GPU.
+- Do not use the laptop while it is measuring.
 
-## 4. التشغيل (من PowerShell أو Anaconda Prompt)
+## 4. Run (from PowerShell or Anaconda Prompt)
 
-استبدل المسار بمسار Python في بيئتك.
+Replace the path with the Python path of your environment.
 
 ```
 powershell -ExecutionPolicy Bypass -File D:\LATFaceNAS_portable_rtx4060\run_rtx4060.ps1 -Check -Python C:\Users\<user>\anaconda3\envs\latort\python.exe
 ```
 
-يجب أن يظهر:
+Expected output:
 
 ```
 torch 2.5.1+cu124 CUDA 12.4 available True
@@ -72,45 +72,41 @@ GPU NVIDIA GeForce RTX 4060 Laptop GPU
 onnxruntime 1.20.2 [... 'TensorrtExecutionProvider', 'CUDAExecutionProvider' ...]
 ```
 
-ثم الاختبار السريع (3 إلى 5 دقائق). أرسل ناتجه قبل الجلسة الكاملة:
+Then the smoke test (3 to 5 minutes). Check its output before the full session:
 
 ```
 powershell -ExecutionPolicy Bypass -File D:\LATFaceNAS_portable_rtx4060\run_rtx4060.ps1 -Smoke -Python C:\Users\<user>\anaconda3\envs\latort\python.exe
 ```
 
-ثم الجلسة الكاملة (10 إلى 12 ساعة تقريباً، والأنسب ليلاً):
+Then the full session (about 10 to 12 hours, best run overnight):
 
 ```
 powershell -ExecutionPolicy Bypass -File D:\LATFaceNAS_portable_rtx4060\run_rtx4060.ps1 -Full -Python C:\Users\<user>\anaconda3\envs\latort\python.exe
 ```
 
-إن انقطعت الجلسة، أعد الأمر نفسه وستكمل من حيث توقفت.
+If the session is interrupted, run the same command again; it continues from where it stopped.
 
-ثم التحليل:
+Then the analysis:
 
 ```
 powershell -ExecutionPolicy Bypass -File D:\LATFaceNAS_portable_rtx4060\run_rtx4060.ps1 -Analyze -Python C:\Users\<user>\anaconda3\envs\latort\python.exe
 ```
 
-## 5. ما ترسله بعد الانتهاء
+## 5. Results
 
-المجلد كاملاً، عدا المجلدين onnx وtrt_cache (كبيران ولا حاجة لهما):
+The results are written to this folder; its subfolders onnx and trt_cache are large and not needed afterwards:
 
 ```
 D:\LATFaceNAS_portable_rtx4060\results\stage2\compiled_pc_cuda_rtx4060
 ```
 
-انسخه إلى اللابتوب الأول داخل:
+Copy it to `results\stage2\` of the main project.
 
-```
-D:\LATFaceNAS_Final\results\stage2\
-```
+## Notes
 
-## ملاحظات
-
-- لا تعدّل أي ملف داخل الحزمة: طريقة قراءة النتيجة مسجلة مسبقاً في stage2\PROTOCOL.md (القسم 12).
-- أول جولة (التمهيدية) أبطأ لأن TensorRT يبني محركاً لكل معمارية، وهي مستبعدة من التحليل.
-- إن ظهرت رسائل تبدأ بالعلامة التالية فأرسلها فوراً ولا تنتظر نهاية الجلسة:
+- Do not change any file of the package: how the result is read was fixed beforehand in stage2\PROTOCOL.md (section 12).
+- The first (burn-in) round is slower because TensorRT builds one engine per architecture; it is excluded from the analysis.
+- Check messages that start with the following mark at once, without waiting for the end of the session:
 
 ```
 [!]

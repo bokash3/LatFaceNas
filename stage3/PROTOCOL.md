@@ -195,4 +195,23 @@ Expected cost at seven seeds: 20 searches (about 3 h each), about 90 architectur
 
 ## 10. Execution notes
 
-(none)
+Recorded as they happened; none of them changes a setting of section 3 or a rule of section 5.
+
+1. Operating system of the PC sessions. Both stage-3 PC sessions (PC-CUDA, PC-CPU) ran on Windows build
+   10.0.26300; the stage-2 PC sessions ran on build 10.0.26200 (platform field of each provenance.json).
+   Hardware, drivers' settings, the measurement protocol file, the benchmark scripts and the checkpoint are
+   unchanged. The bridge architectures (section 4) exist to detect the effect of such a change.
+2. PC-CPU bridge. Kendall tau-b between the stage-2 and stage-3 medians of the 10 bridge architectures = 1.000,
+   median ratio stage 3 / stage 2 = 1.108, outside [0.95, 1.05]. Under the rule fixed in section 5 the target is
+   labelled "between-session shift", and reading (c) (new seeds only) is reported in the main text beside the
+   primary verdict for PC-CPU. D is unaffected by a uniform change of speed.
+3. Phone-CPU, first start. The runner stopped before any measurement with "Exactly one authorized Android device is
+   required" (adb authorisation). After the phone was authorised the session was started from the beginning;
+   no measurement existed before that start.
+4. Phone-GPU, first start. The adb server on the PC stopped while the models were being copied to the phone
+   ("cannot connect to daemon at tcp:5037"), after about 88 of 99 files and before burn-in. session_state.json
+   recorded 0 burn-in and 0 recorded rounds. adb was restarted and the runner was resumed with -Resume, which
+   deletes the copies on the phone, copies and verifies all 99 files again and starts at burn-in round 1.
+   All 1,616 benchmark runs of the session report full delegation (every graph: "Replacing N out of N node(s)",
+   one partition); the configuration recorded in provenance.json is identical to that of the stage-2 Phone-GPU
+   session.

@@ -1,0 +1,89 @@
+target phone_cpu: stage-2 session 62 finalists. Reproduction of the published stage-2 D (analyses/rule_robustness_phone_cpu.json): max |difference| = 3.55e-15 -> OK
+stage-3 session: 86 finalists + 10 bridge architectures
+bridge diagnostic: tau-b 1.000, median ratio stage3/stage2 0.997 -> consistent
+accuracy floors (minimum over each session's finalists): lfw_heldout 98.47 / 98.56; cfp_fp 82.16 / 82.20; agedb_30 91.77 / 91.75; xqlfw 73.33 / 73.07; calfw 90.97 / 90.97; cplfw 76.92 / 76.92
+
+PRIMARY seed-level rule, n = 7 (seeds 1337, 2027, 3141, 4099, 5101, 6151, 7177): '+' on 0, '-' on 0 -> no difference
+    lfw_heldout     +1.4   -23.9   +12.9   -11.6    +2.4    -2.8   +11.7 | mean   -1.43 [ -13.44, +10.58] 0 | sign-flip p 0.844
+    cfp_fp         +10.9   -32.0    +6.0    +5.5   -15.9   +27.9   -11.6 | mean   -1.31 [ -19.68, +17.07] 0 | sign-flip p 0.906
+    agedb_30       +23.7   -27.5   -26.1    -4.2    -0.8    -3.9   +11.1 | mean   -3.94 [ -21.03, +13.14] 0 | sign-flip p 0.594
+    xqlfw           -6.5    -4.7   +10.7   +43.4   -38.5   -10.6    -5.1 | mean   -1.63 [ -24.47, +21.22] 0 | sign-flip p 0.781
+    calfw          +16.0   -11.5    +1.5    +4.5    -8.9    +4.2   +20.9 | mean   +3.83 [  -7.14, +14.79] 0 | sign-flip p 0.422
+    cplfw           +1.1   -24.2    +2.9    +1.1   -17.3   +17.0    -4.8 | mean   -3.46 [ -16.12,  +9.20] 0 | sign-flip p 0.500
+
+(a) six-endpoint mean per seed: +7.8 -20.6 +1.3 +6.4 -13.2 +5.3 +3.7 | mean -1.32, t-test p = 0.7621, sign-flip p = 0.750
+
+(b) stage-2 rule on all seeds: '+' on 0, '-' on 0 -> none
+    lfw_heldout  pooled   -1.43 [  -1.46,  -1.38] 0
+    cfp_fp       pooled   -1.31 [  -1.38,  -1.26] 0
+    agedb_30     pooled   -3.94 [  -4.01,  -3.87] 0
+    xqlfw        pooled   -1.63 [  -1.66,  -1.58] 0
+    calfw        pooled   +3.83 [  +3.76,  +3.87] 0
+    cplfw        pooled   -3.46 [  -3.51,  -3.42] 0
+
+(c) new seeds only (n = 4): '+' on 0, '-' on 0 -> no difference
+    lfw_heldout    -11.6    +2.4    -2.8   +11.7 | mean   -0.08 [ -15.61, +15.46] 0 | sign-flip p 1.000
+    cfp_fp          +5.5   -15.9   +27.9   -11.6 | mean   +1.49 [ -30.20, +33.18] 0 | sign-flip p 0.875
+    agedb_30        -4.2    -0.8    -3.9   +11.1 | mean   +0.55 [ -10.92, +12.03] 0 | sign-flip p 1.000
+    xqlfw          +43.4   -38.5   -10.6    -5.1 | mean   -2.72 [ -56.85, +51.41] 0 | sign-flip p 0.750
+    calfw           +4.5    -8.9    +4.2   +20.9 | mean   +5.19 [ -14.27, +24.65] 0 | sign-flip p 0.625
+    cplfw           +1.1   -17.3   +17.0    -4.8 | mean   -1.01 [ -23.67, +21.64] 0 | sign-flip p 0.875
+
+(d) without seed 1337 (n = 6): '+' on 0, '-' on 0 -> no difference
+    lfw_heldout    -23.9   +12.9   -11.6    +2.4    -2.8   +11.7 | mean   -1.90 [ -16.76, +12.96] 0 | sign-flip p 0.812
+    cfp_fp         -32.0    +6.0    +5.5   -15.9   +27.9   -11.6 | mean   -3.34 [ -25.33, +18.65] 0 | sign-flip p 0.750
+    agedb_30       -27.5   -26.1    -4.2    -0.8    -3.9   +11.1 | mean   -8.56 [ -24.50,  +7.38] 0 | sign-flip p 0.281
+    xqlfw           -4.7   +10.7   +43.4   -38.5   -10.6    -5.1 | mean   -0.81 [ -29.10, +27.48] 0 | sign-flip p 0.938
+    calfw          -11.5    +1.5    +4.5    -8.9    +4.2   +20.9 | mean   +1.80 [ -10.35, +13.95] 0 | sign-flip p 0.750
+    cplfw          -24.2    +2.9    +1.1   -17.3   +17.0    -4.8 | mean   -4.23 [ -19.79, +11.33] 0 | sign-flip p 0.469
+
+(e) accuracy at matched latency budgets (points), primary rule: '+' on 0, '-' on 0 -> no difference
+    lfw_heldout     +0.0    -0.2    +0.2    -0.1    +0.0    -0.1    +0.1 | mean   -0.01 [  -0.11,  +0.10] 0 | sign-flip p 0.891
+    cfp_fp          +0.2    -1.6    +0.6    +0.2    -0.5    +1.0    -0.6 | mean   -0.09 [  -0.88,  +0.69] 0 | sign-flip p 0.781
+    agedb_30        +0.2    -0.4    -0.1    -0.0    +0.1    -0.1    -0.0 | mean   -0.05 [  -0.22,  +0.12] 0 | sign-flip p 0.516
+    xqlfw           -0.4    -0.0    +0.3    +1.2    -1.2    -0.6    -0.5 | mean   -0.18 [  -0.87,  +0.52] 0 | sign-flip p 0.516
+    calfw           -0.0    -0.1    +0.1    +0.1    -0.1    -0.0    +0.1 | mean   -0.00 [  -0.09,  +0.09] 0 | sign-flip p 1.000
+    cplfw           -0.1    -0.9    +0.2    +0.0    -0.5    +0.7    -0.4 | mean   -0.13 [  -0.62,  +0.35] 0 | sign-flip p 0.531
+
+(f) common accuracy floor for all seeds (min over both stages - 0.1): '+' on 0, '-' on 0 -> no difference
+    lfw_heldout     +1.4   -23.9   +12.9   -10.8    +2.2    -2.3   +10.4 | mean   -1.46 [ -13.15, +10.24] 0 | sign-flip p 0.812
+    cfp_fp         +10.9   -32.0    +6.0    +5.4   -15.8   +27.7   -11.4 | mean   -1.31 [ -19.59, +16.96] 0 | sign-flip p 0.906
+    agedb_30       +23.5   -27.2   -25.9    -4.2    -0.8    -3.9   +11.1 | mean   -3.92 [ -20.86, +13.03] 0 | sign-flip p 0.594
+    xqlfw           -5.9    -4.2    +9.5   +43.4   -38.5   -10.6    -5.1 | mean   -1.63 [ -24.37, +21.10] 0 | sign-flip p 0.750
+    calfw          +16.0   -11.5    +1.5    +4.5    -8.9    +4.2   +20.9 | mean   +3.83 [  -7.14, +14.79] 0 | sign-flip p 0.422
+    cplfw           +1.1   -24.2    +2.9    +1.1   -17.3   +17.0    -4.8 | mean   -3.46 [ -16.12,  +9.20] 0 | sign-flip p 0.500
+    reference (1.1 x max latency, min accuracy - 0.1): '+' on 0, '-' on 0 -> no difference
+    reference (1.1 x max latency, min accuracy - 1.0): '+' on 0, '-' on 0 -> no difference
+    reference (1.1 x max latency, min accuracy - 3.0): '+' on 0, '-' on 0 -> no difference
+    reference (1.5 x max latency, min accuracy - 0.1): '+' on 0, '-' on 0 -> no difference
+    reference (1.5 x max latency, min accuracy - 1.0): '+' on 0, '-' on 0 -> no difference
+    reference (1.5 x max latency, min accuracy - 3.0): '+' on 0, '-' on 0 -> no difference
+
+(g) without XQLFW (>= 2 of 5): '+' on 0, '-' on 0 -> no difference
+    lfw_heldout     +1.4   -23.9   +12.9   -11.6    +2.4    -2.8   +11.7 | mean   -1.43 [ -13.44, +10.58] 0 | sign-flip p 0.844
+    cfp_fp         +10.9   -32.0    +6.0    +5.5   -15.9   +27.9   -11.6 | mean   -1.31 [ -19.68, +17.07] 0 | sign-flip p 0.906
+    agedb_30       +23.7   -27.5   -26.1    -4.2    -0.8    -3.9   +11.1 | mean   -3.94 [ -21.03, +13.14] 0 | sign-flip p 0.594
+    calfw          +16.0   -11.5    +1.5    +4.5    -8.9    +4.2   +20.9 | mean   +3.83 [  -7.14, +14.79] 0 | sign-flip p 0.422
+    cplfw           +1.1   -24.2    +2.9    +1.1   -17.3   +17.0    -4.8 | mean   -3.46 [ -16.12,  +9.20] 0 | sign-flip p 0.500
+
+(h) tie-rule regret over the stage-3 pool (mean over 60 thresholds; MACs | predictor)
+    lfw_heldout  MACs  0.34% (2/60) | predictor  0.00% (0/60)
+    cfp_fp       MACs  0.48% (5/60) | predictor  0.01% (2/60)
+    agedb_30     MACs  0.99% (8/60) | predictor  0.01% (1/60)
+    xqlfw        MACs  0.00% (0/60) | predictor  0.00% (0/60)
+    calfw        MACs  0.27% (5/60) | predictor  0.12% (6/60)
+    cplfw        MACs  0.52% (7/60) | predictor  0.02% (3/60)
+
+(j) Kendall tau-b with measured latency, stage-3 finalists (n = 86): predictor 0.968 [0.95,0.98] | MACs 0.962 [0.94,0.98] | blocks 0.858 [0.80,0.89]
+
+(i) front structure per seed (blocks per 100 M MACs / k = 7 share % / mean expansion)
+    model 5.09/19.8/3.32 | 5.73/23.8/3.00 | 5.41/27.1/3.12 | 5.35/22.5/3.49 | 5.48/23.9/3.09 | 5.47/26.9/3.26 | 6.49/13.9/2.73 | mean bpm 5.58 [5.09-6.49]
+    macs  6.28/17.9/2.69 | 5.65/36.2/3.07 | 5.89/32.9/3.07 | 5.68/23.9/3.16 | 5.98/36.8/2.78 | 5.55/43.4/3.13 | 6.13/31.6/2.69 | mean bpm 5.88 [5.55-6.28]
+
+(k) log-ratio scale 100 ln(HV_pred / HV_MACs), primary rule: '+' on 0, '-' on 0 -> no difference
+    lfw_heldout     +1.4   -27.3   +12.1   -12.3    +2.4    -2.9   +11.1 | mean   -2.23 [ -15.04, +10.58] 0 | sign-flip p 0.688
+    cfp_fp         +10.3   -38.6    +5.9    +5.4   -17.4   +24.6   -12.3 | mean   -3.15 [ -22.59, +16.29] 0 | sign-flip p 0.719
+    agedb_30       +21.3   -32.1   -30.3    -4.3    -0.8    -4.0   +10.6 | mean   -5.66 [ -23.85, +12.54] 0 | sign-flip p 0.422
+    xqlfw           -6.7    -4.8   +10.1   +36.0   -48.6   -11.2    -5.3 | mean   -4.35 [ -27.78, +19.08] 0 | sign-flip p 0.594
+    calfw          +14.8   -12.2    +1.5    +4.4    -9.4    +4.1   +19.0 | mean   +3.20 [  -7.38, +13.77] 0 | sign-flip p 0.500
+    cplfw           +1.1   -27.7    +2.9    +1.1   -19.0   +15.7    -5.0 | mean   -4.41 [ -17.89,  +9.06] 0 | sign-flip p 0.438

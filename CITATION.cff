@@ -11,6 +11,10 @@ authors:
     email: bokash3@gmail.com
   - family-names: Almaktari
     given-names: Amani
+  - family-names: Noman
+    given-names: Abdulrahman
+  - family-names: Qamhan
+    given-names: Mustafa A.
   - family-names: Humbe
     given-names: Vikas T.
 keywords:
@@ -20,12 +24,16 @@ keywords:
   - hardware-aware deep learning
 preferred-citation:
   type: article
-  title: "LAT-FaceNAS: matched searches on four hardware-runtime targets show when latency predictors outperform MACs for real-time face recognition"
+  title: "LAT-FaceNAS: Evaluating When Latency Predictors Outperform MACs in Hardware-Aware Neural Architecture Search for Real-Time Face Recognition"
   authors:
     - family-names: Bokash
       given-names: Mohammed
     - family-names: Almaktari
       given-names: Amani
+    - family-names: Noman
+      given-names: Abdulrahman
+    - family-names: Qamhan
+      given-names: Mustafa A.
     - family-names: Humbe
       given-names: Vikas T.
   year: 2026

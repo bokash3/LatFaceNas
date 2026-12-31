@@ -1,0 +1,473 @@
+{
+  "stage": "revision-matched-search",
+  "protocol": "revision/PROTOCOL.md v1",
+  "status": "PREDICTED_FRONT_ONLY",
+  "run": "model_pc_cuda_s4099",
+  "objective_kind": "model",
+  "device": "PC-torch-cuda",
+  "objective": {
+    "maximize": "search-time LFW accuracy (%), first 2,000 pairs",
+    "minimize": "Stage-07 predicted latency (ms)"
+  },
+  "provenance": {
+    "supernet_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+    "predictor_sha256": "9c16ec30f6b7239ec366f3f13e32b85d73bd6fea905a4ba8f628e880bc8f233a",
+    "lfw_sha256": "dab373a25460a36f81aab8517d18b9050e9e2e3ea48530d4265234c8aed1f291",
+    "supernet_epoch_field": 19,
+    "search_version": "latfacenas-rebuild-stage09-search-v1.0"
+  },
+  "search_config": {
+    "pop_size": 50,
+    "generations": 20,
+    "mutation_prob": 0.3,
+    "crossover_prob": 0.5,
+    "seed": 4099,
+    "max_attempt_factor": 200
+  },
+  "stats": {
+    "attempted": 1350,
+    "unique_considered": 1050,
+    "duplicate_skips": 300,
+    "accuracy_cache_hits": 63,
+    "accuracy_evaluations": 987,
+    "accepted_candidates": 1050,
+    "generations_completed": 20,
+    "early_stop_reason": null
+  },
+  "pareto": [
+    {
+      "arch_id": "92def91fbde00b50a83d13b96494bf2e694bdf478bf081740a7be894adf51f08",
+      "acc_search_pct": 99.05,
+      "macs_m": 213.773568,
+      "n_blocks": 5,
+      "generation": 13,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "objective_value": 2.2974214563913717,
+      "predicted_latency_ms_by_target": {
+        "Phone-GPU": 1.9724738778116078,
+        "Phone-CPU": 9.514985520855824,
+        "PC-torch-cpu": 26.880443569467353,
+        "PC-torch-cuda": 2.2974214563913717
+      }
+    },
+    {
+      "arch_id": "7c94702fdba18c6f1280e9a7a471059fcc6f6cbd300a2a9301c3d7fc48d8e9f1",
+      "acc_search_pct": 99.15,
+      "macs_m": 221.513216,
+      "n_blocks": 5,
+      "generation": 16,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "objective_value": 2.305778565650981,
+      "predicted_latency_ms_by_target": {
+        "Phone-GPU": 2.082675474550242,
+        "Phone-CPU": 9.720772512280448,
+        "PC-torch-cpu": 26.08203540073809,
+        "PC-torch-cuda": 2.305778565650981
+      }
+    },
+    {
+      "arch_id": "03c60791f47c010c4c01895d35c8a1d88bacf91806e11c4a05b46883db8d16bf",
+      "acc_search_pct": 99.2,
+      "macs_m": 219.70688,
+      "n_blocks": 5,
+      "generation": 13,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "objective_value": 2.3436872972486977,
+      "predicted_latency_ms_by_target": {
+        "Phone-GPU": 2.0727453247107124,
+        "Phone-CPU": 9.609499821684771,
+        "PC-torch-cpu": 24.989188508797426,
+        "PC-torch-cuda": 2.3436872972486977
+      }
+    },
+    {
+      "arch_id": "594bbce2dcbbadc57c012646374926f7e18f2ade4b8d673aff4d6951ed72b667",
+      "acc_search_pct": 99.3,
+      "macs_m": 198.57024,
+      "n_blocks": 6,
+      "generation": 18,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            6
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "objective_value": 2.835833187924139,
+      "predicted_latency_ms_by_target": {
+        "Phone-GPU": 1.9395200315224423,
+        "Phone-CPU": 8.828304116213905,
+        "PC-torch-cpu": 24.90662691080297,
+        "PC-torch-cuda": 2.835833187924139
+      }
+    },
+    {
+      "arch_id": "01f2ffc07d4299588dc1a4ec415c28af9bdb2e5d0b01e9728a427ac65707e32f",
+      "acc_search_pct": 99.35,
+      "macs_m": 259.496448,
+      "n_blocks": 7,
+      "generation": 17,
+      "origin": "mutation",
+      "arch": {
+        "depths": [
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            6,
+            6,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            7,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "objective_value": 3.3938379269256487,
+      "predicted_latency_ms_by_target": {
+        "Phone-GPU": 2.1237544465084754,
+        "Phone-CPU": 11.738209513906616,
+        "PC-torch-cpu": 35.33008459848575,
+        "PC-torch-cuda": 3.3938379269256487
+      }
+    },
+    {
+      "arch_id": "0255c5646714395055d7fd75df8ac411b361cb82e8d5b64a75000e905924e431",
+      "acc_search_pct": 99.4,
+      "macs_m": 299.938304,
+      "n_blocks": 10,
+      "generation": 17,
+      "origin": "mutation",
+      "arch": {
+        "depths": [
+          3,
+          1,
+          4,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            6,
+            4
+          ],
+          [
+            6
+          ],
+          [
+            2,
+            6,
+            4,
+            2
+          ],
+          [
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            7,
+            7,
+            3,
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "objective_value": 4.473900792346847,
+      "predicted_latency_ms_by_target": {
+        "Phone-GPU": 2.4078637886088154,
+        "Phone-CPU": 12.293183051116392,
+        "PC-torch-cpu": 48.397417392719746,
+        "PC-torch-cuda": 4.473900792346847
+      }
+    },
+    {
+      "arch_id": "984e4c74f8403a11c7d09518bdff5336d40a4ef49f7566d7b093f0e87715e8b8",
+      "acc_search_pct": 99.45,
+      "macs_m": 280.04352,
+      "n_blocks": 11,
+      "generation": 19,
+      "origin": "crossover",
+      "arch": {
+        "depths": [
+          3,
+          1,
+          4,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2,
+            6,
+            4
+          ],
+          [
+            6
+          ],
+          [
+            2,
+            6,
+            4,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            7,
+            3,
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "objective_value": 4.826219663997517,
+      "predicted_latency_ms_by_target": {
+        "Phone-GPU": 2.2102316027196642,
+        "Phone-CPU": 11.66199694934273,
+        "PC-torch-cpu": 47.489792936147595,
+        "PC-torch-cuda": 4.826219663997517
+      }
+    }
+  ]
+}

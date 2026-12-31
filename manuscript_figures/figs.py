@@ -1,13 +1,15 @@
-"""Figures 1-3 for the Scientific Reports draft (LAT-FaceNAS). Usage: python3 figs.py <fig_data.json> <outdir>"""
+"""Figures 2 and 3 and Supplementary Figure S3 of the LAT-FaceNAS article (Figure 1: fig1_design.py).
+Usage: python3 figs.py <fig_data.json> <stage3 analysis folder> <outdir>
+  fig_data.json: second-stage fronts (manuscript_figures/fig_data.json)
+  analysis folder: results/stage3/analysis (per-seed D of all seven seeds, stage3/analyze_seeds.py)"""
 import json, sys, os
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.ticker import NullFormatter
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 from matplotlib.lines import Line2D
 
-data_path, out = sys.argv[1], sys.argv[2]
+data_path, an_dir, out = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(out, exist_ok=True)
 plt.rcParams.update({"font.family": "Liberation Sans", "font.size": 7.5, "axes.linewidth": 0.6,
                      "xtick.major.width": 0.6, "ytick.major.width": 0.6, "xtick.major.size": 2.5, "ytick.major.size": 2.5,
@@ -21,10 +23,9 @@ def save(fig, name):
         fig.savefig(os.path.join(out, f"{name}.{ext}"), bbox_inches="tight", facecolor="white")
     plt.close(fig)
 
-# ------------------------------------------------------------------ Figure 2: measured fronts
+# ------------------------------------------------------------------ Supplementary Fig. S3: measured fronts, second-stage seeds
 D = json.load(open(data_path))
-TITLE = {"pc_cuda": ("PC-CUDA", "predictor better"), "pc_cpu": ("PC-CPU", "MACs better"),
-         "phone_cpu": ("Phone-CPU", "no difference"), "phone_gpu": ("Phone-GPU", "MACs better")}
+TITLE = {"pc_cuda": "PC-CUDA", "pc_cpu": "PC-CPU", "phone_cpu": "Phone-CPU", "phone_gpu": "Phone-GPU"}
 SEEDS = [("s1337", "-"), ("s2027", "--"), ("s3141", ":")]
 
 def front(points):
@@ -46,8 +47,7 @@ for ax, t in zip(axes.flat, ["pc_cuda", "pc_cpu", "phone_cpu", "phone_gpu"]):
             xs, ys = zip(*nd)
             ax.step(xs, ys, where="post", color=col, ls=ls, lw=1.2, zorder=3)
             ax.plot(xs, ys, ls="none", marker=mk, ms=3.2, mfc=col, mec="white", mew=0.5, zorder=4)
-    name, verdict = TITLE[t]
-    ax.set_title(f"{name}  ·  {verdict}", loc="left", fontsize=8, fontweight="bold")
+    ax.set_title(f"{TITLE[t]}  ·  second-stage seeds", loc="left", fontsize=8, fontweight="bold")
     if t == "pc_cpu":
         ax.set_xscale("log")
         ax.set_xticks([8, 10, 20, 40, 80]); ax.set_xticklabels(["8", "10", "20", "40", "80"]); ax.xaxis.set_minor_formatter(NullFormatter())
@@ -66,7 +66,58 @@ handles = [Line2D([], [], color=BLUE, marker="o", ms=3.5, mec="white", lw=1.2, l
            Line2D([], [], color=GRAY, marker="o", ls="none", ms=3, label="all finalists of the target")]
 fig.legend(handles=handles, loc="lower center", ncol=6, frameon=False, bbox_to_anchor=(0.5, -0.035), fontsize=7)
 fig.tight_layout(rect=(0, 0.03, 1, 1))
-save(fig, "Figure2_measured_fronts")
+save(fig, "FigureS3_measured_fronts_stage2")
+
+
+# ------------------------------------------------------------------ Figure 2: per-seed hypervolume difference, seven seeds
+EP = [("lfw_heldout", "Held-out\nLFW"), ("cfp_fp", "CFP-FP"), ("agedb_30", "AgeDB-30"), ("xqlfw", "XQLFW"),
+      ("calfw", "CALFW"), ("cplfw", "CPLFW")]
+NAME = {"pc_cuda": "PC-CUDA", "pc_cpu": "PC-CPU", "phone_cpu": "Phone-CPU", "phone_gpu": "Phone-GPU"}
+SEED2 = {1337, 2027, 3141}
+
+def fig2_seed_level():
+    fig, axes = plt.subplots(2, 2, figsize=(183 * MM, 118 * MM), sharey=True)
+    rng = __import__("numpy").random.default_rng(7)
+    for ax, t in zip(axes.flat, ["pc_cuda", "pc_cpu", "phone_cpu", "phone_gpu"]):
+        A = json.load(open(os.path.join(an_dir, f"{t}.json")))
+        seeds, P = A["seeds"], A["primary"]
+        ax.axhline(0, color=INK2, lw=0.7, zorder=1)
+        for i, (e, lab) in enumerate(EP):
+            r = P["rows"][e]
+            col = BLUE if r["sign"] == "+" else ORANGE if r["sign"] == "-" else INK2
+            jit = rng.uniform(-0.17, 0.17, len(seeds))
+            for s, v, dx in zip(seeds, r["values"], jit):
+                old = s in SEED2
+                ax.plot(i + dx, v, marker="o", ms=3.6, ls="none", zorder=3,
+                        mfc="white" if old else GRAY, mec=INK2 if old else "#7d7c78", mew=0.7)
+            lo, hi = r["ci"]
+            ax.plot([i + 0.30, i + 0.30], [lo, hi], color=col, lw=1.6, solid_capstyle="butt", zorder=4)
+            ax.plot(i + 0.30, r["mean"], marker="D", ms=4.2, mfc=col, mec="white", mew=0.6, ls="none", zorder=5)
+        verdict = {"predictor better": f"predictor better on {P['npos']} of 6",
+                   "MACs better": f"MACs better on {P['nneg']} of 6"}.get(P["verdict"], "no difference")
+        ax.set_title(f"{NAME[t]}  ·  {verdict}", loc="left", fontsize=8, fontweight="bold")
+        ax.set_xticks(range(6)); ax.set_xticklabels([l for _, l in EP], fontsize=7)
+        ax.set_xlim(-0.5, 5.65)
+        ax.grid(True, axis="y", color="#e6e5e1", lw=0.5, zorder=0)
+        for sp in ("top", "right"):
+            ax.spines[sp].set_visible(False)
+    for ax in axes[:, 0]:
+        ax.set_ylabel("Hypervolume difference,\npredictor − MACs (% of MACs)")
+    axes[0, 0].set_ylim(-50, 100)
+    axes[0, 0].set_yticks([-40, -20, 0, 20, 40, 60, 80, 100])
+    for ax in axes[:, 1]:
+        ax.tick_params(labelleft=False)
+    handles = [Line2D([], [], marker="o", ms=3.6, mfc="white", mec=INK2, mew=0.7, ls="none", label="seed 1337, 2027 or 3141 (second stage)"),
+               Line2D([], [], marker="o", ms=3.6, mfc=GRAY, mec="#7d7c78", mew=0.7, ls="none", label="seed 4099, 5101, 6151 or 7177 (third stage)"),
+               Line2D([], [], marker="D", ms=4.2, mfc=INK2, mec="white", ls="none", label="mean over the seven seeds"),
+               Line2D([], [], color=INK2, lw=1.6, label="95% t-interval, includes zero"),
+               Line2D([], [], color=BLUE, lw=1.6, label="95% t-interval above zero"),
+               Line2D([], [], color=ORANGE, lw=1.6, label="95% t-interval below zero")]
+    fig.legend(handles=handles, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, -0.06), fontsize=7)
+    fig.tight_layout(rect=(0, 0.06, 1, 1), w_pad=0.6)
+    return fig
+
+save(fig2_seed_level(), "Figure2_seed_level")
 
 # ------------------------------------------------------------------ Figure 3: stand-alone vs inherited
 SA = {  # latency (ms, own target), inherited mean6, stand-alone mean6
@@ -109,35 +160,4 @@ fig.legend(handles=handles, loc="lower center", ncol=4, frameon=False, bbox_to_a
 fig.tight_layout(rect=(0, 0.04, 1, 1))
 save(fig, "Figure3_standalone")
 
-# ------------------------------------------------------------------ Figure 1: study design
-fig, ax = plt.subplots(figsize=(183 * MM, 82 * MM))
-ax.set_xlim(0, 184); ax.set_ylim(0, 82); ax.axis("off")
-W, H = 42, 30
-X = [1.5, 47.8, 94.1, 140.4]
-def box(x, y, title, body, fc="#eef4fc", ec=BLUE):
-    ax.add_patch(FancyBboxPatch((x, y), W, H, boxstyle="round,pad=0.4,rounding_size=2", fc=fc, ec=ec, lw=0.8))
-    ax.text(x + 1.6, y + H - 2.0, title, fontsize=7, fontweight="bold", va="top")
-    ax.text(x + 1.6, y + H - 7.6, body, fontsize=5.8, va="top", linespacing=1.4, color="#2b2b2a")
-def arrow(x1, y1, x2, y2):
-    ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle="-|>", mutation_scale=8, color=INK2, lw=0.8, shrinkA=0, shrinkB=0))
-Y1, Y2 = 48, 6
-box(X[0], Y1, "1  Profiling pool", "42 architectures (78–749 M\nMACs, 5–17 blocks), timed on\nfour hardware–runtime targets\nin randomized rounds")
-box(X[1], Y1, "2  Latency predictors", "ridge, random forest, NNLS\nfitted per target; chosen by\nleave-one-out τ (nested LOO)")
-box(X[2], Y1, "3  Matched searches", "MACs- vs predictor-guided\nseeds 1337, 2027, 3141\n(same seed, same start)\n15 runs × 1,050 architectures")
-box(X[3], Y1, "Weight-sharing supernet", "MobileFaceNet-style space\ntrained on MS1MV2\n(sandwich rule); BatchNorm\nrecalibrated per subnet", fc="#f3f3f1", ec=INK2)
-box(X[0], Y2, "4  Measured validation", "all finalists of a target in\none session (57–65 archs);\nburn-in + 15 rounds, anchor,\nthermal / readiness gates")
-box(X[1], Y2, "5  Six accuracy endpoints", "LFW folds 5–10, CFP-FP,\nAgeDB-30, XQLFW, CALFW,\nCPLFW; the search used only\nLFW pairs 1–2,000")
-box(X[2], Y2, "6  Comparison", "hypervolume per seed and\nendpoint, pre-specified rule;\nre-ranking regret;\nexploratory decomposition")
-box(X[3], Y2, "7  Stand-alone check", "3 front members per target\n(PC-CUDA, Phone-CPU),\nretrained with the 24-epoch\nrecipe of the MobileFaceNet\nteacher", fc="#eaf7f1", ec=AQUA)
-ym1, ym2 = Y1 + H / 2, Y2 + H / 2
-for a, b in ((0, 1), (1, 2)):
-    arrow(X[a] + W + 0.9, ym1, X[b] - 0.9, ym1)
-arrow(X[3] - 0.9, ym1, X[2] + W + 0.9, ym1)          # supernet -> searches
-for a, b in ((0, 1), (1, 2), (2, 3)):
-    arrow(X[a] + W + 0.9, ym2, X[b] - 0.9, ym2)
-xc3, xc0 = X[2] + W / 2, X[0] + W / 2               # elbow: searches -> validation
-ax.plot([xc3, xc3, xc0], [Y1 - 0.9, 42, 42], color=INK2, lw=0.8, solid_capstyle="butt")
-arrow(xc0, 42, xc0, Y2 + H + 0.9)
-arrow(X[3] + W / 2, Y1 - 0.9, X[3] + W / 2, Y2 + H + 0.9)   # supernet -> stand-alone selection
-save(fig, "Figure1_design")
 print("done")

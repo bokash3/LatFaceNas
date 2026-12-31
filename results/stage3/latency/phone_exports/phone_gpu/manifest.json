@@ -1,0 +1,7579 @@
+{
+  "schema_version": "latfacenas-phone-final-validation-export-v1",
+  "purpose": "final_validation",
+  "source_architectures": "/mnt/d/LATFaceNAS_Final/results/stage3/latency/pools/phone_gpu.json",
+  "source_architectures_sha256": "7565b604cfc3f999b8cb2929279bf996c64bd9a641e8e57e17670925b048f2e0",
+  "candidate_count_expected": 98,
+  "checkpoint": "/mnt/d/LATFaceNAS_Final/checkpoints/epoch_7.pt",
+  "checkpoint_sha256": "269d8b4c22acb6b357064c0e554c2c77e27089dcbb451e5dcae6a547ab29728a",
+  "checkpoint_epoch_field": 19,
+  "anchor_source": "/mnt/d/LATFaceNAS_Final/frozen/diverse_archs.json",
+  "anchor_source_sha256": "c680c97f6d77c571711fe982a0c659ec48ef722aa06882398ee363b6fed3ba6f",
+  "anchor_id_prefix": "5776f7f65fad",
+  "candidates": [
+    {
+      "index": 0,
+      "arch_id": "974bdf87a518dc8735d6578815ae881c3256cbe089057157a446e1c7ef2a0874",
+      "name": "s3_phone_gpu_000",
+      "stored_macs_m": 78.561792,
+      "macs_m": 78.561792,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_974bdf87a518dc87.tflite",
+      "status": "ok",
+      "size_bytes": 2486636,
+      "sha256": "935cb5b56f1dbf347325983bed28dcd8256c16c39034a93f92cdbf820f7199cf",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "arch_id": "3d526f3f8c1d2a4f84e32a41296b759a5a70e1341942f0751a0f53a61ae801f2",
+      "name": "s3_phone_gpu_001",
+      "stored_macs_m": 78.561792,
+      "macs_m": 78.561792,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_3d526f3f8c1d2a4f.tflite",
+      "status": "ok",
+      "size_bytes": 2486424,
+      "sha256": "134d4b46ef8d57e4ecbf312a3c3bdff8c7987ecaef6e7ee92afdaf6fddfc5e51",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "arch_id": "9b5f7f9128633bdf3f1f12a6eb7724fc29eee2e128688a371714c3ad4b5e30c1",
+      "name": "s3_phone_gpu_002",
+      "stored_macs_m": 78.762496,
+      "macs_m": 78.762496,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_9b5f7f9128633bdf.tflite",
+      "status": "ok",
+      "size_bytes": 2502920,
+      "sha256": "1d4532a4998e950e2d4bf4d7afcfe0121b48ac063c2e228ef4c6f993a940abf7",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "arch_id": "6c3a1c079535c78b2fc87dc6ac4f2f76cc8b9c1806bf003939e4fc514f6f6e1d",
+      "name": "s3_phone_gpu_003",
+      "stored_macs_m": 78.862848,
+      "macs_m": 78.862848,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_6c3a1c079535c78b.tflite",
+      "status": "ok",
+      "size_bytes": 2511000,
+      "sha256": "10de589f95a82338882d74d2ea36c13a79864a994ffddeb07d728af261a4d2e5",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "arch_id": "17605d9c6725b6c4579ac58994135d0d3732852320da28436ce5e894a619b764",
+      "name": "s3_phone_gpu_004",
+      "stored_macs_m": 78.9632,
+      "macs_m": 78.9632,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_17605d9c6725b6c4.tflite",
+      "status": "ok",
+      "size_bytes": 2494728,
+      "sha256": "54e1d7908c964ef17ba4c9f076ad81490d52e2d1c3da01d26596864e28be333f",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "arch_id": "c0dd250927ded01992fcdaef17f092d52940554a89e136a449fdfceed937c27d",
+      "name": "s3_phone_gpu_005",
+      "stored_macs_m": 79.163904,
+      "macs_m": 79.163904,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_c0dd250927ded019.tflite",
+      "status": "ok",
+      "size_bytes": 2511112,
+      "sha256": "c55393401b9e424b9e09bebcf066f09b256aef94b79a5a0641ad3608277be3b8",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "arch_id": "cf8110dc6a38d388b4945c82b2c5f6ab561979909c173d2e5c990792efdaa7d4",
+      "name": "s3_phone_gpu_006",
+      "stored_macs_m": 79.264256,
+      "macs_m": 79.264256,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_cf8110dc6a38d388.tflite",
+      "status": "ok",
+      "size_bytes": 2519404,
+      "sha256": "c3e0ec115216b9e53cf455ee54b4997e94552d6436ecda907165d1b0da4922c1",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "arch_id": "8f512b076e3468dbbdd07b8f424028a0d7d0479223008ee6d93b328b9eca8157",
+      "name": "s3_phone_gpu_007",
+      "stored_macs_m": 79.46496,
+      "macs_m": 79.46496,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_8f512b076e3468db.tflite",
+      "status": "ok",
+      "size_bytes": 2535688,
+      "sha256": "9d805e6de478666b9d92e8c34f9e816fa2bc4f2f9d6eadd1ddf8acd3d68717b3",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "arch_id": "1f20c7d74edbb496fc614630cd04216986d7e3ef9a944be30000cf8ed0bf5c0d",
+      "name": "s3_phone_gpu_008",
+      "stored_macs_m": 79.665664,
+      "macs_m": 79.665664,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_1f20c7d74edbb496.tflite",
+      "status": "ok",
+      "size_bytes": 2527384,
+      "sha256": "c9e17a0292b1ba6e48eea0793e527bc3be2b9846fbf6db6a1b74a712971e64ae",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "arch_id": "67634786d6a30805cce58b691608c8cc23060dedd704a25516679b35ad621cf7",
+      "name": "s3_phone_gpu_009",
+      "stored_macs_m": 80.167424,
+      "macs_m": 80.167424,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_67634786d6a30805.tflite",
+      "status": "ok",
+      "size_bytes": 2494728,
+      "sha256": "45bff6655ff1f95f4ef1d6a6e2cf9f0151c9c6468eabef8a9eb05a11544c153b",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "arch_id": "e2c32f01861ec06505038795a10539a8e0b2a04af5398a5b113b315b49f0f7ac",
+      "name": "s3_phone_gpu_010",
+      "stored_macs_m": 81.885952,
+      "macs_m": 81.885952,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_e2c32f01861ec065.tflite",
+      "status": "ok",
+      "size_bytes": 2767172,
+      "sha256": "64b7ebf1612b96ba0b5b090216a00a806079c430f7af26e02f69d07698ff1ff9",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "arch_id": "ed60838d4094da74f114f53b5825c6ba280880d1ed73a358099fa2ad6797166e",
+      "name": "s3_phone_gpu_011",
+      "stored_macs_m": 82.488064,
+      "macs_m": 82.488064,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_ed60838d4094da74.tflite",
+      "status": "ok",
+      "size_bytes": 2786568,
+      "sha256": "a9a3c0af1f4ac8c75e68b5991edfa3a27c8533a1ac61c51f6e3cdddafaf461dc",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "arch_id": "b415b6904036408a8fad8753aab0fc69f9765adda688b3b95103dd07aa32be79",
+      "name": "s3_phone_gpu_012",
+      "stored_macs_m": 82.688768,
+      "macs_m": 82.688768,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_b415b6904036408a.tflite",
+      "status": "ok",
+      "size_bytes": 2832820,
+      "sha256": "82f9fdeecadaf4477bd76c155c921f560e077e5afc65c095624c4cbbd0f0188c",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "arch_id": "0097a943437eb9083dc12b3f9f4c6e25fa16ff5ef3bbc196cd6a6362188d2000",
+      "name": "s3_phone_gpu_013",
+      "stored_macs_m": 82.688768,
+      "macs_m": 82.688768,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_0097a943437eb908.tflite",
+      "status": "ok",
+      "size_bytes": 2827416,
+      "sha256": "f2c200828d5a4d5c47dd8a4e680d19a86dce392409c11598e66e008e65213e88",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "arch_id": "841762c634ada3f289e2ae09f2f8f101104eac108864e679db814683da2fc45c",
+      "name": "s3_phone_gpu_014",
+      "stored_macs_m": 82.989824,
+      "macs_m": 82.989824,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_841762c634ada3f2.tflite",
+      "status": "ok",
+      "size_bytes": 2833032,
+      "sha256": "e4ded695600486c77991c71599efc224f14516c8e0579f71c8f5ef2ddf8ffb78",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "arch_id": "fd2ec6257b67b002384304a80b98f35743267a814c54d639f03ccacc6ec0c02d",
+      "name": "s3_phone_gpu_015",
+      "stored_macs_m": 83.591936,
+      "macs_m": 83.591936,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_fd2ec6257b67b002.tflite",
+      "status": "ok",
+      "size_bytes": 2876892,
+      "sha256": "adc1bc7da1f4329cc0d51712a56d956c5d585d85951c11dce48acbb53dcdcddb",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "arch_id": "33ac3e0be6077b934778734bc2b189cc697600033bddd7a6ada8c3f05a224507",
+      "name": "s3_phone_gpu_016",
+      "stored_macs_m": 83.692288,
+      "macs_m": 83.692288,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_33ac3e0be6077b93.tflite",
+      "status": "ok",
+      "size_bytes": 2848008,
+      "sha256": "741268dc89156398da1327ace3671d0315e8837f0e8ada975808976df6ef671b",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "arch_id": "7f2d6ae36422d28a6542b6fb896e021c889250dc7e44c2f10f72004843ba6c8f",
+      "name": "s3_phone_gpu_017",
+      "stored_macs_m": 83.692288,
+      "macs_m": 83.692288,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_7f2d6ae36422d28a.tflite",
+      "status": "ok",
+      "size_bytes": 2804248,
+      "sha256": "db8c8e495dcc4c702345060ac09191312ccded1b3a513f859bd952915eec489f",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "arch_id": "91d0ec60085c0c6cedd4033dd17087b086a63bd0c8af73cf9a718d985a56401a",
+      "name": "s3_phone_gpu_018",
+      "stored_macs_m": 84.194048,
+      "macs_m": 84.194048,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_91d0ec60085c0c6c.tflite",
+      "status": "ok",
+      "size_bytes": 2888968,
+      "sha256": "63c13adba8a704c6c42754d88cc70d1f20735a0bf314fcaed0933a26d2e996d3",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "arch_id": "b64f98df7264936197fd9e905dd2863c11db7d1a1e012bf0005de1b9fdf1279a",
+      "name": "s3_phone_gpu_019",
+      "stored_macs_m": 84.194048,
+      "macs_m": 84.194048,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_b64f98df72649361.tflite",
+      "status": "ok",
+      "size_bytes": 2845108,
+      "sha256": "aa1c2445418c932d3e59fedde575b4d3eef903009bed5f53fc10ee5882ac8585",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "arch_id": "381794a31c278b44a7fc1b30c6ad08b13e04c838cff07c7b8b4f8542888d44d5",
+      "name": "s3_phone_gpu_020",
+      "stored_macs_m": 84.2944,
+      "macs_m": 84.2944,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_381794a31c278b44.tflite",
+      "status": "ok",
+      "size_bytes": 2835820,
+      "sha256": "2cf3e23a4505952ba5d8e5a6c4bddd531b39c68ca46a0dd1a6835e24ef9f722b",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "arch_id": "0c2340510731acea4903464a345f3cda0b92b405e251dc159dd9eb3b612f0e0f",
+      "name": "s3_phone_gpu_021",
+      "stored_macs_m": 85.097216,
+      "macs_m": 85.097216,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_0c2340510731acea.tflite",
+      "status": "ok",
+      "size_bytes": 2852104,
+      "sha256": "1623e674dbb829f3e3964971b4af928b9539431f4d96d3eaf07ac3eb830dc53b",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "arch_id": "5083f076a98e0b36bccb13612ac08ce5fd059e0c0555b5bad806fae78728cfbf",
+      "name": "s3_phone_gpu_022",
+      "stored_macs_m": 85.398272,
+      "macs_m": 85.398272,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_5083f076a98e0b36.tflite",
+      "status": "ok",
+      "size_bytes": 2869684,
+      "sha256": "2ee060a8b967e142bf173277a1cd9e196fc77a98f555b748b3917561c3c59239",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "arch_id": "35b3f6ed2ac4c5870e75f2878793b6ba55bf130fd2f5b0f6dece39b34a2467a5",
+      "name": "s3_phone_gpu_023",
+      "stored_macs_m": 86.11328,
+      "macs_m": 86.11328,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_35b3f6ed2ac4c587.tflite",
+      "status": "ok",
+      "size_bytes": 3121768,
+      "sha256": "85830f44a1006d1e5b94ea0972871c4a39a2782e53c828ecb7c172be9f412def",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "arch_id": "8a144c1213bad505618e9b998c001bfdc4d2765e91425afe23aeb3cb97f1cfe3",
+      "name": "s3_phone_gpu_024",
+      "stored_macs_m": 90.829824,
+      "macs_m": 90.829824,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_8a144c1213bad505.tflite",
+      "status": "ok",
+      "size_bytes": 3102872,
+      "sha256": "4cb86f64f31f32243d79a73baa8b04952689f22c5198f3d9d4020f1c412df6fb",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 25,
+      "arch_id": "acdc30367f45f3bbd0b3cf38d47d54cc8a9e9cd3c69d6c5c362379ab7a2c27a1",
+      "name": "s3_phone_gpu_025",
+      "stored_macs_m": 91.043072,
+      "macs_m": 91.043072,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_acdc30367f45f3bb.tflite",
+      "status": "ok",
+      "size_bytes": 3400116,
+      "sha256": "c77fb8ef791bb1bf233edafe346867a04333ffc8fc299fd72ed1ddb0f4f4cd37",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "arch_id": "e6096af4e9b47adaedb92d08901b647fcf042b2076880a630d36c69ae30a6b68",
+      "name": "s3_phone_gpu_026",
+      "stored_macs_m": 92.7616,
+      "macs_m": 92.7616,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            3,
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_e6096af4e9b47ada.tflite",
+      "status": "ok",
+      "size_bytes": 3648316,
+      "sha256": "410a95a94b668993b8d87c7dea953c3c8e9edfdc0bcd683a8f1201f5f58c5455",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "arch_id": "6edd67137149c643dee08f22fa07e3b92d69544ab143bdf0fd5a924f18fd21d1",
+      "name": "s3_phone_gpu_027",
+      "stored_macs_m": 93.464064,
+      "macs_m": 93.464064,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_6edd67137149c643.tflite",
+      "status": "ok",
+      "size_bytes": 3724724,
+      "sha256": "e1ca47f48a3b669b341137f911a3aef8d6cfc809b5122de5b321a1562d21dfda",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 28,
+      "arch_id": "8322529ab16139e7928fe6ed14df824ddeaa4dae77eee12fd71a643fd37e701b",
+      "name": "s3_phone_gpu_028",
+      "stored_macs_m": 95.784704,
+      "macs_m": 95.784704,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_8322529ab16139e7.tflite",
+      "status": "ok",
+      "size_bytes": 3067316,
+      "sha256": "8c27247fc0c15c6ab64957b68aaa5dfea6f5a697726a967e5fd0a4d5aadd98ee",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "arch_id": "979252bf394763bc1f8e5e1ea638158eb34e48f355a81f36ee6858b5f818d568",
+      "name": "s3_phone_gpu_029",
+      "stored_macs_m": 97.377792,
+      "macs_m": 97.377792,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_979252bf394763bc.tflite",
+      "status": "ok",
+      "size_bytes": 3237812,
+      "sha256": "e581b3483ba5dd0d2b4f89f2df5c718a3c313c6e15dd4f33812fca1cf0030e18",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "arch_id": "04b2635b15bab6a83855c1013b4b37036849fb8b95fbc94251f84fe22f48f1aa",
+      "name": "s3_phone_gpu_030",
+      "stored_macs_m": 97.390336,
+      "macs_m": 97.390336,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_04b2635b15bab6a8.tflite",
+      "status": "ok",
+      "size_bytes": 3075508,
+      "sha256": "238455c25850c51724e5a8dbf04f475dc34bc6c9173bada96f04704cea96943a",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 31,
+      "arch_id": "4253528a2d48cfa763e6d92ae12e733a1c4cb3f253ab18b6059eeda99c0f1d2e",
+      "name": "s3_phone_gpu_031",
+      "stored_macs_m": 97.979904,
+      "macs_m": 97.979904,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_4253528a2d48cfa7.tflite",
+      "status": "ok",
+      "size_bytes": 3267688,
+      "sha256": "994e63f0a92e6507a1e7be2cc9f0ef21dd8e2d367260bf99cf127a3c2a604110",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "arch_id": "096c71ba0cf8d4fc717f4fda5276455ee8fe7de685a4ccdc4c028c14d8309913",
+      "name": "s3_phone_gpu_032",
+      "stored_macs_m": 98.393856,
+      "macs_m": 98.393856,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_096c71ba0cf8d4fc.tflite",
+      "status": "ok",
+      "size_bytes": 3083700,
+      "sha256": "d2526f4453da1b577c098b8fbceb9421e7f38dae99861a88ae137afa28106062",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "arch_id": "bd30d539c2b585cc8f73768c7b0cd1a94318821a524a4139cf21f083e9d978d1",
+      "name": "s3_phone_gpu_033",
+      "stored_macs_m": 100.965376,
+      "macs_m": 100.965376,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_bd30d539c2b585cc.tflite",
+      "status": "ok",
+      "size_bytes": 3155636,
+      "sha256": "18eeb89a45efa8805ac6335f69a57f590e394401d5bca333bbc54c93290ce36c",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 34,
+      "arch_id": "0e8e2c81fb101b6b72dcb06c4cc647b6da614ea1dc4d20dd3eb1d1c5ed3fe9a5",
+      "name": "s3_phone_gpu_034",
+      "stored_macs_m": 101.003008,
+      "macs_m": 101.003008,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_0e8e2c81fb101b6b.tflite",
+      "status": "ok",
+      "size_bytes": 3518568,
+      "sha256": "aa88f691339305c8f0a3e3897889f2255d16889678969350e981f71e0934ceb1",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "arch_id": "5c5d9c7dd0a0e65d11c91006adbeaaed1b357d4f3db8ea19a5b69ba7b7c0a1be",
+      "name": "s3_phone_gpu_035",
+      "stored_macs_m": 101.065728,
+      "macs_m": 101.065728,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_5c5d9c7dd0a0e65d.tflite",
+      "status": "ok",
+      "size_bytes": 3169228,
+      "sha256": "37e4c1488116be2c6befbfa8280f7b137a6b8cd21007d99ff77e0a99b939c2bb",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "arch_id": "63771c2edb27650ef09e92d6769a0e3559ced2aa53513d43f4ae24ce361ae7b1",
+      "name": "s3_phone_gpu_036",
+      "stored_macs_m": 101.404416,
+      "macs_m": 101.404416,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_63771c2edb27650e.tflite",
+      "status": "ok",
+      "size_bytes": 3575912,
+      "sha256": "7371a3774ad8b6d7d8ccb4422fc71fd5c0c2560b45bc25f5944ff54413be84a3",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 37,
+      "arch_id": "5e6c466ea714c11fb2c9fed8f25d0ee0c6570d6cbf062d0c6ffec1d5ad2fd7cd",
+      "name": "s3_phone_gpu_037",
+      "stored_macs_m": 101.504768,
+      "macs_m": 101.504768,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_5e6c466ea714c11f.tflite",
+      "status": "ok",
+      "size_bytes": 3559528,
+      "sha256": "4004d1657def9abd63c5804752c7da67b78dd8567e85d11b434f27e34033d212",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "arch_id": "f3f0356b141ef1ee956e2a3f3f4c2f9b8d6fc3cb3de220169db3e6689a719611",
+      "name": "s3_phone_gpu_038",
+      "stored_macs_m": 102.006528,
+      "macs_m": 102.006528,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_f3f0356b141ef1ee.tflite",
+      "status": "ok",
+      "size_bytes": 3625176,
+      "sha256": "27d749f4baf9576b2416f27f4abc0b09a8e07f0aee32d2ced667909e66f0b5e2",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "arch_id": "d6ef164db0bfad4858286ea1b612137b83f5cb8a1d6abef549fd912d2dfe406e",
+      "name": "s3_phone_gpu_039",
+      "stored_macs_m": 102.069248,
+      "macs_m": 102.069248,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_d6ef164db0bfad48.tflite",
+      "status": "ok",
+      "size_bytes": 3251048,
+      "sha256": "19d2203d4ac00a9794f9bd6ddfe93a070895a2a5c1e3ff1e3c069fe5283f2574",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 40,
+      "arch_id": "953532f5389290f9c75f32c12114bf2a3827dca465372bccdbdb830b058b0aca",
+      "name": "s3_phone_gpu_040",
+      "stored_macs_m": 103.17312,
+      "macs_m": 103.17312,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_953532f5389290f9.tflite",
+      "status": "ok",
+      "size_bytes": 3286820,
+      "sha256": "42e152db178e107c68391e9509f272dbc6be3f8fe40f7369414ce10c7c79e29a",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "arch_id": "ffc340203b5eeb119d0888d68e5c3ce08783ac2bc22ce652b395f90131e09346",
+      "name": "s3_phone_gpu_041",
+      "stored_macs_m": 104.916736,
+      "macs_m": 104.916736,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            6
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_ffc340203b5eeb11.tflite",
+      "status": "ok",
+      "size_bytes": 3119368,
+      "sha256": "0c9ec1f9b0d2b99e12e5ba177225f1e82d0b0c76eaaca29879e291911c342571",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 42,
+      "arch_id": "9b2ef8343125501bac9f007fe6492a04bf4ea26ba1618d3f1c5184a591aed5fc",
+      "name": "s3_phone_gpu_042",
+      "stored_macs_m": 105.029632,
+      "macs_m": 105.029632,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_9b2ef8343125501b.tflite",
+      "status": "ok",
+      "size_bytes": 4289128,
+      "sha256": "02287d4ab4a9e0faba3dc70c1f52c2a88aff8432eef0591003cd7952844266ca",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 43,
+      "arch_id": "544e15d77678d75f36d33c5db0413aa98a1363abda39121b4f58719d394e7ec2",
+      "name": "s3_phone_gpu_043",
+      "stored_macs_m": 105.581568,
+      "macs_m": 105.581568,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            7,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_544e15d77678d75f.tflite",
+      "status": "ok",
+      "size_bytes": 3298996,
+      "sha256": "7c4c3dd8c460d8c673a3c3fb67197302722bd399f1cca0da157c9571d72dde49",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 44,
+      "arch_id": "5655351d24378f680a985f50562d037142465c2731daebc433b0225fd478aabc",
+      "name": "s3_phone_gpu_044",
+      "stored_macs_m": 106.033152,
+      "macs_m": 106.033152,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_5655351d24378f68.tflite",
+      "status": "ok",
+      "size_bytes": 3834984,
+      "sha256": "26f19d447dee91f5882e946b1391e2edb546654ae50ba0183b376d5385a3bbd1",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 45,
+      "arch_id": "4c462569e499e71bee3003dac54c7c063de848deef6a3282b47c9eb403dd702a",
+      "name": "s3_phone_gpu_045",
+      "stored_macs_m": 109.658368,
+      "macs_m": 109.658368,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_4c462569e499e71b.tflite",
+      "status": "ok",
+      "size_bytes": 3229620,
+      "sha256": "4497ad6e7fe32817a68a2d1b7f6efa2894f3e90d11de126d95a56e4f00cef665",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 46,
+      "arch_id": "01ad97144f2f35c508563582450bfcec701d5434e1d7bd0472351347d3de49d2",
+      "name": "s3_phone_gpu_046",
+      "stored_macs_m": 110.862592,
+      "macs_m": 110.862592,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          2,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_01ad97144f2f35c5.tflite",
+      "status": "ok",
+      "size_bytes": 3254196,
+      "sha256": "0f7ee24327838344b73836d767134b84400deb098ea4b36c05b79dabfd5a0048",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 47,
+      "arch_id": "fc825f662eec66e82b2219bd77ff56200054c5c2f43417aeda280115d81d8afe",
+      "name": "s3_phone_gpu_047",
+      "stored_macs_m": 114.889216,
+      "macs_m": 114.889216,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_fc825f662eec66e8.tflite",
+      "status": "ok",
+      "size_bytes": 3555432,
+      "sha256": "02979b1d6d44fc632a8cfa026c1dfa28c46755bd4c7c506dc1aa4214ff07c314",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 48,
+      "arch_id": "a125cba87aaf52d391de13adab6852cb8b956d7af58955571148fa67704b8242",
+      "name": "s3_phone_gpu_048",
+      "stored_macs_m": 115.59168,
+      "macs_m": 115.59168,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          2,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_a125cba87aaf52d3.tflite",
+      "status": "ok",
+      "size_bytes": 3539048,
+      "sha256": "ec3fddcc2792dbdddd2eaad8632458234591d0438dff762f9448dafc006ee83a",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 49,
+      "arch_id": "5b38e033f704d385daae3ba392e7a4ff6ecd203f348627d89e8578e0ea6d7b91",
+      "name": "s3_phone_gpu_049",
+      "stored_macs_m": 117.021696,
+      "macs_m": 117.021696,
+      "blocks": 8,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          3,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            7,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_5b38e033f704d385.tflite",
+      "status": "ok",
+      "size_bytes": 3784468,
+      "sha256": "3c991f7649b2c8402d5d4bc897ee218d57f9dda2148af096e4628975ea351630",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 50,
+      "arch_id": "58fe39f0d2262f746cb2abf879a3530ae1690065d30510167d27c907b810e0cc",
+      "name": "s3_phone_gpu_050",
+      "stored_macs_m": 120.182784,
+      "macs_m": 120.182784,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          2,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3,
+            5
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_58fe39f0d2262f74.tflite",
+      "status": "ok",
+      "size_bytes": 3039592,
+      "sha256": "455daac6461b795261e720946ee87179217e51c2541f0852318d305d0f695a36",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 51,
+      "arch_id": "024f1db719fc8dd7c2266867b3c101c5159c6f761da5266257191b0f6a50e3a8",
+      "name": "s3_phone_gpu_051",
+      "stored_macs_m": 125.890304,
+      "macs_m": 125.890304,
+      "blocks": 8,
+      "arch": {
+        "depths": [
+          3,
+          1,
+          2,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_024f1db719fc8dd7.tflite",
+      "status": "ok",
+      "size_bytes": 3238164,
+      "sha256": "c96c5a0bcc62e424b9352e51a717333d1a63272d0a6264177ba44ce5578b9690",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 52,
+      "arch_id": "be90b51e55a9d1f7d8b28196e4a0eebbea87afcaab71789aa2bcca1b42a29b48",
+      "name": "s3_phone_gpu_052",
+      "stored_macs_m": 130.64448,
+      "macs_m": 130.64448,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_be90b51e55a9d1f7.tflite",
+      "status": "ok",
+      "size_bytes": 4227280,
+      "sha256": "0b487f3918265abc8213aedd4d5fe0882e82f9996345b2be8771fb8bb37b10ab",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 53,
+      "arch_id": "838406d40c5e1d67163271da5801041d407aa21fac3cc8d37937cc326fa3292f",
+      "name": "s3_phone_gpu_053",
+      "stored_macs_m": 132.112128,
+      "macs_m": 132.112128,
+      "blocks": 8,
+      "arch": {
+        "depths": [
+          1,
+          2,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_838406d40c5e1d67.tflite",
+      "status": "ok",
+      "size_bytes": 4222236,
+      "sha256": "a5df93868061101caee2770f05bf0fd94611c4435bfc73d0405ebed55de59155",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 54,
+      "arch_id": "bc08bd36fff1a2d3078346c97137d1c70165d1f443428e5d11889f9bd76d54f5",
+      "name": "s3_phone_gpu_054",
+      "stored_macs_m": 136.966656,
+      "macs_m": 136.966656,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          2,
+          1,
+          2,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            7,
+            7
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_bc08bd36fff1a2d3.tflite",
+      "status": "ok",
+      "size_bytes": 4227392,
+      "sha256": "9ad51ea7a6052f511893d757db675d4f4d6aad5ef7e7715afea9ab6ccad14da7",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 55,
+      "arch_id": "546a685ea3b3eb6c0226de8635c7e9666cd6aac539f218759a0307286f4db680",
+      "name": "s3_phone_gpu_055",
+      "stored_macs_m": 140.968192,
+      "macs_m": 140.968192,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          2,
+          3,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_546a685ea3b3eb6c.tflite",
+      "status": "ok",
+      "size_bytes": 4361160,
+      "sha256": "c722befa0f10befe58a7abdb684fa831bf3dbf2c534c2db29418ebfcef7836ce",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 56,
+      "arch_id": "0f99111ae2971c24eeb46403d8481995edaf76114371433518e611c3c3e8ce76",
+      "name": "s3_phone_gpu_056",
+      "stored_macs_m": 141.971712,
+      "macs_m": 141.971712,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          2,
+          3,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_0f99111ae2971c24.tflite",
+      "status": "ok",
+      "size_bytes": 4443080,
+      "sha256": "2fdc6ce806db8efde03f734e33bbd0fcc4236dc0fffeb4c73dc384986bc65c2d",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 57,
+      "arch_id": "668e8bee4f8a793c273a36335b164398973442e661f0005fdcd305c3dd330809",
+      "name": "s3_phone_gpu_057",
+      "stored_macs_m": 149.08416,
+      "macs_m": 149.08416,
+      "blocks": 10,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          2,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            5,
+            5
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_668e8bee4f8a793c.tflite",
+      "status": "ok",
+      "size_bytes": 3690468,
+      "sha256": "c6c8ea8c202b7f0a4fedf4482ab1355d658f67a9bfd1d687a3a1b6dd2af080b5",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 58,
+      "arch_id": "ff15264f51c84ad8451c90c428c8789e813a868d6e42a41909286e1ae367ce6b",
+      "name": "s3_phone_gpu_058",
+      "stored_macs_m": 163.773184,
+      "macs_m": 163.773184,
+      "blocks": 10,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          2,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            6
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            3,
+            5
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_ff15264f51c84ad8.tflite",
+      "status": "ok",
+      "size_bytes": 4095348,
+      "sha256": "8b9e633a67560f46bcc2fc2a8d9f67b3f0f140fd3ec863a94eefb4ae0a9b9706",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 59,
+      "arch_id": "a1e5fb503ae57eff26dcb9d970521c8bf6e736cd2d7e6bbf34aea60daae14089",
+      "name": "s3_phone_gpu_059",
+      "stored_macs_m": 168.176128,
+      "macs_m": 168.176128,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          5,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            4,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            3,
+            7,
+            7
+          ],
+          [
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_a1e5fb503ae57eff.tflite",
+      "status": "ok",
+      "size_bytes": 4373432,
+      "sha256": "71daba1418a19133c4e68f205150161373e68e51fae4a2191eb4d4cd065ca601",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 60,
+      "arch_id": "8676c602e2440b631d727579bbc68f24e122699b0ac27c686509c8e739220f9f",
+      "name": "s3_phone_gpu_060",
+      "stored_macs_m": 175.326208,
+      "macs_m": 175.326208,
+      "blocks": 10,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          2,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            7,
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_8676c602e2440b63.tflite",
+      "status": "ok",
+      "size_bytes": 4465124,
+      "sha256": "b3f28bd5ec3a820678d1ac04715bfe259018d170e361de3965dced542c28ece6",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 61,
+      "arch_id": "c24b8dcf09a3aa4a492e76c0d2e2143ede546f5b56b68b55ea0f224de637da5e",
+      "name": "s3_phone_gpu_061",
+      "stored_macs_m": 183.354368,
+      "macs_m": 183.354368,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          2,
+          4,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            6
+          ],
+          [
+            6
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            7,
+            3,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_c24b8dcf09a3aa4a.tflite",
+      "status": "ok",
+      "size_bytes": 4969408,
+      "sha256": "0df37f058337e306d7a161cfbc07a715eaedd0f5d9345ec1f4d25c5eb98cf985",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 62,
+      "arch_id": "f480115405331dd75cc36c3fdf4ec0cd440c0f18b1a9b2150e79ca8ada4da973",
+      "name": "s3_phone_gpu_062",
+      "stored_macs_m": 183.555072,
+      "macs_m": 183.555072,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          2,
+          4,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            6
+          ],
+          [
+            6
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            7,
+            3,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_f480115405331dd7.tflite",
+      "status": "ok",
+      "size_bytes": 4985792,
+      "sha256": "fb2029bb5ff908e77cdd0db0a1871829ee72ccfdce9c486b1b0d1e33fc0395bb",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 63,
+      "arch_id": "312e3944ef2d2223ac20284f96023da7f8277e1837a207b1add8f596a669c743",
+      "name": "s3_phone_gpu_063",
+      "stored_macs_m": 183.76832,
+      "macs_m": 183.76832,
+      "blocks": 10,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          5,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            3,
+            7,
+            7
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_312e3944ef2d2223.tflite",
+      "status": "ok",
+      "size_bytes": 5270636,
+      "sha256": "d2b464cefe2ba36cf14eb12d648a95eddfa17be3809e317ac41b2abc25924aa6",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 64,
+      "arch_id": "700165b4f5dc3c82fb4f363b69855fe14387b28472a7711799887c1a833ee238",
+      "name": "s3_phone_gpu_064",
+      "stored_macs_m": 183.856128,
+      "macs_m": 183.856128,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          4,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            4,
+            2,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            5,
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_700165b4f5dc3c82.tflite",
+      "status": "ok",
+      "size_bytes": 5312960,
+      "sha256": "b875498df746e6cca33269414ed9d0ee3662cf7d1550d2a6ab5d0dee5bdd64b5",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 65,
+      "arch_id": "310546ba22bd640505d1abcf1e9efb9863758ed1a2deddb666bef89ee52a4f2d",
+      "name": "s3_phone_gpu_065",
+      "stored_macs_m": 185.46176,
+      "macs_m": 185.46176,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          4,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            4,
+            2,
+            4
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            5,
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_310546ba22bd6405.tflite",
+      "status": "ok",
+      "size_bytes": 5321152,
+      "sha256": "8b4b251d3e4b35c2d39769d08745102937beb652cf523dbadfa64b6ae234a643",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 66,
+      "arch_id": "8bc888e380e951780ce973932204f9e5f5566ce5950a8bbb5b6f23b848f99433",
+      "name": "s3_phone_gpu_066",
+      "stored_macs_m": 190.303744,
+      "macs_m": 190.303744,
+      "blocks": 10,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          5,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            5,
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_8bc888e380e95178.tflite",
+      "status": "ok",
+      "size_bytes": 5660892,
+      "sha256": "997fc1f4e18e0e603ca6903c5c91d501b9d9489ce607b6d17292d861a0b4acb5",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 67,
+      "arch_id": "4a40dd47f9e9a497828b88135421e43cf062586b8320abaf5df757b30fc0b701",
+      "name": "s3_phone_gpu_067",
+      "stored_macs_m": 234.333184,
+      "macs_m": 234.333184,
+      "blocks": 12,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          2,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            4,
+            6,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            7,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_4a40dd47f9e9a497.tflite",
+      "status": "ok",
+      "size_bytes": 5308372,
+      "sha256": "cea753975ca9cd25c9762114a8ace9a829e83f425bd96822830cd8c087c6bf9d",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 68,
+      "arch_id": "16af52eaf7d6fb3d781f5f8005b8b600a5d3bd5f43553a4b03e2f0966b55ef74",
+      "name": "s3_phone_gpu_068",
+      "stored_macs_m": 238.359808,
+      "macs_m": 238.359808,
+      "blocks": 12,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          3,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            6,
+            2,
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            2,
+            2
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3,
+            3,
+            3
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            7,
+            3
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_16af52eaf7d6fb3d.tflite",
+      "status": "ok",
+      "size_bytes": 5616860,
+      "sha256": "d68c1efa10f36459205d48dbece1fba7de11a0e1ac231755ab3c6c1e704163ba",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 69,
+      "arch_id": "33e6557acec4fb148b9b92fef5447722d8ea35f42584ed77339a0226c5329d52",
+      "name": "s3_phone_gpu_069",
+      "stored_macs_m": 245.371904,
+      "macs_m": 245.371904,
+      "blocks": 12,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          3,
+          2,
+          1
+        ],
+        "t": [
+          [
+            4,
+            6,
+            2,
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            5,
+            7,
+            3,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7,
+            7,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_33e6557acec4fb14.tflite",
+      "status": "ok",
+      "size_bytes": 4375620,
+      "sha256": "2d2e5ade42eb03ae6b10ffabc024f0ddea45cfe56a34ad582743629b4b7b365d",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 70,
+      "arch_id": "6ecafdc127e06be9ed64d8f63b67b0ee09e00a0b443068e6c209d99c3f7e0099",
+      "name": "s3_phone_gpu_070",
+      "stored_macs_m": 246.17472,
+      "macs_m": 246.17472,
+      "blocks": 11,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          3,
+          1,
+          1
+        ],
+        "t": [
+          [
+            4,
+            6,
+            2,
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            5,
+            5,
+            7,
+            3,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7,
+            7,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_6ecafdc127e06be9.tflite",
+      "status": "ok",
+      "size_bytes": 4435856,
+      "sha256": "a9040602ce2efa1d9bcf7be33d8b9570855794fe11659f1a8b5e0d9903c9b294",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 71,
+      "arch_id": "95e82452a4270d4644cdfca7cf8f7e65bf1b431724d1f0101e0df572138beb52",
+      "name": "s3_phone_gpu_071",
+      "stored_macs_m": 280.620544,
+      "macs_m": 280.620544,
+      "blocks": 12,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          2,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            4,
+            6,
+            6
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5,
+            5,
+            7,
+            3,
+            7
+          ],
+          [
+            5
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_95e82452a4270d46.tflite",
+      "status": "ok",
+      "size_bytes": 5684804,
+      "sha256": "7aee8740afab41a65f940f521ba6586fabd0fc643c51b1a688720483bd6897ba",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 72,
+      "arch_id": "920c082709dc325aa297511dddcdd2d49c4c06834ced2d2f86735477dfc57c7b",
+      "name": "s3_phone_gpu_072",
+      "stored_macs_m": 286.905088,
+      "macs_m": 286.905088,
+      "blocks": 12,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          4,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2,
+            4,
+            4,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            4,
+            2,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            5,
+            3,
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_920c082709dc325a.tflite",
+      "status": "ok",
+      "size_bytes": 6942428,
+      "sha256": "4cd062e36332a6119a1ccae2f9b69e496de797abcf9ab7f30df3821e9cc5faed",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 73,
+      "arch_id": "72272abd2676862ebf8b262599da264fbc1ee3787a38322aefa209cc00784f9a",
+      "name": "s3_phone_gpu_073",
+      "stored_macs_m": 297.881088,
+      "macs_m": 297.881088,
+      "blocks": 12,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          3,
+          2,
+          1
+        ],
+        "t": [
+          [
+            6,
+            2,
+            2,
+            4,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            6,
+            2
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            5,
+            7,
+            3,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_72272abd2676862e.tflite",
+      "status": "ok",
+      "size_bytes": 5514196,
+      "sha256": "5fca150265ecb20b5b961b6db6335ef014fe86242773fc490f3306c94bef17b4",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 74,
+      "arch_id": "53a203e6c828764a512050b54a15e004fc032aa4227d7c7ced0ba214de457f2f",
+      "name": "s3_phone_gpu_074",
+      "stored_macs_m": 298.04416,
+      "macs_m": 298.04416,
+      "blocks": 13,
+      "arch": {
+        "depths": [
+          4,
+          2,
+          3,
+          2,
+          2
+        ],
+        "t": [
+          [
+            4,
+            6,
+            2,
+            4
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5,
+            5,
+            7,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            7,
+            5,
+            3
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_53a203e6c828764a.tflite",
+      "status": "ok",
+      "size_bytes": 5641216,
+      "sha256": "df262a8ddf0a8b50cdbaba23ad7386c4c8a70c2113b9c7bb226cfe793e6716fa",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 75,
+      "arch_id": "1f5742893d0951c4a98268a63266e936cb5a9b77d5dab56bf35d395ea764e615",
+      "name": "s3_phone_gpu_075",
+      "stored_macs_m": 309.64736,
+      "macs_m": 309.64736,
+      "blocks": 12,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          4,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2,
+            4,
+            4,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6,
+            4,
+            2,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            5,
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            5,
+            5,
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_1f5742893d0951c4.tflite",
+      "status": "ok",
+      "size_bytes": 7186764,
+      "sha256": "8f792a7e167eefeadb4f38df0be40a808c99632f9b5161e4055594a988dc25ad",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 76,
+      "arch_id": "aae1e277145f935cf1c647a30f38c40f4531eab0240b08414e23cfb1e07cec94",
+      "name": "s3_phone_gpu_076",
+      "stored_macs_m": 311.830016,
+      "macs_m": 311.830016,
+      "blocks": 13,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          5,
+          2,
+          1
+        ],
+        "t": [
+          [
+            4,
+            2,
+            4,
+            6
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            4,
+            2,
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3,
+            5,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_aae1e277145f935c.tflite",
+      "status": "ok",
+      "size_bytes": 6205944,
+      "sha256": "9378d5fdc4ea46854fe7003519367b81b5181fde036c92658d7861363baa8866",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 77,
+      "arch_id": "17c2403a2a81377eb84eb224a5413eb2d38e2a41d5a343b795c4ac215df48ee4",
+      "name": "s3_phone_gpu_077",
+      "stored_macs_m": 325.942016,
+      "macs_m": 325.942016,
+      "blocks": 14,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          6,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            4,
+            4,
+            4,
+            4,
+            6
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            3,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_17c2403a2a81377e.tflite",
+      "status": "ok",
+      "size_bytes": 7462852,
+      "sha256": "c69988474c80deabf750415b4e481d1021cf0f2d6c51eef0ab33d397745ace0d",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 78,
+      "arch_id": "f5fdcd133ac91d0d9c258c82fdaaad762762ace922787bcf46d14e221b8a8f4c",
+      "name": "s3_phone_gpu_078",
+      "stored_macs_m": 327.89888,
+      "macs_m": 327.89888,
+      "blocks": 14,
+      "arch": {
+        "depths": [
+          5,
+          2,
+          4,
+          1,
+          2
+        ],
+        "t": [
+          [
+            4,
+            2,
+            2,
+            2,
+            6
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            6
+          ],
+          [
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            3,
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            3,
+            7,
+            3,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_f5fdcd133ac91d0d.tflite",
+      "status": "ok",
+      "size_bytes": 6531388,
+      "sha256": "e22a159dd4edfd245fdb818ab35dcf7f8456f64d4dd43f158e69facd21281842",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 79,
+      "arch_id": "303108b4788f5393a10188487791a9a03fa894e66dad788161514e3eac5a4772",
+      "name": "s3_phone_gpu_079",
+      "stored_macs_m": 342.349568,
+      "macs_m": 342.349568,
+      "blocks": 14,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          5,
+          2,
+          2
+        ],
+        "t": [
+          [
+            4,
+            2,
+            4,
+            6
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            6,
+            2,
+            4,
+            2
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3,
+            5,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_303108b4788f5393.tflite",
+      "status": "ok",
+      "size_bytes": 7254076,
+      "sha256": "3856f2bdef89958643cb6475dd3d97b5ccf6a2885631e16bd300178459f39c76",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 80,
+      "arch_id": "4d05d073bec49498028a3ed06245c50acf5be55a792fb38b686d57a40ef60dbe",
+      "name": "s3_phone_gpu_080",
+      "stored_macs_m": 344.406784,
+      "macs_m": 344.406784,
+      "blocks": 14,
+      "arch": {
+        "depths": [
+          5,
+          2,
+          4,
+          1,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2,
+            2,
+            6
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6,
+            6,
+            2
+          ],
+          [
+            6
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            5,
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            5,
+            7,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_4d05d073bec49498.tflite",
+      "status": "ok",
+      "size_bytes": 7457596,
+      "sha256": "4280bb29fad1e38f4ff851275c36e67f5ef46f5f3592d51d6c9769ad80194e96",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 81,
+      "arch_id": "5652a2cfb01ee62fee43843edf4f3695fb1dd25fe681e488af7d001b319c3187",
+      "name": "s3_phone_gpu_081",
+      "stored_macs_m": 345.02144,
+      "macs_m": 345.02144,
+      "blocks": 13,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          5,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2,
+            4,
+            6,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6,
+            6,
+            4,
+            4,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            7,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            7,
+            3,
+            5,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_5652a2cfb01ee62f.tflite",
+      "status": "ok",
+      "size_bytes": 6772872,
+      "sha256": "ed2b197b76de28e141f74e562164750845eff05f6d9a8f5af4f6455db5c9822c",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 82,
+      "arch_id": "baf37f96c0c3f36ec9ec701470d2cace8a9e9c2218a265dd4d43416e44bc7b89",
+      "name": "s3_phone_gpu_082",
+      "stored_macs_m": 347.730944,
+      "macs_m": 347.730944,
+      "blocks": 14,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          5,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2,
+            4,
+            6,
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            6,
+            4,
+            6,
+            2
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            6
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            7,
+            3,
+            7
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            7,
+            3,
+            5,
+            3
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_baf37f96c0c3f36e.tflite",
+      "status": "ok",
+      "size_bytes": 7629116,
+      "sha256": "8f4e3295c4d986d1124fddc0280872f8336b2cc8665bb46a58452131e6bfd8a1",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 83,
+      "arch_id": "87bfea8bdb212e89d2db622c79687ff18e8c3b453163b3db31f4879c38cf5955",
+      "name": "s3_phone_gpu_083",
+      "stored_macs_m": 367.575552,
+      "macs_m": 367.575552,
+      "blocks": 15,
+      "arch": {
+        "depths": [
+          3,
+          2,
+          6,
+          2,
+          2
+        ],
+        "t": [
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            4,
+            4,
+            4,
+            6,
+            6
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3,
+            5
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            5,
+            3,
+            7,
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_87bfea8bdb212e89.tflite",
+      "status": "ok",
+      "size_bytes": 8014424,
+      "sha256": "3278efd57025fdc6db8eb90ef13a8e2072ec95ecf2da3a925afd2aeedfd0beb6",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 84,
+      "arch_id": "9dccd2f98305fb0b5bd398ab4171466ee633825a99c93bcbf1292d186f6e2504",
+      "name": "s3_phone_gpu_084",
+      "stored_macs_m": 369.0432,
+      "macs_m": 369.0432,
+      "blocks": 14,
+      "arch": {
+        "depths": [
+          4,
+          2,
+          6,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            6,
+            4,
+            6,
+            6,
+            4,
+            6
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3,
+            7,
+            3,
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            7,
+            5,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_9dccd2f98305fb0b.tflite",
+      "status": "ok",
+      "size_bytes": 7843268,
+      "sha256": "7c00e934d0e9cdd7244c9030cfb3054bb7b3e7a330c579c8d8725a5b215f0d2c",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 85,
+      "arch_id": "ea325a3fa4cadc31e9453e01e2ed9c2ac289679d30c3b3f1ddb2252b2d646857",
+      "name": "s3_phone_gpu_085",
+      "stored_macs_m": 397.254656,
+      "macs_m": 397.254656,
+      "blocks": 13,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          4,
+          2,
+          2
+        ],
+        "t": [
+          [
+            6,
+            4,
+            6,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            6,
+            4,
+            4,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            6,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5,
+            3,
+            7,
+            5
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            7,
+            5,
+            3
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_ea325a3fa4cadc31.tflite",
+      "status": "ok",
+      "size_bytes": 7403008,
+      "sha256": "4872677f0ed46d760c163d3771f89a88facb8100923b9ec20a791d3a1d8d34c2",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 86,
+      "arch_id": "de375be80c6433e866f79e09bcaab1518b5e17b4f5a45afd9b9c49d8c26f33bb",
+      "name": "s3_phone_gpu_086",
+      "stored_macs_m": 415.83232,
+      "macs_m": 415.83232,
+      "blocks": 15,
+      "arch": {
+        "depths": [
+          4,
+          1,
+          6,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2,
+            2,
+            4,
+            6
+          ],
+          [
+            4
+          ],
+          [
+            6,
+            4,
+            4,
+            6,
+            4,
+            4
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            6,
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            7,
+            3,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            7,
+            7,
+            5,
+            5,
+            7,
+            7
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_de375be80c6433e8.tflite",
+      "status": "ok",
+      "size_bytes": 9886552,
+      "sha256": "d09ae98f1303ed70d22dc87ca3324dc21ca8cb7f9442add43afc3f1a2f784310",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 87,
+      "arch_id": "c1d6a9a708cc8b65647976e845e72bbf7fdef8b80b22811b811000ae149ad003",
+      "name": "s3_phone_gpu_087",
+      "stored_macs_m": 436.805888,
+      "macs_m": 436.805888,
+      "blocks": 15,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          5,
+          2,
+          2
+        ],
+        "t": [
+          [
+            6,
+            6,
+            4,
+            2,
+            2
+          ],
+          [
+            6
+          ],
+          [
+            2,
+            6,
+            4,
+            4,
+            6
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5,
+            5,
+            5,
+            3,
+            7
+          ],
+          [
+            7
+          ],
+          [
+            5,
+            5,
+            7,
+            3,
+            7
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_c1d6a9a708cc8b65.tflite",
+      "status": "ok",
+      "size_bytes": 7413344,
+      "sha256": "3770fd9f3fddc0d449921da970ed6250cf9e922f11bd4e23a9ba521bc36c6815",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 88,
+      "arch_id": "f8b7884876b2e576ee153833692bc373db9d423ab9aaa33b83215c5d4f710d4d",
+      "name": "s3_phone_gpu_088",
+      "stored_macs_m": 86.012928,
+      "macs_m": 86.012928,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_f8b7884876b2e576.tflite",
+      "status": "ok",
+      "size_bytes": 3046936,
+      "sha256": "0dd515ef7ba484e6228a4e09fc439648f471a4117a2ac9be078111b113437305",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 89,
+      "arch_id": "8f5d3bc7f8cc1e80766404af32300e423cae35da51c6bc76ddd3148a2e9bb5e0",
+      "name": "s3_phone_gpu_089",
+      "stored_macs_m": 79.364608,
+      "macs_m": 79.364608,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_8f5d3bc7f8cc1e80.tflite",
+      "status": "ok",
+      "size_bytes": 2490732,
+      "sha256": "81904e20b4d0cac83417b294f3d3bf25ca46cdefa89a53a30176af2a3b7c7d2d",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 90,
+      "arch_id": "234fde256da3b1b818cdf82ca49bd6feac257e4a3fc994a9239f3f93b1e33ced",
+      "name": "s3_phone_gpu_090",
+      "stored_macs_m": 79.96672,
+      "macs_m": 79.96672,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_234fde256da3b1b8.tflite",
+      "status": "ok",
+      "size_bytes": 2478444,
+      "sha256": "34caba82cbee9e0241552b88e60db5f7e0b6c53cd0d1c70ad3637613e47a52ed",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 91,
+      "arch_id": "ff7af9ce9462c376439050fe52376b05e062bb2ebd33cb6e324f9f483fa5712e",
+      "name": "s3_phone_gpu_091",
+      "stored_macs_m": 95.872512,
+      "macs_m": 95.872512,
+      "blocks": 6,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_ff7af9ce9462c376.tflite",
+      "status": "ok",
+      "size_bytes": 3213124,
+      "sha256": "b2d4cb9b6b3230b1f057a2f71a58b126ec702c4d2cfa10a7519218cb4e2a1924",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 92,
+      "arch_id": "42194a2fc03406719df4f3561cae3d0ae694739b9a22ce8601c1cab20d135b43",
+      "name": "s3_phone_gpu_092",
+      "stored_macs_m": 84.495104,
+      "macs_m": 84.495104,
+      "blocks": 5,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            3
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_42194a2fc0340671.tflite",
+      "status": "ok",
+      "size_bytes": 2790876,
+      "sha256": "66b9199342ef4b9b5e1264649c468ff28a86a17561e73b7cbbec6bb82f9210d0",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 93,
+      "arch_id": "c47d534a8a4038c04ef3a472303096557d74d4ed594c344a1f393912e0612143",
+      "name": "s3_phone_gpu_093",
+      "stored_macs_m": 92.347648,
+      "macs_m": 92.347648,
+      "blocks": 7,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_c47d534a8a4038c0.tflite",
+      "status": "ok",
+      "size_bytes": 3487336,
+      "sha256": "e5c25fbdb45ea99a154947372c6293b96967a997430a7edd0eb8cd0d0fa38434",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 94,
+      "arch_id": "cbc54d87cea38647caa2d523ba15cddda3a7a08100733e5cd13792faf4a1c4ac",
+      "name": "s3_phone_gpu_094",
+      "stored_macs_m": 137.23008,
+      "macs_m": 137.23008,
+      "blocks": 8,
+      "arch": {
+        "depths": [
+          1,
+          1,
+          3,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            5,
+            7
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_cbc54d87cea38647.tflite",
+      "status": "ok",
+      "size_bytes": 4173076,
+      "sha256": "cd3d33e155dabfd4185f56e70bf361e48550da96d8b38e16020d1a3f942ab52c",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 95,
+      "arch_id": "164c07a58dfcbe15dfcf8241c630e51681991e329188f5a44ba6596fbd228383",
+      "name": "s3_phone_gpu_095",
+      "stored_macs_m": 182.062336,
+      "macs_m": 182.062336,
+      "blocks": 9,
+      "arch": {
+        "depths": [
+          1,
+          2,
+          3,
+          2,
+          1
+        ],
+        "t": [
+          [
+            2
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            2,
+            6,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "k": [
+          [
+            5
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            7,
+            5
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_164c07a58dfcbe15.tflite",
+      "status": "ok",
+      "size_bytes": 4762056,
+      "sha256": "31400c1aed8fa4b4581cfe7e61e286fd777a15ef460b092d96268084d6168fe9",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 96,
+      "arch_id": "7220f51d52162db29970959a67fd34823d833b0c013e02e2102548017ec798c5",
+      "name": "s3_phone_gpu_096",
+      "stored_macs_m": 271.877376,
+      "macs_m": 271.877376,
+      "blocks": 11,
+      "arch": {
+        "depths": [
+          5,
+          1,
+          1,
+          2,
+          2
+        ],
+        "t": [
+          [
+            4,
+            4,
+            2,
+            2,
+            6
+          ],
+          [
+            4
+          ],
+          [
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            7,
+            5,
+            3,
+            3
+          ],
+          [
+            7
+          ],
+          [
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_7220f51d52162db2.tflite",
+      "status": "ok",
+      "size_bytes": 5237648,
+      "sha256": "c296aeec6809026cf77a74ab286f1ac45fbcaa4f50be6b2fc50a419903dd727a",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    },
+    {
+      "index": 97,
+      "arch_id": "cb35bfce74aa0df475776821145a2b7a7e35d4b45ee435f1e674b125a77c2cf4",
+      "name": "s3_phone_gpu_097",
+      "stored_macs_m": 338.348032,
+      "macs_m": 338.348032,
+      "blocks": 11,
+      "arch": {
+        "depths": [
+          3,
+          1,
+          4,
+          2,
+          1
+        ],
+        "t": [
+          [
+            6,
+            2,
+            6
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            6,
+            2,
+            4
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "k": [
+          [
+            5,
+            7,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            7,
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7
+          ]
+        ]
+      },
+      "role": "candidate",
+      "file": "subnet_cb35bfce74aa0df4.tflite",
+      "status": "ok",
+      "size_bytes": 6825880,
+      "sha256": "dcaba2ad8d4524bc83da61f19e9572a0fa97a5249194342af4a4744dd0cdc021",
+      "sanity": {
+        "attempted": true,
+        "ok": true,
+        "input_shape": [
+          1,
+          3,
+          112,
+          112
+        ],
+        "output_shape": [
+          1,
+          512
+        ]
+      }
+    }
+  ],
+  "anchor": {
+    "index": 21,
+    "arch_id": "5776f7f65fad74c785d478c5c34f38ce71094d1a69d173c3d53d9cd502b90352",
+    "name": "rand_8_305M",
+    "stored_macs_m": 305.9,
+    "macs_m": 305.859072,
+    "blocks": 11,
+    "arch": {
+      "depths": [
+        5,
+        2,
+        1,
+        2,
+        1
+      ],
+      "t": [
+        [
+          4,
+          2,
+          6,
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          2
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6
+        ]
+      ],
+      "k": [
+        [
+          7,
+          5,
+          5,
+          3,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    "role": "fixed_anchor",
+    "file": "anchor_5776f7f65fad74c7.tflite",
+    "status": "ok",
+    "size_bytes": 5713296,
+    "sha256": "74c42d8db1c2c40671dc2af8f6b5df04b753a7db2ba42800dba0fda3712a56c7",
+    "sanity": {
+      "attempted": true,
+      "ok": true,
+      "input_shape": [
+        1,
+        3,
+        112,
+        112
+      ],
+      "output_shape": [
+        1,
+        512
+      ]
+    }
+  },
+  "complete": true,
+  "candidate_count": 98,
+  "ok_candidate_count": 98,
+  "failed_count": 0
+}

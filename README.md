@@ -3,7 +3,7 @@
 Code, measurements and analysis for the article
 
 > **LAT-FaceNAS: Evaluating When Latency Predictors Outperform MACs in Hardware-Aware Neural Architecture Search for Real-Time Face Recognition**
-> Mohammed Bokash, Amani Almaktari, Abdulrahman Noman, Mustafa A. Qamhan, Vikas T. Humbe (2026)
+> Mohammed Bokash, Amani Almaktari, Abdullah Ali Alansi, Mustafa A. Qamhan, Vikas T. Humbe (2026)
 
 The study asks when a per-target latency predictor, instead of multiply–accumulate operations (MACs), changes the outcome of a hardware-aware architecture search for face recognition. One MobileFaceNet-style weight-sharing search space is profiled on four hardware–runtime targets (one laptop's CPU and CUDA GPU under PyTorch eager execution; one smartphone's CPU and GPU under LiteRT), latency predictors are fitted per target, and matched evolutionary searches guided by MACs or by the predictor (seven seeds each: three in the second stage and four more in the third) are judged on measured latency and on six accuracy benchmarks the search never used. Front members are retrained stand-alone to check the accuracy ordering of the supernet.
 
